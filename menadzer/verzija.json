@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.5",
+  "verzija": "2.7.6",
   "datum": "2026-11-28",
-  "opis": "Brži i stabilniji rad na telefonu.\n- Snimanje baze na telefonu ide u dijelovima, bez zastoja ekrana; baza bez izmjena se ne snima ponovo.\n- Izlazak iz programa i povratak u program su brži; odjava čeka slanje unosa najviše 15 sekundi.\n- Osvježavanje ekrana novim podacima iz pozadine čeka da korisnik završi dodir ili unos.\n- Dugme „nazad\" zatvara otvoren prozor.\n- Prekinuto snimanje baze se pri sljedećem pokretanju vraća iz posljednjeg potpunog snimka.",
-  "paket": "menadzer-paket-2.7.5.json.gz",
-  "sha256": "38da1e4161f044715b021cf671adf7464af63597119067e65771394de94117c0",
-  "velicina": 2427251,
+  "opis": "Nabavka, magacin, popis i teren.\n- Prijedlog narudžbe: dani bez robe ne umanjuju prosjek; kolone „propušteno\" i „procijenjeno\"; objašnjenje „kako?\" uz svaki red; dani isplate (19. u mjesecu i zadnji radni dan, podesivo); minimum izlaganja, kapacitet police i „prodato 1 – naruči 1\"; izmjereni rok dobavljača.\n- Odluke danas: nacrti narudžbi u dan naručivanja, samo stavke koje traže odluku, izmjena otvorenih narudžbi, rok narudžbe i ponavljajuće narudžbe, prag bonusa dobavljača, profili dopune po grupi i izmjena parametara preko Excela.\n- Magacin → objekti: raspodjela sa objektima u kolonama, plan raspodjele nove i akcijske robe, prenos prije narudžbe sa troškom prevoza, pravila kad roba nedostaje, sezona i roba u tranzitu.\n- Popis i gubici: sumnjiva zaliha i zadatak „prebroj policu\", plan cikličnog popisa po radniku, ponovno brojanje razlika, tačnost stanja, gubici po razlogu, stepenasto sniženje i popust za sporu robu, kalo, rastur, kvar i lom po normi (Pravilnik 74/06, potvrđuje knjigovođa).\n- Teren i veleprodaja: plan posjeta komercijalista i obilazak objekata, prijava posjete na lokaciji kupca, kartica kupca pred posjetu, prijedlog narudžbe kupca, narudžba iz teksta poruke i pregled dostupnosti robe.",
+  "paket": "menadzer-paket-2.7.6.json.gz",
+  "sha256": "e630f982154e401c73d28ba2732d3571d81f79d961d35e5879e7873792b8f761",
+  "velicina": 2618807,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "56d263afe5906522256e19bc3c9e987028e4015aec17529f9f8142c67be5364e",
-  "apkVelicina": 25938397
+  "apkSha256": "9d2d4993aef2346cd217ba7374cc24076f38b5cb085449af8309fcc964f22165",
+  "apkVelicina": 26068433
 }
