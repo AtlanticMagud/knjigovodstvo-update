@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.6",
-  "datum": "2026-11-28",
-  "opis": "Nabavka, magacin, popis i teren.\n- Prijedlog narudžbe: dani bez robe ne umanjuju prosjek; kolone „propušteno\" i „procijenjeno\"; objašnjenje „kako?\" uz svaki red; dani isplate (19. u mjesecu i zadnji radni dan, podesivo); minimum izlaganja, kapacitet police i „prodato 1 – naruči 1\"; izmjereni rok dobavljača.\n- Odluke danas: nacrti narudžbi u dan naručivanja, samo stavke koje traže odluku, izmjena otvorenih narudžbi, rok narudžbe i ponavljajuće narudžbe, prag bonusa dobavljača, profili dopune po grupi i izmjena parametara preko Excela.\n- Magacin → objekti: raspodjela sa objektima u kolonama, plan raspodjele nove i akcijske robe, prenos prije narudžbe sa troškom prevoza, pravila kad roba nedostaje, sezona i roba u tranzitu.\n- Popis i gubici: sumnjiva zaliha i zadatak „prebroj policu\", plan cikličnog popisa po radniku, ponovno brojanje razlika, tačnost stanja, gubici po razlogu, stepenasto sniženje i popust za sporu robu, kalo, rastur, kvar i lom po normi (Pravilnik 74/06, potvrđuje knjigovođa).\n- Teren i veleprodaja: plan posjeta komercijalista i obilazak objekata, prijava posjete na lokaciji kupca, kartica kupca pred posjetu, prijedlog narudžbe kupca, narudžba iz teksta poruke i pregled dostupnosti robe.",
-  "paket": "menadzer-paket-2.7.6.json.gz",
-  "sha256": "e630f982154e401c73d28ba2732d3571d81f79d961d35e5879e7873792b8f761",
-  "velicina": 2618807,
+  "verzija": "2.7.7",
+  "datum": "2026-11-29",
+  "opis": "Dan isplate na vikend i norma za kolače.\n- Prijedlog narudžbe: kad dan isplate padne na subotu, nedjelju ili praznik, firma bira prethodni radni dan (podrazumijevano, kao isplata penzija), sljedeći radni dan ili isti dan.\n- Kalo, rastur, kvar i lom: dodata norma za grupu „kolači industrijski\" od 14 % prema objavljenom Prilogu 2 uz Pravilnik 143/2026 (potvrđuje knjigovođa).",
+  "paket": "menadzer-paket-2.7.7.json.gz",
+  "sha256": "c6b0a3ffb0f94ed2b2b8e1172e242e8fd9caa642c76447e21d67acc3b35fe2e0",
+  "velicina": 2620019,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "9d2d4993aef2346cd217ba7374cc24076f38b5cb085449af8309fcc964f22165",
-  "apkVelicina": 26068433
+  "apkSha256": "d103c59567530843957dc60e082777c246d36a4e0f0a24f58ec8003e64a31dd9",
+  "apkVelicina": 26069413
 }
