@@ -1,11 +1,11 @@
 {
-  "verzija": "2.7.2",
+  "verzija": "2.7.3",
   "datum": "2026-11-29",
-  "opis": "Planer pozicija po danima (rezervacije kao trake, zauzetost po danu); na telefonu donja traka sa „Više\"; izbor boja lampica u Podešavanjima; lampice i na stranici za goste.",
-  "paket": "mobilijar-paket-2.7.2.json.gz",
-  "sha256": "e3a5a725159f8c0930aad7f534b5e0f11a2e94c4b6135440891ba5a5efa16309",
-  "velicina": 586217,
+  "opis": "Prijedlog mjesta i dodjela sa mini-mape; kartica „Čeka raspored\" za rezervacije prenesene zbog nevremena.",
+  "paket": "mobilijar-paket-2.7.3.json.gz",
+  "sha256": "e95a03f7497d6bf499a02dbee6bafea27f41096e58a2e5861fd709666a0f8421",
+  "velicina": 587473,
   "apk": "Mobilijar.apk",
-  "apkSha256": "8840f9d7429c6f6b8ad8d6ead0ec9f17464f5ce35ae7c3bb3216a4671c93490f",
-  "apkVelicina": 24623809
+  "apkSha256": "cb9d62e932315e06bb834f91b79e1fb8dce90ffbd1f69cf21c4723701105676d",
+  "apkVelicina": 24625157
 }
