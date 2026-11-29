@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.7",
+  "verzija": "2.7.8",
   "datum": "2026-11-29",
-  "napomene": "Plažni mobilijar.\n- Uz modul „Plažni mobilijar\" u licenci i uključeno podešavanje „Izdaje račune za plažni mobilijar\": kasa izdaje račune, avansne račune i konačne račune iz avansa za najam ležaljki po nalozima programa IRIS Mobilijar.\n- Pozicije plaže se na kasi vide kao stolovi za porudžbine pića.\n- Zaključak smjene ima poseban dio za plažni mobilijar.\n- Bez modula u licenci kasa radi kao do sada.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.7.zip",
-  "sha256": "fcea02e9f848f616d369e9e3aaf4e05a2e5ad06a045eae35da111b65ea538aba",
-  "velicina": 1853530,
+  "napomene": "Plažni mobilijar: usklađeno sa serverom 2.5.8.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.8.zip",
+  "sha256": "17b63abf038b0a2bc26069b2443bfc83e498661287cf0b5f56a671cac9dd7030",
+  "velicina": 1853639,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.7",
-  "sha256Android": "44b6490c9becf365cc4e7ad703267d853415164773a5c4f5073aa5ba56c7078f"
+  "verzijaAndroid": "2.7.8",
+  "sha256Android": "1756ab55a25a14e2641821eabc764aa2b3d565107cf0401eef5d256c2f136d19"
 }
