@@ -1,0 +1,11 @@
+{
+  "verzija": "2.7.0",
+  "datum": "2026-11-29",
+  "opis": "Prva verzija programa IRIS Mobilijar: povezivanje uređaja plaže sa firmom, prijava radnika PIN-om, mapa plaže, izdavanje ležaljki i suncobrana, dolazak gostiju sa rezervacijom, raspored, cjenovnik, podešavanja i izvještaji (šef).",
+  "paket": "mobilijar-paket-2.7.0.json.gz",
+  "sha256": "967e660221ef1440f6691bd743e00b2dbf31b22dcdba3255b4a36ea47b66b3c6",
+  "velicina": 568102,
+  "apk": "Mobilijar.apk",
+  "apkSha256": "01545aedb046772c9473d3852b4a0443a4de3dbfb2f5531e5a99acc5d3eedc11",
+  "apkVelicina": 24612301
+}
