@@ -1,11 +1,11 @@
 {
-  "verzija": "2.7.1",
+  "verzija": "2.7.2",
   "datum": "2026-11-29",
-  "opis": "Početno podešavanje plaže u četiri koraka; lampice stanja na mapi (zeleno slobodno, braon rezervisano, crveno zauzeto); crtež pozicija; filtriranje mape dodirom na brojeve; prikaz za rad na suncu i tamni prikaz; dani unaprijed; štampa mape.",
-  "paket": "mobilijar-paket-2.7.1.json.gz",
-  "sha256": "49c4310b2f48e4fe78849e3c5d1eb0f22fd953efb83972b0f69cc27f60e7e2a3",
-  "velicina": 581067,
+  "opis": "Planer pozicija po danima (rezervacije kao trake, zauzetost po danu); na telefonu donja traka sa „Više\"; izbor boja lampica u Podešavanjima; lampice i na stranici za goste.",
+  "paket": "mobilijar-paket-2.7.2.json.gz",
+  "sha256": "e3a5a725159f8c0930aad7f534b5e0f11a2e94c4b6135440891ba5a5efa16309",
+  "velicina": 586217,
   "apk": "Mobilijar.apk",
-  "apkSha256": "b985d00b736503e611c98afc5c240937765d1e06508019d2f05183b37107c550",
-  "apkVelicina": 24620649
+  "apkSha256": "8840f9d7429c6f6b8ad8d6ead0ec9f17464f5ce35ae7c3bb3216a4671c93490f",
+  "apkVelicina": 24623809
 }
