@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.8",
+  "verzija": "2.7.9",
   "datum": "2026-11-29",
-  "opis": "Plažni mobilijar.\n- Plažni mobilijar (uz modul u licenci): mapa plaže uživo, rezervacije, nevrijeme, izvještaji, raspored, cjenovnik, podešavanja i radnici modula IRIS Mobilijar.\n- Stavka se u meniju vidi samo kad licenca firme sadrži modul IRIS Mobilijar.",
-  "paket": "menadzer-paket-2.7.8.json.gz",
-  "sha256": "86dd2dc5329705778c2939cf22858116297c3024a99e737c49207f9473442f9a",
-  "velicina": 2692777,
+  "opis": "Nove cijene po poskupljenju, sigurnije skeniranje i poruke.\n- Primljena roba: kad dobavljač poskupi artikal, dugme „Predloži nove cijene\" pravi spisak novih prodajnih cijena za isti procenat (opšta cijena i objekti sa svojom cijenom), sa zaokruživanjem naviše; redovi se mogu isključiti ili ispraviti prije snimanja.\n- Skeniranje: djelimično očitan barkod se više ne prihvata (kontrolni broj, isti kod dvaput zaredom); na popisu nepotpun kod sa kamere traži novo skeniranje.\n- Narudžbenica, trebovanje i prenosnica se šalju i kao poruka u Viber ili WhatsApp.",
+  "paket": "menadzer-paket-2.7.9.json.gz",
+  "sha256": "857417801eec6802683a3d9a318b12b2fe61100f6b556c3329df80dc857a6108",
+  "velicina": 2700972,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "22ea6c3251e328c7c183a5ec70b7e21290cd6f01c047c2162d1061a9ad7cb8ee",
-  "apkVelicina": 26119485
+  "apkSha256": "841562af6a866d22369113e7539774f34a944ea093607bcb1181d35d0efa6d87",
+  "apkVelicina": 26125161
 }
