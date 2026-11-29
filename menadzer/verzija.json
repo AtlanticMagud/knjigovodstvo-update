@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.10",
+  "verzija": "2.7.11",
   "datum": "2026-11-29",
-  "opis": "Prijedlog otpisa robe kojoj je istekao rok.\n- Otpis i gubici: nova kartica „Prijedlog (istekao rok)\" pokazuje robu kojoj je istekao rok, po objektu (po zalihi gdje postoji popis, inače primljena količina uz provjeru na polici) i otvara je kao nacrt otpisa sa razlogom „istekao rok\"; upis ide uobičajenim putem otpisa.\n- Rokovi i sniženja: kad ima isteklih isporuka, napomena sa dugmetom „Prijedlog otpisa\".",
-  "paket": "menadzer-paket-2.7.10.json.gz",
-  "sha256": "f93ed669941bb7f4b82548d981a573e0889d159107ad2f80082ac876e6b5f381",
-  "velicina": 2704223,
+  "opis": "Plažni mobilijar: početno podešavanje, lampice stanja, planer po danima, izbor boja lampica, prikaz za sunce i tamni.",
+  "paket": "menadzer-paket-2.7.11.json.gz",
+  "sha256": "26d86cce2bfdc48c3b5d1a1b91981dc7295cb99defef90c0e575b65676a17681",
+  "velicina": 2719594,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "5ddb93bb8ace78d6cd35e8fc1408d6cc196c1bdf325ac9507644ff40ed50f937",
-  "apkVelicina": 26127361
+  "apkSha256": "f39d3bb7591a0d10224022384829f364fd9f3d7d320bb17989db6b97ca8500f4",
+  "apkVelicina": 26138281
 }
