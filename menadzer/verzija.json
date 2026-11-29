@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.9",
+  "verzija": "2.7.10",
   "datum": "2026-11-29",
-  "opis": "Nove cijene po poskupljenju, sigurnije skeniranje i poruke.\n- Primljena roba: kad dobavljač poskupi artikal, dugme „Predloži nove cijene\" pravi spisak novih prodajnih cijena za isti procenat (opšta cijena i objekti sa svojom cijenom), sa zaokruživanjem naviše; redovi se mogu isključiti ili ispraviti prije snimanja.\n- Skeniranje: djelimično očitan barkod se više ne prihvata (kontrolni broj, isti kod dvaput zaredom); na popisu nepotpun kod sa kamere traži novo skeniranje.\n- Narudžbenica, trebovanje i prenosnica se šalju i kao poruka u Viber ili WhatsApp.",
-  "paket": "menadzer-paket-2.7.9.json.gz",
-  "sha256": "857417801eec6802683a3d9a318b12b2fe61100f6b556c3329df80dc857a6108",
-  "velicina": 2700972,
+  "opis": "Prijedlog otpisa robe kojoj je istekao rok.\n- Otpis i gubici: nova kartica „Prijedlog (istekao rok)\" pokazuje robu kojoj je istekao rok, po objektu (po zalihi gdje postoji popis, inače primljena količina uz provjeru na polici) i otvara je kao nacrt otpisa sa razlogom „istekao rok\"; upis ide uobičajenim putem otpisa.\n- Rokovi i sniženja: kad ima isteklih isporuka, napomena sa dugmetom „Prijedlog otpisa\".",
+  "paket": "menadzer-paket-2.7.10.json.gz",
+  "sha256": "f93ed669941bb7f4b82548d981a573e0889d159107ad2f80082ac876e6b5f381",
+  "velicina": 2704223,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "841562af6a866d22369113e7539774f34a944ea093607bcb1181d35d0efa6d87",
-  "apkVelicina": 26125161
+  "apkSha256": "5ddb93bb8ace78d6cd35e8fc1408d6cc196c1bdf325ac9507644ff40ed50f937",
+  "apkVelicina": 26127361
 }
