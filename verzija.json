@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.14",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.14.zip",
+  "verzija": "2.7.15",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.15.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "2f84d4ce5dfb24ac8fa3ef45d369824abf29ec9a600da81608020e43998694fa",
+  "sha256": "32f088f0fa6f7068ec7f47ef5ad2600d63df43446a66470ba29e763f0cab6dab",
   "obavezno": false,
-  "napomene": "Nabavka od dobavljača: narudžbe dobavljaču, primka prije računa, zapisnik o višku i manjku pri prijemu, dostavnica, pregled obaveza.\nIspis: dvojezična faktura i izbor izgleda ispisa, ispis u valuti, IOS na engleskom; razmjena računa između firmi koje rade u programu.\nOsnovna sredstva: mjesečna amortizacija, inventarske etikete, popis osnovnih sredstava telefonom.\nRobno: automatsko zaduženje maloprodaje, uvoz izlaza iz proizvodnje u maloprodaju i veleprodaju, prenos robe i popisa u materijalno, vaga sa etiketom, komisiona prodaja, serije po artiklu.\nGlavna knjiga: bilansna šema koju knjigovođa može mijenjati, priprema za MSFI za MSP, sačuvani pregledi poslovanja sa grafikonom, krediti i lizing sa otplatnim planom, uvoz naloga iz Excela, verzije kontnog plana sa datumom važenja, kopiranje prava korisnika, paket licence samo za plate.\nPomoć: dugme „?\" otvara korisničko uputstvo na strani poglavlja (za Windows je potreban nov Setup 2.7.14).\nPriprema za EU: e-račun po standardu EN 16931 (izvoz i uvoz), platni QR kod na fakturi, klasifikacija artikla, evidencija prometa sa EU.\nPlažni mobilijar (uz modul u licenci): ekran sa cjenovnikom, PDV-om i šiframa stavki, izvještajima i rezervacijama; kod za telefone plaže; usluge najma u šifarniku; dio mobilijara u zaključku smjene kase.",
-  "datum": "2026-11-29",
-  "sha256Android": "9fdce257bf093cbbf299df2a0e3b347f8d6e981d4653525f7dac13ff1c588c6c",
-  "verzijaPrethodna": "2.7.13",
+  "napomene": "Knjižna odobrenja i povrati robe: odobrenje koje je na Poreskoj u plusu knjiži se kao umanjenje duga dobavljaču (kao na kartici dobavljača); pravilo po dobavljaču za korektivne račune; postojeći dokumenti se ispravljaju sami, zaključan mjesec se ne mijenja.\nPlažni mobilijar: ekrani usklađeni sa kasom i serverom (planer, boje stanja, početno podešavanje).\nKredit radnika na kasi: kupovina radnika na kasi do odobrenog limita, obustava od plate i potraživanje od zaposlenih u glavnoj knjizi.",
+  "datum": "2026-11-30",
+  "sha256Android": "7de2d420a30d59571cad16ac225b1fb8b0aeb3f100e2daca049c6973b01f7fce",
+  "verzijaPrethodna": "2.7.14",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
