@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.10",
+  "verzija": "2.7.11",
   "datum": "2026-11-30",
-  "napomene": "Podešavanja u kartice.\n- Podešavanja su podijeljena u kartice (Kasa, Štampa, Cijene, Plaćanje, Ugostiteljstvo, Kasiri, Fiskalizacija, Server i rezerva, Program), sa poljem za pretragu.\n- Kartica Štampa: probna štampa i štampa posljednjeg računa na jednom mjestu sa štampačem, termalnim štampačem i fiokom.\n- Dugme „Cijene\" u zaglavlju otvara promjenu cijena (šef).\n- Meni „Više\" je složen po grupama; „Cijene i štampa\" je na vrhu.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.10.zip",
-  "sha256": "a32f573f6b5ef685fe1ee9273d8ba241b88a6fbcd0de801b2930028730bd952f",
-  "velicina": 1865338,
+  "napomene": "Pomak štampe na rolni.\n- Podešavanja → Štampa: novo polje „Pomak štampe udesno (mm)\" za štampače koji ne štampaju prvih nekoliko milimetara rolne (npr. Epson TM-T20III: 4 mm). Tekst računa je tada na sredini i ništa nije odsječeno.\n- Probna štampa koristi pomak upisan u obrascu, i prije čuvanja.\n- Bez upisa (0) štampa je ista kao do sada.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.11.zip",
+  "sha256": "73bd1b141a404cec9b1c40c560d0ed785293bb71a3c1484ed72a7193a3124f15",
+  "velicina": 1866468,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.10",
-  "sha256Android": "f7b53f05eeab2afe86aa31ae921cb7d6199a0d4cca250405c8905f2963b87018"
+  "verzijaAndroid": "2.7.11",
+  "sha256Android": "0269f6b8a9e4e64a657e9136cbd6aaef3bc267c832b380e299bd285b939f1001"
 }
