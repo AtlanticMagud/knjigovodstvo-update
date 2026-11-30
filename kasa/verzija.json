@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.8",
-  "datum": "2026-11-29",
-  "napomene": "Plažni mobilijar: usklađeno sa serverom 2.5.8.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.8.zip",
-  "sha256": "17b63abf038b0a2bc26069b2443bfc83e498661287cf0b5f56a671cac9dd7030",
-  "velicina": 1853639,
+  "verzija": "2.7.9",
+  "datum": "2026-11-30",
+  "napomene": "Kredit radnika.\n- Novo plaćanje „Kredit radnika\": radnik uzima robu, a iznos se odbija od plate.\n- Kasir bira radnika po imenu, a radnik potvrđuje prve četiri cifre matičnog broja.\n- Limit i popust radnika određuju Knjigovodstvo i Menadžer; kasa ne dozvoljava prekoračenje limita.\n- Izdaje se fiskalni račun sa plaćanjem „Odloženo\"; na računu je red za potpis radnika.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.9.zip",
+  "sha256": "4442a0280924d14eb0352e0c38b04f065479514657c8fc7787b4f207f5b32eaa",
+  "velicina": 1862273,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.8",
-  "sha256Android": "1756ab55a25a14e2641821eabc764aa2b3d565107cf0401eef5d256c2f136d19"
+  "verzijaAndroid": "2.7.9",
+  "sha256Android": "8f66fd88c9992d099b72dbff564082aff2370d79db26e90300adb3443849b89b"
 }
