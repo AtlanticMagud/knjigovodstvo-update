@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.11",
+  "verzija": "2.7.12",
   "datum": "2026-11-30",
-  "napomene": "Pomak štampe na rolni.\n- Podešavanja → Štampa: novo polje „Pomak štampe udesno (mm)\" za štampače koji ne štampaju prvih nekoliko milimetara rolne (npr. Epson TM-T20III: 4 mm). Tekst računa je tada na sredini i ništa nije odsječeno.\n- Probna štampa koristi pomak upisan u obrascu, i prije čuvanja.\n- Bez upisa (0) štampa je ista kao do sada.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.11.zip",
-  "sha256": "73bd1b141a404cec9b1c40c560d0ed785293bb71a3c1484ed72a7193a3124f15",
-  "velicina": 1866468,
+  "napomene": "Ispravke prije prave fiskalizacije (završna proba 30.11.2026).\nBezgotovinski račun se šalje istim sertifikatom kojim je potpisan; istek sertifikata za bezgotovinske, firma van PDV-a i bon iz probnog rada odbijaju se prije izdavanja računa.\nPovrat robe plaćene karticom firme vraća se istim načinom; povrat vraća bodove vjernosti.\nZaključak smjene broji ručni popust i uz kupca vjernosti; spajanje stolova zadržava popust; povrat se odbija konobaru.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.12.zip",
+  "sha256": "6e289d831851216748f69db1edbfff09770f26b635b9ed910438f60e39e92adf",
+  "velicina": 1868047,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.11",
-  "sha256Android": "0269f6b8a9e4e64a657e9136cbd6aaef3bc267c832b380e299bd285b939f1001"
+  "verzijaAndroid": "2.7.12",
+  "sha256Android": "502fb04dd350204cc964226991486715ec443fecd94b7b5580d9ebad19b470f7"
 }
