@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.11",
-  "datum": "2026-11-29",
-  "opis": "Plažni mobilijar: početno podešavanje, lampice stanja, planer po danima, izbor boja lampica, prikaz za sunce i tamni.",
-  "paket": "menadzer-paket-2.7.11.json.gz",
-  "sha256": "26d86cce2bfdc48c3b5d1a1b91981dc7295cb99defef90c0e575b65676a17681",
-  "velicina": 2719594,
+  "verzija": "2.7.12",
+  "datum": "2026-11-30",
+  "opis": "Krediti radnika: pregled zaduženja radnika na kasama po radniku, objektu i danu, dug i raspoloživi iznos, izmjena popusta radnika.",
+  "paket": "menadzer-paket-2.7.12.json.gz",
+  "sha256": "647fa67a36c0371e36907c297f49ff556b81088b81214546023b8be1e2898470",
+  "velicina": 2733322,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "f39d3bb7591a0d10224022384829f364fd9f3d7d320bb17989db6b97ca8500f4",
-  "apkVelicina": 26138281
+  "apkSha256": "2cff1f62153f7913ca0d5d279789aba6b9333a15e4911f1f309322c7df4f533d",
+  "apkVelicina": 26147049
 }
