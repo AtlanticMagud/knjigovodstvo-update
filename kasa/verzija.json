@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.15",
+  "verzija": "2.7.16",
   "datum": "2026-12-01",
-  "napomene": "Etikete sa cijenama: barkod sa crticama i brojem — etiketa sa police može da se skenira (provjera cijene, narudžba, popis). Pravi barkod proizvoda štampa se isti kao na proizvodu, interna šifra kao Code 128. Kvačica „Barkod“ u Etiketama: bez nje ostaje samo broj.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.15.zip",
-  "sha256": "5a924a9feca8a2794c056fd8cb643bbdc60a5347e4a58780d580eb5b6c54650c",
-  "velicina": 2000059,
+  "napomene": "Prelazak u PRODUKCIJU: kodovi (PJ, ENU, kod operatera) koje je probni sistem Poreske samo odbijao više ne blokiraju prelazak — na probnom sistemu ne postoje. Odbijene poruke probnog sistema ne blokiraju ni „Počni kao nova kasa“.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.16.zip",
+  "sha256": "ff8bed53cd6a682b608a0b42e8cd3a2989c938cbca0cf81f8ff3c0abe71491ac",
+  "velicina": 2004851,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.15",
-  "sha256Android": "58f891d34cfa9fb9937fc8e8993eb64047a1d2c69382f8cfa442ff5961681929"
+  "verzijaAndroid": "2.7.16",
+  "sha256Android": "85e49d022cfc348d41909b77395fad3652fa036e0972fe8f36d14873a0561f0b"
 }
