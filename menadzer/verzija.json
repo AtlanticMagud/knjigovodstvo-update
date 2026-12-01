@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.12",
+  "verzija": "2.7.13",
   "datum": "2026-11-30",
-  "opis": "Krediti radnika: pregled zaduženja radnika na kasama po radniku, objektu i danu, dug i raspoloživi iznos, izmjena popusta radnika.",
-  "paket": "menadzer-paket-2.7.12.json.gz",
-  "sha256": "647fa67a36c0371e36907c297f49ff556b81088b81214546023b8be1e2898470",
-  "velicina": 2733322,
+  "opis": "Podešavanja u kartice: Pravila i limiti su podijeljeni u kartice (Server, Firma, Nabavka, Prijedlog, Rokovi i odluke, Cijene, Kontrola, Analitika, Rezerve, Program) sa pretragom podešavanja iz svih kartica. Nova prijava: izbor korisnika sa spiska i PIN tastatura, isti izgled kao ostali IRIS programi. Rezerve podataka na tri mjesta: na ovom uređaju, na drugim računarima firme preko servera i na Google Drive-u firme, sa vraćanjem podataka sa bilo kog od ta tri mjesta.",
+  "paket": "menadzer-paket-2.7.13.json.gz",
+  "sha256": "3f63418cfa8cd62e7fb7b118ea75bc359c7d01ea844b88b00cfdf09fd7631932",
+  "velicina": 2785376,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "2cff1f62153f7913ca0d5d279789aba6b9333a15e4911f1f309322c7df4f533d",
-  "apkVelicina": 26147049
+  "apkSha256": "7ecb051b7d43d4b9064534ad45d4c258a82b5ad94ace3f7d111b33bc771d0df4",
+  "apkVelicina": 26180685
 }
