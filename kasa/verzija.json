@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.12",
-  "datum": "2026-11-30",
-  "napomene": "Ispravke prije prave fiskalizacije (završna proba 30.11.2026).\nBezgotovinski račun se šalje istim sertifikatom kojim je potpisan; istek sertifikata za bezgotovinske, firma van PDV-a i bon iz probnog rada odbijaju se prije izdavanja računa.\nPovrat robe plaćene karticom firme vraća se istim načinom; povrat vraća bodove vjernosti.\nZaključak smjene broji ručni popust i uz kupca vjernosti; spajanje stolova zadržava popust; povrat se odbija konobaru.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.12.zip",
-  "sha256": "6e289d831851216748f69db1edbfff09770f26b635b9ed910438f60e39e92adf",
-  "velicina": 1868047,
+  "verzija": "2.7.13",
+  "datum": "2026-12-01",
+  "napomene": "Prijava kasira u novom izgledu IRIS: spisak „Ko radi\" i velika PIN tastatura.\nRezerve na tri mjesta: na kasi, na drugim računarima firme preko servera i na Google Drive-u firme; vraćanje samo kopije iste kase.\nZaštite za rad u produkciji: prelazak TEST → PRODUKCIJA uz PIN šefa, kod operatera za svakog kasira, pregled „Spremnost za rad\".",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.13.zip",
+  "sha256": "357fac35b9e9d330d08922d1b1f929570e3d639c1fac44004efb98375a45a3ec",
+  "velicina": 1987255,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.12",
-  "sha256Android": "502fb04dd350204cc964226991486715ec443fecd94b7b5580d9ebad19b470f7"
+  "verzijaAndroid": "2.7.13",
+  "sha256Android": "5cc077db97038a663bbd5cac560471e501c2083370236edbf925f692f052468f"
 }
