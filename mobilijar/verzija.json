@@ -1,11 +1,11 @@
 {
-  "verzija": "2.7.3",
-  "datum": "2026-11-29",
-  "opis": "Prijedlog mjesta i dodjela sa mini-mape; kartica „Čeka raspored\" za rezervacije prenesene zbog nevremena.",
-  "paket": "mobilijar-paket-2.7.3.json.gz",
-  "sha256": "e95a03f7497d6bf499a02dbee6bafea27f41096e58a2e5861fd709666a0f8421",
-  "velicina": 587473,
+  "verzija": "2.7.4",
+  "datum": "2026-12-01",
+  "opis": "Podešavanja uređaja u karticama (Uređaj, Jezik, Prijava, Program, Veza sa firmom) sa pretragom podešavanja, isto kao u ostalim IRIS programima; posljednja izabrana kartica se pamti.",
+  "paket": "mobilijar-paket-2.7.4.json.gz",
+  "sha256": "24e5289772b76c4a64e3be2731fa1f23d3e3868d7c8a5eaf985d70abbd854075",
+  "velicina": 591591,
   "apk": "Mobilijar.apk",
-  "apkSha256": "cb9d62e932315e06bb834f91b79e1fb8dce90ffbd1f69cf21c4723701105676d",
-  "apkVelicina": 24625157
+  "apkSha256": "3313de15dc398d9ff34fd4507b69d2dc90617e1eac31b6869d0369cdf9f7f2ee",
+  "apkVelicina": 24628045
 }
