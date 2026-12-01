@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.15",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.15.zip",
+  "verzija": "2.7.16",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.16.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "32f088f0fa6f7068ec7f47ef5ad2600d63df43446a66470ba29e763f0cab6dab",
+  "sha256": "ef9de4384d7f9400863d8280d52582bb2f741e686a58a32e79f8b7c108fa6ce3",
   "obavezno": false,
-  "napomene": "Knjižna odobrenja i povrati robe: odobrenje koje je na Poreskoj u plusu knjiži se kao umanjenje duga dobavljaču (kao na kartici dobavljača); pravilo po dobavljaču za korektivne račune; postojeći dokumenti se ispravljaju sami, zaključan mjesec se ne mijenja.\nPlažni mobilijar: ekrani usklađeni sa kasom i serverom (planer, boje stanja, početno podešavanje).\nKredit radnika na kasi: kupovina radnika na kasi do odobrenog limita, obustava od plate i potraživanje od zaposlenih u glavnoj knjizi.",
-  "datum": "2026-11-30",
-  "sha256Android": "7de2d420a30d59571cad16ac225b1fb8b0aeb3f100e2daca049c6973b01f7fce",
-  "verzijaPrethodna": "2.7.14",
+  "napomene": "Podešavanja u kartice: kartice gore (Firma i objekti, Knjiženje, Roba i zalihe, Fakture i fiskalizacija, Štampa i izvozi, Uređaj i razmjena, Zaštita i rezerva, Jezik i izgled), odjeljci kao podkartice, pretraga podešavanja u svim karticama; posljednja kartica se pamti.\nPrijava korisnika u istom okviru kao ostali IRIS programi (Mobilijar, Menadžer); prijava ostaje korisničkim imenom i lozinkom.\nRezerve na tri načina: lokalno (kopija pri pokretanju, svakog sata i pri izlazu; sve iz 48 sati, pa jedna dnevno do 90 dana), na drugim računarima firme preko servera (14 dana) i na Google Drive-u firme (365 dana); vraćanje sa sva tri mjesta i sa bilo kog uređaja firme (administrator).\nRezerve na tri načina rade od instalacije programa 2.7.16 (Setup). Do tada važe Backup i dnevna kopija u folder za rezervnu kopiju.",
+  "datum": "2026-12-01",
+  "sha256Android": "ceae486911b2767e81fabfa287fc5b29473a2aad84a0eaacde53c5447e9ede94",
+  "verzijaPrethodna": "2.7.15",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
