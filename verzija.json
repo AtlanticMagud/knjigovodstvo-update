@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.17",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.17.zip",
+  "verzija": "2.7.18",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.18.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "053039021c35d924b65aba6c205ed25ff1fb497277710ae488c5770f54a1c653",
+  "sha256": "0ee034be4cab3833b54a468f7b2909299a19549843a78fc3770970d7e9549efe",
   "obavezno": false,
-  "napomene": "Nalozi menadžera (Sistem → Nalozi menadžera): korisnici Menadžera se otvaraju i mijenjaju u Knjigovodstvu — ime, uloga, marketi i privremeni PIN koji korisnik mijenja pri prvoj prijavi; deaktiviranje i nov PIN; povezivanje sa ključem firme kodom sa uređaja administratora ili pravljenje ključa firme kad firma nema Menadžer.\nSkenirane fakture iz Menadžera se više ne gube: umjesto brisanja sken se odbacuje („Odbaci\") i može se vratiti u obradu („Vrati u obradu\"); ranije uklonjeni skenovi vraćaju se sami na spisak „Čeka obradu\" kao „čeka potvrdu\" i obrađuju se tek uz potvrdu.",
+  "napomene": "Izmjena artikla sa računara koji nije glavni (Cjenovnik kasa): cijene se upisuju odmah, a ostale izmjene i nov artikal idu kao prijedlog koji glavni računar prihvata ili odbija uz razlog (jezičci „Čeka potvrdu\" i „Poslati prijedlozi\"); dok glavni ne odluči, prijedlog se može povući.\nFiskalizacija faktura: program ispravno čita odgovor poreskog servisa (JIKR i kôd ENU); odgovor bez JIKR-a se ne smatra fiskalizovanim računom; vrijeme slanja je usklađeno sa vremenom izdavanja; svako slanje se upisuje u dnevnik slanja.\nNovo slanje fiskalnom servisu (zaglavlja kao u Kasi) traži instalaciju Knjigovodstva 2.7.18 (Setup) na računaru sa kog se fakturiše; ostalo stiže običnim ažuriranjem.",
   "datum": "2026-12-03",
-  "sha256Android": "cfa9bd7b749f4b441efeca1e6c514711f76309f325e0f43143acf3ec31c499a2",
-  "verzijaPrethodna": "2.7.16",
+  "sha256Android": "6461083bd25dd789c434fc230a04bc3e445a0b862ca78f1b4fc55d4df9baad49",
+  "verzijaPrethodna": "2.7.17",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
