@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.13",
-  "datum": "2026-11-30",
-  "opis": "Podešavanja u kartice: Pravila i limiti su podijeljeni u kartice (Server, Firma, Nabavka, Prijedlog, Rokovi i odluke, Cijene, Kontrola, Analitika, Rezerve, Program) sa pretragom podešavanja iz svih kartica. Nova prijava: izbor korisnika sa spiska i PIN tastatura, isti izgled kao ostali IRIS programi. Rezerve podataka na tri mjesta: na ovom uređaju, na drugim računarima firme preko servera i na Google Drive-u firme, sa vraćanjem podataka sa bilo kog od ta tri mjesta.",
-  "paket": "menadzer-paket-2.7.13.json.gz",
-  "sha256": "3f63418cfa8cd62e7fb7b118ea75bc359c7d01ea844b88b00cfdf09fd7631932",
-  "velicina": 2785376,
+  "verzija": "2.7.14",
+  "datum": "2026-12-03",
+  "opis": "Nalozi iz Knjigovodstva, upozorenja sa kasa i štampa cijena.\n- Barkodovi: skener i pretraga nalaze artikle iz cijelog kataloga kasa; nov ekran „Barkodovi koji fale\" (Roba) pokazuje artikle bez barkoda i kodove koji nisu nađeni, uz dodavanje barkoda jednim potezom.\n- Popis se ne zaključuje dok svaki skenirani kod nije povezan sa artiklom.\n- Nalozi korisnika se otvaraju u Knjigovodstvu, sa privremenim PIN-om koji se mijenja pri prvoj prijavi; svaki korisnik mijenja svoj PIN sa bilo kog svog uređaja.\n- Praćenje: svaki korisnik bira markete i kase koje prati; dnevnik radnji pokazuje korisnika i uređaj.\n- Upozorenja kasa (Kontrola): storno, brisanje računa i stavki, računi na čekanju, promjena cijene na kasi, gotovina preko granice, problemi sa fiskalizacijom, kasa van mreže i nezatvorena smjena; hitna obavještenja i dnevni izvještaj (PDF, Excel).\n- Promjena cijene za više marketa odjednom, sa stanjem po kasi: cijena stigla ili čeka.\n- Štampa etiketa sa cijenama na A4, na štampaču etiketa, na termalnom i na Bluetooth štampaču. Na računaru traži instalaciju Menadžera 2.7.14 (Setup), na telefonu nov APK.\n- Skenirana faktura poslata u Knjigovodstvo se više ne gubi kad se tamo ukloni sa spiska; vraćena faktura stoji kao „čeka potvrdu\".",
+  "paket": "menadzer-paket-2.7.14.json.gz",
+  "sha256": "13a516363e4648e8d8bcff6b95b6bdac6f579769d1f6adacdbc42ade270f1d68",
+  "velicina": 2876066,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "7ecb051b7d43d4b9064534ad45d4c258a82b5ad94ace3f7d111b33bc771d0df4",
-  "apkVelicina": 26180685
+  "apkSha256": "59ea0ddf67bf3754c1896ef38cc9f40756d491e2f08ec9c86424f7b154e5ae19",
+  "apkVelicina": 26248429
 }
