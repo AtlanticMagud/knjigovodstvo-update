@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.18",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.18.zip",
+  "verzija": "2.7.19",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.19.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "0ee034be4cab3833b54a468f7b2909299a19549843a78fc3770970d7e9549efe",
+  "sha256": "49ea182d78b96bd13f27d19e652a83a99f1033250e4cd75df6ffb1639637da7c",
   "obavezno": false,
-  "napomene": "Izmjena artikla sa računara koji nije glavni (Cjenovnik kasa): cijene se upisuju odmah, a ostale izmjene i nov artikal idu kao prijedlog koji glavni računar prihvata ili odbija uz razlog (jezičci „Čeka potvrdu\" i „Poslati prijedlozi\"); dok glavni ne odluči, prijedlog se može povući.\nFiskalizacija faktura: program ispravno čita odgovor poreskog servisa (JIKR i kôd ENU); odgovor bez JIKR-a se ne smatra fiskalizovanim računom; vrijeme slanja je usklađeno sa vremenom izdavanja; svako slanje se upisuje u dnevnik slanja.\nNovo slanje fiskalnom servisu (zaglavlja kao u Kasi) traži instalaciju Knjigovodstva 2.7.18 (Setup) na računaru sa kog se fakturiše; ostalo stiže običnim ažuriranjem.",
+  "napomene": "Cijene: sumnjiva cijena sa fakture (jedinica mjere fakture različita od jedinice kase, više od 3 puta veća ili manja od dosadašnje) ne šalje se kasi bez potvrde; pogrešne cijene u cjenovniku dobijaju prijedlog ispravke.\nPočetna stanja dobavljača: godina se uzima iz datuma početnog stanja (ispravno i poslije 01.01.2027), a u razmjeni stariji paket više ne vraća staro početno stanje.\nKoličine i jedinične cijene sa tri decimale se čitaju ispravno (0,125 nije 125).\nZaključani mjeseci su zaštićeni na svim putevima (marža, prodajne cijene, renumeracija, razmjena); kalkulacija primljena razmjenom zadržava datum dokumenta; brojeve kalkulacija određuje glavni računar.\nPazar: „Ukupno PDV\" veći od 21 % osnovice se ne snima; postojeće greške dobijaju prijedlog ispravke.\nNovo u „Za pregled\": „Prijedlozi ispravki podataka\" — ispravke postojećih podataka radi samo glavni računar, uz trag izmjena; u zaključanim mjesecima čekaju potvrdu.\nVraćanje rezerve čuva ulogu i identitet računara; obavijest u razmjeni više ne briše sukob.",
   "datum": "2026-12-03",
-  "sha256Android": "6461083bd25dd789c434fc230a04bc3e445a0b862ca78f1b4fc55d4df9baad49",
-  "verzijaPrethodna": "2.7.17",
+  "sha256Android": "947d73bbeccc06cf543635f71c54b91aa51fd8a3fdbbaf69538b56b5fbb6fc11",
+  "verzijaPrethodna": "2.7.18",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
