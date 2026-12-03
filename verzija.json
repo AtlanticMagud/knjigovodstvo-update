@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.16",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.16.zip",
+  "verzija": "2.7.17",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.17.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "ef9de4384d7f9400863d8280d52582bb2f741e686a58a32e79f8b7c108fa6ce3",
+  "sha256": "053039021c35d924b65aba6c205ed25ff1fb497277710ae488c5770f54a1c653",
   "obavezno": false,
-  "napomene": "Podešavanja u kartice: kartice gore (Firma i objekti, Knjiženje, Roba i zalihe, Fakture i fiskalizacija, Štampa i izvozi, Uređaj i razmjena, Zaštita i rezerva, Jezik i izgled), odjeljci kao podkartice, pretraga podešavanja u svim karticama; posljednja kartica se pamti.\nPrijava korisnika u istom okviru kao ostali IRIS programi (Mobilijar, Menadžer); prijava ostaje korisničkim imenom i lozinkom.\nRezerve na tri načina: lokalno (kopija pri pokretanju, svakog sata i pri izlazu; sve iz 48 sati, pa jedna dnevno do 90 dana), na drugim računarima firme preko servera (14 dana) i na Google Drive-u firme (365 dana); vraćanje sa sva tri mjesta i sa bilo kog uređaja firme (administrator).\nRezerve na tri načina rade od instalacije programa 2.7.16 (Setup). Do tada važe Backup i dnevna kopija u folder za rezervnu kopiju.",
-  "datum": "2026-12-01",
-  "sha256Android": "ceae486911b2767e81fabfa287fc5b29473a2aad84a0eaacde53c5447e9ede94",
-  "verzijaPrethodna": "2.7.15",
+  "napomene": "Nalozi menadžera (Sistem → Nalozi menadžera): korisnici Menadžera se otvaraju i mijenjaju u Knjigovodstvu — ime, uloga, marketi i privremeni PIN koji korisnik mijenja pri prvoj prijavi; deaktiviranje i nov PIN; povezivanje sa ključem firme kodom sa uređaja administratora ili pravljenje ključa firme kad firma nema Menadžer.\nSkenirane fakture iz Menadžera se više ne gube: umjesto brisanja sken se odbacuje („Odbaci\") i može se vratiti u obradu („Vrati u obradu\"); ranije uklonjeni skenovi vraćaju se sami na spisak „Čeka obradu\" kao „čeka potvrdu\" i obrađuju se tek uz potvrdu.",
+  "datum": "2026-12-03",
+  "sha256Android": "cfa9bd7b749f4b441efeca1e6c514711f76309f325e0f43143acf3ec31c499a2",
+  "verzijaPrethodna": "2.7.16",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
