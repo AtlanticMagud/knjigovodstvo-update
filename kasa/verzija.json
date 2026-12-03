@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.17",
-  "datum": "2026-12-02",
-  "napomene": "Vaga sa etiketama radi sa šiframa iz Knjigovodstva; rad bez čitača (šifra na etiketi i spisku tastera); zaključak smjene poslije predaje gotovine",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.17.zip",
-  "sha256": "6d88cf6e7c265ed9e84dc9f5e8b35426c218cc360a1b221d094d983f4c8bf478",
-  "velicina": 2003386,
+  "verzija": "2.7.18",
+  "datum": "2026-12-03",
+  "napomene": "Događaji kase stižu Menadžeru odmah.\n- Uklonjene stavke, obrisani i stornirani računi, računi na čekanju, promjena cijene na kasi, gotovina preko granice, problemi sa fiskalizacijom i nepoznati barkodovi šalju se Menadžeru za nekoliko sekundi.\n- Kasa se javlja Menadžeru najmanje svakih 5 minuta, i bez otvorene smjene, pa se vidi da je na mreži.\n- Menadžer vidi kada je nova cijena primijenjena na kasi.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.18.zip",
+  "sha256": "91ed23b9cd71a2742176b7832f3f925d727ca8f3880bf2918f2198b94dc447ae",
+  "velicina": 2014248,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.17",
-  "sha256Android": "6674331bed34ffcf777715b4f0dc01f2e2a248ef03cbbf3c6b0c94bee1fe9043"
+  "verzijaAndroid": "2.7.18",
+  "sha256Android": "67226047d4765ad94594180f9438253dcbe7ba48cf861dc351ac53f342b16811"
 }
