@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.23",
+  "verzija": "2.7.24",
   "datum": "2026-12-05",
-  "napomene": "Sitne ispravke poruka.\n- Poruka kad program nije povezan sa serverom više ne upućuje na pogrešnu karticu podešavanja.\n- QR meni: tačna uputa za sopstveni domen (QR meni → ⚙ Podešavanja).\n- Hotel: oznaka oslobođenja od PDV-a na računu sobe piše se kao „čl. 20\".",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.23.zip",
-  "sha256": "1f34ad6be363680cfb5069f4ce048cd94c2e37c805111337cba2ba9bae35cf5e",
-  "velicina": 2029115,
+  "napomene": "Direktna štampa bez upisanog štampača više ne usporava račun.\n- Kad je izabrana direktna štampa računa, a štampač nije upisan, račun ide odmah preko drajvera, bez pokušaja i bez poruke.\n- Podešavanja ne čuvaju direktnu štampu bez upisanog štampača i navode šta treba upisati.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.24.zip",
+  "sha256": "7f77a4084a6c323a1974b19d2492753465dac36152ee4ad9f99c19392e80c95a",
+  "velicina": 2030108,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.23",
-  "sha256Android": "c3547a65c47878c0db7dd7319672b90333716d157a5bda16c6000225f8f08f57"
+  "verzijaAndroid": "2.7.24",
+  "sha256Android": "0f4e2fd702ed447098248969eba9117a9f4f409e34b375438a65490019763f45"
 }
