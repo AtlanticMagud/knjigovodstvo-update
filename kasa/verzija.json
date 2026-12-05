@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.20",
-  "datum": "2026-12-04",
-  "napomene": "Račun se štampa odmah.\n- Štampa računa ne čeka odgovor Poreske uprave duže od jedne sekunde; kad je veza spora, račun se štampa odmah, a slanje se dovršava u pozadini.\n- Podaci za Menadžer se pripremaju između naplata i rjeđe kad je u danu izdato mnogo računa, pa ne zadržavaju kucanje i štampu.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.20.zip",
-  "sha256": "0966959b751bf878bc93f80eee3334a9ceddc6cbc7f2df71a2575fe7cdea36b9",
-  "velicina": 2015582,
+  "verzija": "2.7.21",
+  "datum": "2026-12-05",
+  "napomene": "Ispravke uočene pri pisanju uputstva.\n- Dnevni i periodični izvještaj više ne prikazuju brisanja prije naplate, ni na ekranu ni na štampi; evidenciju vidi samo šef ili poslovođa (Više → Obrisani računi).\n- Slanje cijena na vagu sa etiketama traži PIN šefa.\n- Poklon-bon na papiru piše da se koristi jednom, u jednoj kupovini, kad je tako podešeno (Podešavanja → Plaćanje → Poklon-bonovi).\n- Na vrhu računa više nema logoa: naziv firme, market, adresa i PIB.\n- Poruke upućuju na tačna mjesta u podešavanjima; dnevnik izmjena podešavanja i upozorenja pišu nazive podešavanja i „da\" / „ne\".\n- Sitne ispravke prikaza: provjera IKOF-a, plastične kese, pregled tastera vage, telefon konobara i ekran kuhinje, apoteka, veleprodaja i hotel.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.21.zip",
+  "sha256": "03f51ca0f5d8be74371ab06d6567be64ea5cc0aa7b735618806c0a1eaad93d79",
+  "velicina": 2027087,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.20",
-  "sha256Android": "e56579d7e81ad8bc37a7d45e119e07f7e5ac84b5de7f5a21cb3374019d60b194"
+  "verzijaAndroid": "2.7.21",
+  "sha256Android": "e3b4f27bdf171d20971e574052b7ce6dd682d2354b17202d18771f91e953a238"
 }
