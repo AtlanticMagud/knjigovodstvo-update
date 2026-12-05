@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.14",
-  "datum": "2026-12-03",
-  "opis": "Nalozi iz Knjigovodstva, upozorenja sa kasa i štampa cijena.\n- Barkodovi: skener i pretraga nalaze artikle iz cijelog kataloga kasa; nov ekran „Barkodovi koji fale\" (Roba) pokazuje artikle bez barkoda i kodove koji nisu nađeni, uz dodavanje barkoda jednim potezom.\n- Popis se ne zaključuje dok svaki skenirani kod nije povezan sa artiklom.\n- Nalozi korisnika se otvaraju u Knjigovodstvu, sa privremenim PIN-om koji se mijenja pri prvoj prijavi; svaki korisnik mijenja svoj PIN sa bilo kog svog uređaja.\n- Praćenje: svaki korisnik bira markete i kase koje prati; dnevnik radnji pokazuje korisnika i uređaj.\n- Upozorenja kasa (Kontrola): storno, brisanje računa i stavki, računi na čekanju, promjena cijene na kasi, gotovina preko granice, problemi sa fiskalizacijom, kasa van mreže i nezatvorena smjena; hitna obavještenja i dnevni izvještaj (PDF, Excel).\n- Promjena cijene za više marketa odjednom, sa stanjem po kasi: cijena stigla ili čeka.\n- Štampa etiketa sa cijenama na A4, na štampaču etiketa, na termalnom i na Bluetooth štampaču. Na računaru traži instalaciju Menadžera 2.7.14 (Setup), na telefonu nov APK.\n- Skenirana faktura poslata u Knjigovodstvo se više ne gubi kad se tamo ukloni sa spiska; vraćena faktura stoji kao „čeka potvrdu\".",
-  "paket": "menadzer-paket-2.7.14.json.gz",
-  "sha256": "13a516363e4648e8d8bcff6b95b6bdac6f579769d1f6adacdbc42ade270f1d68",
-  "velicina": 2876066,
+  "verzija": "2.7.15",
+  "datum": "2026-12-05",
+  "opis": "Dobavljači preko IRIS-a.\n- Nov ekran „Dobavljači preko IRIS-a\": veza sa dobavljačem koji koristi IRIS, unosom njegovog pozivnog koda.\n- Katalog dobavljača za ovu firmu i novi proizvodi; uparivanje sa našim artiklima po barkodu ili ručno, jednom za sve uređaje.\n- Porudžbina preko IRIS-a iz narudžbe dobavljaču; stanje porudžbine stiže nazad.\n- Firma bez Knjigovodstva odobrava vezu sa administratorskog uređaja Menadžera.\n- Poruka kada program nije povezan sa serverom ista je u svim IRIS programima; urednik menija pokazuje tačnu putanju do sopstvenog domena na kasi.",
+  "paket": "menadzer-paket-2.7.15.json.gz",
+  "sha256": "a139054345f6cebca84d06ea4c4e6029fb05d999b09a296b4c643859e8eb227f",
+  "velicina": 2917224,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "59ea0ddf67bf3754c1896ef38cc9f40756d491e2f08ec9c86424f7b154e5ae19",
-  "apkVelicina": 26248429
+  "apkSha256": "65430f60db9bd978e423ada164fd3fd6a150c2fd07069ef0d0eec8f985bba7bc",
+  "apkVelicina": 26273589
 }
