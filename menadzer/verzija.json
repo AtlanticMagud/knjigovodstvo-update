@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.15",
-  "datum": "2026-12-05",
-  "opis": "Dobavljači preko IRIS-a.\n- Nov ekran „Dobavljači preko IRIS-a\": veza sa dobavljačem koji koristi IRIS, unosom njegovog pozivnog koda.\n- Katalog dobavljača za ovu firmu i novi proizvodi; uparivanje sa našim artiklima po barkodu ili ručno, jednom za sve uređaje.\n- Porudžbina preko IRIS-a iz narudžbe dobavljaču; stanje porudžbine stiže nazad.\n- Firma bez Knjigovodstva odobrava vezu sa administratorskog uređaja Menadžera.\n- Poruka kada program nije povezan sa serverom ista je u svim IRIS programima; urednik menija pokazuje tačnu putanju do sopstvenog domena na kasi.",
-  "paket": "menadzer-paket-2.7.15.json.gz",
-  "sha256": "a139054345f6cebca84d06ea4c4e6029fb05d999b09a296b4c643859e8eb227f",
-  "velicina": 2917224,
+  "verzija": "2.7.16",
+  "datum": "2026-12-06",
+  "opis": "Upozorenja kasa: jedno brisanje računa prikazuje se jednom.\n- Obrisan račun se prikazuje kao jedno upozorenje vrste „Brisanje računa\", sa stavkama i razlogom; do sada je isti račun stizao iz prometa kase, iz upozorenja kase i iz zaključka smjene i prikazivao se tri puta.\n- Upozorenje kase o obrisanom računu vodi se kao brisanje računa, a ne kao brisanje stavke.\n- Uklonjene stavke koje je kasa javila u trenutku uklanjanja ne ponavljaju se poslije zaključka smjene.",
+  "paket": "menadzer-paket-2.7.16.json.gz",
+  "sha256": "9497af86ac1f266ac16a77f1d7c3edbd4936ef465b71443e6d8b3f1177128e14",
+  "velicina": 2917677,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "65430f60db9bd978e423ada164fd3fd6a150c2fd07069ef0d0eec8f985bba7bc",
-  "apkVelicina": 26273589
+  "apkSha256": "059bfed546f0c25a60400bceeab322a43da668781bb5f2f68b863a9a7f0d8a84",
+  "apkVelicina": 26274657
 }
