@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.25",
-  "datum": "2026-12-05",
-  "napomene": "Usklađena veza sa serverom IRIS CORVINA (server 2.5.11).\n- Zajednički dio programa za razmjenu i licencu je isti kao na serveru 2.5.11.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.25.zip",
-  "sha256": "7f17acccdbd3c3bbf86b885f0d9bd99ef39d4eb463d00d4fac7a6a035e577cf3",
-  "velicina": 2030505,
+  "verzija": "2.7.26",
+  "datum": "2026-12-06",
+  "napomene": "Tasteri F8 i F9 su zamijenili mjesta; jedno brisanje računa stiže Menadžeru kao jedno upozorenje.\n- F8 je naplata karticom, F9 naplata gotovinom. Kasa na kojoj su tasteri bili raspoređeni kao do sada dobija zamjenu sama; raspored se i dalje bira u Više → Uređaji kase.\n- Uklonjene stavke koje su Menadžeru javljene u trenutku uklanjanja nose oznaku u fajlu zaključaka, pa se isto brisanje ne prikazuje više puta.\n- Kasa čeka odgovor Poreske uprave do 3 sekunde prije štampe računa (do sada 1 sekundu), da JIKR stigne na štampani račun.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.26.zip",
+  "sha256": "b279d00838728d778961e5c81c04aa7fd4949ec40e459c632c9cdac648226165",
+  "velicina": 2031803,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.25",
-  "sha256Android": "5b239c61b1b37cd7d8126f892440f7e677524a7c993ae4e460271d09cc60ee2f"
+  "verzijaAndroid": "2.7.26",
+  "sha256Android": "962fbfd0e3fb84898ecb618ec2e5cd0b4c30618bc9c74d0002b466439acae1cd"
 }
