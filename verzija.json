@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.20",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.20.zip",
+  "verzija": "2.7.21",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.21.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "e369dea2a8311ca06eb03f9193d2d797d1458660245c675c8c8dfedbb95b6f38",
+  "sha256": "441bdd8385544268110369e9e723ec22ef1a6b89b56d393dd995debeef3967a3",
   "obavezno": false,
-  "napomene": "Novo: IRIS Dobavljač — terenska prodaja dobavljača. Knjigovodstvo priprema katalog (slike, opis, kategorije, akcije), kupce, cijene i uređaje (kodovi, opoziv, dodjela kupaca) i šalje ih prodavcima na terenu.\nNarudžbe sa terena stižu u „Narudžbe kupaca\" tačno jednom, uz provjeru cijene i rabata i odobrenje kada je potrebno; „Potvrdi i napravi fakturu\" pravi otpremnicu i fakturu.\nPrijedlozi sa terena se potvrđuju, ispravljaju ili odbijaju; plan, ciljevi, obavezni asortiman, kontrolne liste i posjete prate se po prodavcu.\nVeza firmi: kupac koji koristi IRIS povezuje se pozivnim kodom i poručuje iz kataloga; za ostale kupce postoji stranica za poručivanje preko ličnog linka.\nIRIS Dobavljač radi kada licenca firme sadrži uređaje IRIS Dobavljač; bez toga sve ostaje kao prije.\nPoruka kada program nije povezan sa serverom ista je u svim IRIS programima; kod za kasu se upisuje u Podešavanja → Server i rezerva.",
-  "datum": "2026-12-05",
-  "sha256Android": "615e97e22fcdb797ab0b35afe9bc8ff517d8ca95f46ca680c67f82429b9d2044",
-  "verzijaPrethodna": "2.7.19",
+  "napomene": "Ekran Artikli se otvara znatno brže (na velikoj bazi ranije i do 10 sekundi).\nGlavni računar više ne zastaje na svaka dva minuta dok razmjenjuje cijene sa kasama: cjenovnik za kase se ponovo priprema samo kad se promijene cijene, artikli, akcije, kase ili objekti.\nNa ostalim računarima firme preuzimanje baze sa glavnog računara traje oko dvije sekunde umjesto petnaestak.\nKatalog za IRIS Dobavljač se priprema brže.\nZa IRIS Dobavljač 2.7.1 Knjigovodstvo šalje zadnju porudžbinu i prosječnu količinu po proizvodu i kupcu, i otvorene fakture kupca po starosti; uređaj sa starijom verzijom Dobavljača te podatke ne dobija dok se ne ažurira.",
+  "datum": "2026-12-06",
+  "sha256Android": "106f7fad5fef9029c4f0362951baf79ba6d3459c1d9957d7464971f2d9327348",
+  "verzijaPrethodna": "2.7.20",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
