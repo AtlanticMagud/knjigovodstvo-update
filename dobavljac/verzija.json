@@ -1,11 +1,11 @@
 {
-  "verzija": "2.7.0",
-  "datum": "2026-12-05",
-  "opis": "Prva verzija programa IRIS Dobavljač — rad komercijaliste, vozača i magacionera na terenu, povezan sa Knjigovodstvom firme.\n- Povezivanje uređaja sa firmom kodom iz Knjigovodstva, prijava korisnika PIN-om, uloge (komercijalista, šef, vozač, magacioner, administrator); komercijalista vidi samo svoje kupce i dokumente.\n- Rad bez mreže: katalog, kupci i cijene su na uređaju; porudžbine i zapisi se šalju čim veza postoji, svaki tačno jednom.\n- Katalog sa slikama, opisom, pakovanjima i zalihom, pretraga, kategorije i barkod; svi proizvodi su dostupni i kod velikih kataloga.\n- Kupci i objekti kupca sa karticom pred posjetu (dug, limit, rok plaćanja, posljednje porudžbine); nabavne cijene i marže ne dolaze na uređaj.\n- Poručivanje u posjeti: cijene i rabati po kupcu, akcije, kreditni limit sa traženjem odobrenja, potpis kupca, porudžbina iz teksta poruke i Bluetooth čitač barkoda.\n- Izvoz porudžbine i kartona proizvoda u PDF, Excel i Word na četiri jezika; dijeljenje i slanje e-poštom firme samo na adrese kupca iz Knjigovodstva.\n- Prezentacija novih proizvoda, tabela proizvod × objekat, plan posjeta, ciljevi komercijaliste, pregledi prometa i poruke kupcima.\n- Teren: lokacija posjete, fotografija police, kontrolne liste, obavezni asortiman, povrat i reklamacija — sve kao nacrt koji Knjigovodstvo potvrđuje.\n- Vozač i magacioner: komisioniranje, utovar po danu i potvrda isporuke sa fotografijom otpremnice.\n- Prijedlozi izmjena proizvoda, kupaca i objekata idu Knjigovodstvu na odobrenje.\n- Porudžbine koje je kupac poslao sam (veza firmi ili stranica za poručivanje) vidljive su komercijalisti kupca sa stanjem obrade.\n- Jezik programa: crnogorski, engleski, ruski i turski; automatsko ažuriranje na računaru i telefonu.",
-  "paket": "dobavljac-paket-2.7.0.json.gz",
-  "sha256": "8548648ed09d92f352ff09748792c772e7c5bd1d1ecd5095a0ed83fc910ddb63",
-  "velicina": 1138302,
+  "verzija": "2.7.1",
+  "datum": "2026-12-06",
+  "opis": "Novo u IRIS Dobavljaču 2.7.1.\n- Slike proizvoda za cio katalog: administrator uvozi folder slika, telefoni preuzimaju samo sličice koje nemaju.\n- Pločica proizvoda ima −/+, cijenu za izabranog kupca i „Zadnji put\" (datum i količina posljednje porudžbine).\n- Predložena količina po prosjeku posljednje tri porudžbine, „Prihvati sve\" i „Zaboravili ste?\" prije slanja.\n- Kartica kupca: pokazatelji, kreditni okvir, otvorene fakture po starosti i brze radnje (poziv, navigacija, e-pošta, Viber).\n- Posjeta: preskakanje sa razlogom, tajmer i boje u planu dana; spisak kupaca po udaljenosti; plan dana kao spisak ili karta sa redoslijedom obilaska.\n- Skeniranje kroz police kamerom ili čitačem: količina odmah, nepoznat barkod se može predložiti Knjigovodstvu.\n- Tablet i računar: korpa stalno desno, detalj proizvoda u bočnom panelu.\n- „Isprobaj (30 dana)\": rad sa primjerom podataka bez povezivanja sa firmom, uz uvoz i izvoz svojih kupaca i proizvoda.\n- Telefon: dugme Nazad vraća na prethodni ekran, tastatura ne pokriva polja i dugmad, tabele imaju natpise kolona, jasna poruka kad nema veze.",
+  "paket": "dobavljac-paket-2.7.1.json.gz",
+  "sha256": "3703270764197fa9b98a906fa0071a554c897a15ccea535f0983cd29a55759d6",
+  "velicina": 3921336,
   "apk": "Dobavljac.apk",
-  "apkSha256": "da4c0beb24804a645bd49277ff2d0e060891c7e73970e24fa643430e1737475a",
-  "apkVelicina": 24593288
+  "apkSha256": "12bd5e8301fd15b9bd76a4fdbb53f49fa0e5058ecff9e485dba49972fb260d2d",
+  "apkVelicina": 27532828
 }
