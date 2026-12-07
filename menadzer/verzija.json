@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.16",
-  "datum": "2026-12-06",
-  "opis": "Upozorenja kasa: jedno brisanje računa prikazuje se jednom.\n- Obrisan račun se prikazuje kao jedno upozorenje vrste „Brisanje računa\", sa stavkama i razlogom; do sada je isti račun stizao iz prometa kase, iz upozorenja kase i iz zaključka smjene i prikazivao se tri puta.\n- Upozorenje kase o obrisanom računu vodi se kao brisanje računa, a ne kao brisanje stavke.\n- Uklonjene stavke koje je kasa javila u trenutku uklanjanja ne ponavljaju se poslije zaključka smjene.",
-  "paket": "menadzer-paket-2.7.16.json.gz",
-  "sha256": "9497af86ac1f266ac16a77f1d7c3edbd4936ef465b71443e6d8b3f1177128e14",
-  "velicina": 2917677,
+  "verzija": "2.7.17",
+  "datum": "2026-12-07",
+  "opis": "Upozorenja kasa: zbir brisanja na dnu spiska; crveni X zatvara prozore.\n- Na dnu spiska upozorenja: broj i iznos obrisanih računa i uklonjenih stavki, za svaki dan posebno i ukupno.\n- Crveni X u gornjem desnom uglu zatvara otvoreni prozor.",
+  "paket": "menadzer-paket-2.7.17.json.gz",
+  "sha256": "d20714d1e39de9111b7894edbb00af0b6c54dcdf24633f0dae0781d2b6f399b5",
+  "velicina": 2920423,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "059bfed546f0c25a60400bceeab322a43da668781bb5f2f68b863a9a7f0d8a84",
-  "apkVelicina": 26274657
+  "apkSha256": "113b196dbdd4527ce24e77c8c0a27b08222f88d60da19e4d1b767977a3b7525a",
+  "apkVelicina": 26275713
 }
