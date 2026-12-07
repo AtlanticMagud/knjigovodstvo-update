@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.22",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.22.zip",
+  "verzija": "2.7.23",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.23.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "444b0371700f7876632352d190a87d80a11c8059d0ed94c4bb9e553ead9386fc",
+  "sha256": "84fb5973a7b762de71c88bafa2075f4ee4630be30eadd69317700a2053b88670",
   "obavezno": false,
-  "napomene": "Kase i marketi: kasa marketa može imati i kodove kioska (poslovni prostor i ENU kioska kod Poreske uprave), dugme „Kodovi kioska\". Kodovi stižu kasi sa cjenovnikom; šef kasu prebacuje na kiosk poslije zaključka smjene i računi tada nose kodove kioska.\nENU kioska ne može biti ENU za fakture.\nKase dobijaju punu adresu prodajnog mjesta (Adresa i Grad objekta) za zaglavlje računa i izvještaja.\nBroj kalkulacije dodjeljuje samo glavni računar. Kalkulacija unesena na drugom računaru dobija privremeni broj dok je glavni ne primi, pa se isti broj više ne može dodijeliti dvaput (Magud_01042, 16.11. i 05.12.).",
+  "napomene": "Kase i objekti: vaga se podešava za cijeli objekat (dugme „Vaga\") i važi na svim kasama objekta (Kasa 2.7.28).\r\nKase i objekti: kolona „Stanje kase\" — cjenovnik koji kasa ima, razlike cijena, vaga i etikete vage koje kasa ne prepoznaje.\r\nSumnjiv rad (obrisani računi i stavke): na dnu ukupan zbir za period i za danas.\r\nProzori se zatvaraju crvenim dugmetom ✕ Zatvori u gornjem desnom uglu.",
   "datum": "2026-12-07",
-  "sha256Android": "ad865d26b52f7af36f699479af962ccf8d2f83ff788daa96c29055315a8daade",
-  "verzijaPrethodna": "2.7.21",
+  "sha256Android": "79b0d99a8e0dfd3fcfa5db6d8986add1d58e7764a9761690927e6985406fc247",
+  "verzijaPrethodna": "2.7.22",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
