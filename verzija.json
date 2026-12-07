@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.21",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.21.zip",
+  "verzija": "2.7.22",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.22.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "441bdd8385544268110369e9e723ec22ef1a6b89b56d393dd995debeef3967a3",
+  "sha256": "444b0371700f7876632352d190a87d80a11c8059d0ed94c4bb9e553ead9386fc",
   "obavezno": false,
-  "napomene": "Ekran Artikli se otvara znatno brže (na velikoj bazi ranije i do 10 sekundi).\nGlavni računar više ne zastaje na svaka dva minuta dok razmjenjuje cijene sa kasama: cjenovnik za kase se ponovo priprema samo kad se promijene cijene, artikli, akcije, kase ili objekti.\nNa ostalim računarima firme preuzimanje baze sa glavnog računara traje oko dvije sekunde umjesto petnaestak.\nKatalog za IRIS Dobavljač se priprema brže.\nZa IRIS Dobavljač 2.7.1 Knjigovodstvo šalje zadnju porudžbinu i prosječnu količinu po proizvodu i kupcu, i otvorene fakture kupca po starosti; uređaj sa starijom verzijom Dobavljača te podatke ne dobija dok se ne ažurira.",
-  "datum": "2026-12-06",
-  "sha256Android": "106f7fad5fef9029c4f0362951baf79ba6d3459c1d9957d7464971f2d9327348",
-  "verzijaPrethodna": "2.7.20",
+  "napomene": "Kase i marketi: kasa marketa može imati i kodove kioska (poslovni prostor i ENU kioska kod Poreske uprave), dugme „Kodovi kioska\". Kodovi stižu kasi sa cjenovnikom; šef kasu prebacuje na kiosk poslije zaključka smjene i računi tada nose kodove kioska.\nENU kioska ne može biti ENU za fakture.\nKase dobijaju punu adresu prodajnog mjesta (Adresa i Grad objekta) za zaglavlje računa i izvještaja.\nBroj kalkulacije dodjeljuje samo glavni računar. Kalkulacija unesena na drugom računaru dobija privremeni broj dok je glavni ne primi, pa se isti broj više ne može dodijeliti dvaput (Magud_01042, 16.11. i 05.12.).",
+  "datum": "2026-12-07",
+  "sha256Android": "ad865d26b52f7af36f699479af962ccf8d2f83ff788daa96c29055315a8daade",
+  "verzijaPrethodna": "2.7.21",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
