@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.17",
+  "verzija": "2.7.18",
   "datum": "2026-12-07",
-  "opis": "Upozorenja kasa: zbir brisanja na dnu spiska; crveni X zatvara prozore.\n- Na dnu spiska upozorenja: broj i iznos obrisanih računa i uklonjenih stavki, za svaki dan posebno i ukupno.\n- Crveni X u gornjem desnom uglu zatvara otvoreni prozor.",
-  "paket": "menadzer-paket-2.7.17.json.gz",
-  "sha256": "d20714d1e39de9111b7894edbb00af0b6c54dcdf24633f0dae0781d2b6f399b5",
-  "velicina": 2920423,
+  "opis": "Upozorenja kasa: uklonjena stavka se prikazuje jednom.\n- Stavka uklonjena sa računa prikazuje se kao jedno upozorenje; do sada se u nekim slučajevima ista stavka vidjela dva puta (u trenutku uklanjanja i još jednom kad je račun izdat).\n- Dupli redovi koji su već na uređaju više se ne prikazuju.",
+  "paket": "menadzer-paket-2.7.18.json.gz",
+  "sha256": "98bb21dd4232c0cfe3da1aa86020219ecb82eee322967cd1fda85fa822d1c7ac",
+  "velicina": 2920847,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "113b196dbdd4527ce24e77c8c0a27b08222f88d60da19e4d1b767977a3b7525a",
-  "apkVelicina": 26275713
+  "apkSha256": "3f0508bedd2aa1868fccff7601a79b39ecd61e511848afe222f6df2f63d54691",
+  "apkVelicina": 26276325
 }
