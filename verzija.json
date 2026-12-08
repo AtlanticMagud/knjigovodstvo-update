@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.23",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.23.zip",
+  "verzija": "2.7.24",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.24.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "84fb5973a7b762de71c88bafa2075f4ee4630be30eadd69317700a2053b88670",
+  "sha256": "099d44a978fd36f4a022154e73899e170c32493e0f18b0e3312fd4c61fa1db15",
   "obavezno": false,
-  "napomene": "Kase i objekti: vaga se podešava za cijeli objekat (dugme „Vaga\") i važi na svim kasama objekta (Kasa 2.7.28).\r\nKase i objekti: kolona „Stanje kase\" — cjenovnik koji kasa ima, razlike cijena, vaga i etikete vage koje kasa ne prepoznaje.\r\nSumnjiv rad (obrisani računi i stavke): na dnu ukupan zbir za period i za danas.\r\nProzori se zatvaraju crvenim dugmetom ✕ Zatvori u gornjem desnom uglu.",
-  "datum": "2026-12-07",
-  "sha256Android": "79b0d99a8e0dfd3fcfa5db6d8986add1d58e7764a9761690927e6985406fc247",
-  "verzijaPrethodna": "2.7.22",
+  "napomene": "Novo: Iznajmljivanje (Usluge → Iznajmljivanje) — za sve što se izdaje: vozila i plovila, smještaj, oprema i mašine, prostor i ostalo. Rezervacije, izdavanje i povrat sa zapisnikom, brojač po izboru (km, radni sati, kWh…), kaucije, kalendar zauzetosti i faktura iz najma.\nPDF trgovačke knjige i velikih izvještaja pravi se za par sekundi (trgovačka knjiga svih objekata ranije oko 14 s).\nKartica konta: kad nema knjiženja, objašnjava zašto (npr. mjeseci još nijesu proknjiženi) i nudi „Proknjiži mjesec\".\nNovo: automatsko knjiženje završenih mjeseci (Finansije → Proknjiži mjesec, kvačica „Knjiži automatski\"). Kad je uključeno, kartice konta, bruto bilans, dnevnik i završni račun su uvijek spremni; ručni nalozi ostaju, zaključan mjesec se knjiži samo prvi put.\nUnos izlaznih faktura više ne usporava kako faktura ima više (niz od nekoliko hiljada faktura ranije do 0,6 s po fakturi, sada ispod 0,01 s).\nIzbor mjeseca na ekranima Računi kase i Dobavljači: isti izbor mjeseca kao na ostalim ekranima.",
+  "datum": "2026-12-08",
+  "sha256Android": "12f91bd05505a2c63679fe19961e1e5d50994758d7c51043d790b072e28c9013",
+  "verzijaPrethodna": "2.7.23",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
