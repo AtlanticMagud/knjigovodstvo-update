@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.18",
-  "datum": "2026-12-07",
-  "opis": "Upozorenja kasa: uklonjena stavka se prikazuje jednom.\n- Stavka uklonjena sa računa prikazuje se kao jedno upozorenje; do sada se u nekim slučajevima ista stavka vidjela dva puta (u trenutku uklanjanja i još jednom kad je račun izdat).\n- Dupli redovi koji su već na uređaju više se ne prikazuju.",
-  "paket": "menadzer-paket-2.7.18.json.gz",
-  "sha256": "98bb21dd4232c0cfe3da1aa86020219ecb82eee322967cd1fda85fa822d1c7ac",
-  "velicina": 2920847,
+  "verzija": "2.7.19",
+  "datum": "2026-12-09",
+  "opis": "Dnevni izvještaj kasa: pregled po filterima i gotovina.\n- Upozorenja kasa → Dnevni izvještaj: pored pregleda po datumu, pregled po periodu, marketu, kasi, kasiru i vrsti, sa spiskom upozorenja na istom mjestu.\n- Novi dio „Gotovina“: početni depozit, podizanja, predaje kasira, predaja pazara uz zaključak i obračun kasira.\n- Smjene: predaja pazara i iznos koji ostaje u kasi.\n- PDF i Excel nose izabrane filtere.",
+  "paket": "menadzer-paket-2.7.19.json.gz",
+  "sha256": "20050290ddc58dba6edb1290b86092725a1f2f2ca7b9eb81f4f1f9913767c336",
+  "velicina": 2926385,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "3f0508bedd2aa1868fccff7601a79b39ecd61e511848afe222f6df2f63d54691",
-  "apkVelicina": 26276325
+  "apkSha256": "00fb4106d9c625892934fa4021fc97a51a8cd851dd2fc4d2ee242bf2430609d6",
+  "apkVelicina": 26279757
 }
