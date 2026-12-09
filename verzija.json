@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.24",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.24.zip",
+  "verzija": "2.7.25",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.25.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "099d44a978fd36f4a022154e73899e170c32493e0f18b0e3312fd4c61fa1db15",
+  "sha256": "9948551f8f6fb26b53b44b982c9a9107ceca10ebea156ec1c5aaa2e4c2b9edd0",
   "obavezno": false,
-  "napomene": "Novo: Iznajmljivanje (Usluge → Iznajmljivanje) — za sve što se izdaje: vozila i plovila, smještaj, oprema i mašine, prostor i ostalo. Rezervacije, izdavanje i povrat sa zapisnikom, brojač po izboru (km, radni sati, kWh…), kaucije, kalendar zauzetosti i faktura iz najma.\nPDF trgovačke knjige i velikih izvještaja pravi se za par sekundi (trgovačka knjiga svih objekata ranije oko 14 s).\nKartica konta: kad nema knjiženja, objašnjava zašto (npr. mjeseci još nijesu proknjiženi) i nudi „Proknjiži mjesec\".\nNovo: automatsko knjiženje završenih mjeseci (Finansije → Proknjiži mjesec, kvačica „Knjiži automatski\"). Kad je uključeno, kartice konta, bruto bilans, dnevnik i završni račun su uvijek spremni; ručni nalozi ostaju, zaključan mjesec se knjiži samo prvi put.\nUnos izlaznih faktura više ne usporava kako faktura ima više (niz od nekoliko hiljada faktura ranije do 0,6 s po fakturi, sada ispod 0,01 s).\nIzbor mjeseca na ekranima Računi kase i Dobavljači: isti izbor mjeseca kao na ostalim ekranima.",
-  "datum": "2026-12-08",
-  "sha256Android": "12f91bd05505a2c63679fe19961e1e5d50994758d7c51043d790b072e28c9013",
-  "verzijaPrethodna": "2.7.23",
+  "napomene": "Uvoz izvoda banke: dobavljač se više ne dodjeljuje po iznosu otvorene fakture. Do sada je uplata primaocu koji nije prepoznat mogla dobiti dobavljača samo zato što jedna njegova otvorena faktura ima isti iznos, pa je bila proknjižena pogrešnom dobavljaču.\nRačun primaoca se pamti samo iz plaćanja koje je potvrdio korisnik ili je prepoznato po PIB-u. Ako je isti račun vezan za više dobavljača, ne koristi se za prepoznavanje.\nNaziv dobavljača se traži u nazivu primaoca, ne u svrsi plaćanja. Jedna riječ naziva nije dovoljna (fizičko lice istog imena, riječ unutar druge riječi).\nPregled prije unosa (Obaveze → Uvoz izvoda iz banke): unaprijed su označene samo sigurne stavke — PIB, upamćen račun, pravilo banke, naziv uz tačan iznos jednog otvorenog računa. Predlog samo po nazivu se potvrđuje kvačicom. Kad račun primaoca nije među poznatim računima izabranog dobavljača, program traži potvrdu prije unosa.\nBanka → Transakcije: upozorenje i spisak proknjiženih uplata kod kojih primalac na izvodu nije dobavljač plaćanja, sa razlogom uz svaku stavku. Pogrešno knjiženje se ispravlja sa „↩ poništi\" i ponovnim knjiženjem pravom dobavljaču (na glavnom računaru).\nRaniji predlozi po iznosu koji čekaju knjiženje su uklonjeni — te stavke su ponovo neprepoznate. Proknjižena plaćanja program ne mijenja sam.",
+  "datum": "2026-12-09",
+  "sha256Android": "93857f5794e31e4025d2e34d1fa043da2688818a2d29f517b4c233c2dcdb7bb2",
+  "verzijaPrethodna": "2.7.24",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
