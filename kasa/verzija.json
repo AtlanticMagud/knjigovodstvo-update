@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.28",
-  "datum": "2026-12-07",
-  "napomene": "Vaga se podešava u Knjigovodstvu za cijeli market; JIKR na računu; crveni X zatvara prozore.\n- Podešavanja vage (čitanje barkoda sa vage i pravila) koja Knjigovodstvo odredi za market važe na svim kasama tog marketa.\n- Kasa javlja Knjigovodstvu koji cjenovnik ima, razlike cijena i etikete vage koje ne prepoznaje.\n- Na ekranu kase više nema obavještenja o obrisanom računu; evidencija i upozorenja ostaju.\n- Obrisani računi: na dnu ukupan iznos i zbir po danu.\n- Crveni X u gornjem desnom uglu zatvara otvoreni prozor.\n- Kasa čeka odgovor Poreske uprave do 4 sekunde prije štampe računa (do sada 3), da JIKR stigne na štampani račun.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.28.zip",
-  "sha256": "9c1ca99a5b1671edc2dd45ad4d2a2928249d263ef84b2d85275cd36455adeb58",
-  "velicina": 2034097,
+  "verzija": "2.7.29",
+  "datum": "2026-12-09",
+  "napomene": "Depozit ujutru, jedna smjena dnevno, predaja pazara uz zaključak.\n- Na početku dana kasa traži početni depozit; predlog je iznos ostavljen u kasi na posljednjem zaključku.\n- Zamjena kasira: Predaja gotovine — prebrojani iznos se podiže iz kase, bez zaključka smjene.\n- Zaključak (Z): upisuje se iznos koji ostaje u kasi, ostatak je predaja pazara. Na ispisu: Predaja pazara i Ostaje u kasi.\n- Poruka kad gotovina u kasi pređe granicu (podrazumijevano 1.000 €): potrebna je predaja pazara.\n- Menadžer vidi predaju pazara, iznos koji ostaje u kasi, depozite i podizanja.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.29.zip",
+  "sha256": "4c73c6850056cd92402838e983e0028ff3c188a07f6281ef373fa2a0d1cfc6f4",
+  "velicina": 2041534,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.28",
-  "sha256Android": "98dec33cea23efe608322c8d712b25f406a771c1995c47b3d4704762580d0689"
+  "verzijaAndroid": "2.7.29",
+  "sha256Android": "c9a80cbd9452c66f073c583ee7fd65b2bd11aeaffa77a86bcbd9217343eaa91c"
 }
