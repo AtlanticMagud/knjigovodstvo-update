@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.30",
+  "verzija": "2.7.31",
   "datum": "2026-12-10",
-  "napomene": "Brža direktna štampa računa na Windows štampač (uz Setup 2.7.30).\n- Kada je u Podešavanjima → Štampa izabrano „Windows štampač (sirovo)\", račun i otvaranje fioke idu odmah, bez čekanja od 2–3 sekunde.\n- Za ovu brzinu na kasi treba instalirati Setup 2.7.30; bez njega kasa radi kao do sada.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.30.zip",
-  "sha256": "1ee9bab03b5836a5754c83054cd6f0fe84bec9b6d093ac070598c58ae99336c7",
-  "velicina": 2041860,
+  "napomene": "Pretraga po nazivu na manjem ekranu i kopija računa direktnom štampom.\n- Na ekranu 1366×768 spisak nađenih artikala (npr. „kesa\") se vidi ispod polja Šifra / barkod.\n- Kopija računa (Zadnji, Računi → Kopija) ide direktnom štampom kad je uključena — QR čitljiv.\n- Nova kasa odmah prepoznaje dosadašnje šifre sa vage, bez „Vrati cijene iz paketa\".",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.31.zip",
+  "sha256": "562918f86274521632beb1041876a8738459d8ccf2360aa4f2caa050b24e096a",
+  "velicina": 2042220,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.30",
-  "sha256Android": "f554a2b6bd097ec93b4146719046ebde9901a5b0d96cf75d55cb5295182b66c9"
+  "verzijaAndroid": "2.7.31",
+  "sha256Android": "cba3ecd1a910e8884463d3d54036c16109b08630a48bc96c818a3e4e655256c2"
 }
