@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.33",
+  "verzija": "2.7.34",
   "datum": "2026-12-12",
-  "napomene": "Podaci prodaje za poručivanje robe u Menadžeru.\n- Pregled prodaje po artiklu koji kasa šalje Menadžeru i Knjigovodstvu nosi i broj računa i vrijeme prve i posljednje prodaje artikla u danu. Menadžer 2.7.20 iz toga predlaže poručivanje i vidi nestašicu u toku dana.\n- Rad na kasi se ne mijenja.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.33.zip",
-  "sha256": "d50ee2edde4b6215b3f24a9febc90cfabd8e743dd64a154783bf310c66f4f32a",
-  "velicina": 2049030,
+  "napomene": "Predaja i preuzimanje smjene, zaključak dana na jednom ekranu, tastatura na ekranu, brža prijava.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.34.zip",
+  "sha256": "b6fa9e876060d857d6f0c38bf5457ec91ec1e04631873ae743c735795e57418d",
+  "velicina": 2072529,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.33",
-  "sha256Android": "9d583688026c95550404988f1e14bc8982ed63fc5f40ab585da62ec5f75cc7a3"
+  "verzijaAndroid": "2.7.34",
+  "sha256Android": "910b157982fc93a1f34ced74cf4908f09df706612245f1141091bfb731eb7cc4"
 }
