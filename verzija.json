@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.26",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.26.zip",
+  "verzija": "2.7.27",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.27.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "0a6aab20933b3fc0eb7ea1ed3d92c2fa2decdd818df794889b07b5856c4660ec",
+  "sha256": "70e37f0109305dd7c4b126460c7f6e19e627ed71823301aa9bedab76e3799f61",
   "obavezno": false,
-  "napomene": "Novo: samostalni kiosk (Cjenovnik → Kase i objekti). Radnja koja je kod Poreske uprave prijavljena kao kiosk postaje kiosk dugmetom „Postani kiosk\": ostaje isti objekat — cijene, lager, kalkulacije, pazari i trgovačka knjiga ostaju, a kase objekta postaju kase kioska sa istim kodovima (PJ, ENU) i to dobijaju sa sljedećim cjenovnikom.\nVrsta kioska (čl. 35b) i roba dozvoljena nedjeljom i praznikom upisuju se u „Podesi kiosk\". Dok roba nije izabrana, kasa kioska nedjeljom samo upozorava.\n„Vrati u objekat\" vraća samostalni kiosk u market; vrsta kioska, roba i radno vrijeme ostaju upisani.\nRegistar firme na serveru se usklađuje sam: mijenja se samo vrsta objekta, kase i radno vrijeme ostaju.",
-  "datum": "2026-12-09",
-  "sha256Android": "c45c3cb164305af96b013a699e36a539b90e42eed8c245786fef904a424cc144",
-  "verzijaPrethodna": "2.7.25",
+  "napomene": "Zaštita od pogrešne cijene: kad nova prodajna cijena odskače više od 3 puta od dosadašnje, kad nabavna odskače više od 3 puta od posljednje, ili je prodajna ispod nabavne ili preko 5 nabavnih, program pita prije upisa („Ispravi\" / „Ipak sačuvaj\"; Enter ne potvrđuje cijenu). Važi za ručnu cijenu, marže po stavci, ručni unos fakture, ulaz robe, nivelaciju, uvoz šifarnika i slanje cijena kasama; potvrđeno odstupanje se bilježi.\nKnjige: izvoz knjige ulaznih računa za knjigovođu nosi natpis i ime fajla „KUF\"; zvanični U-RAČ i I-RAČ su jasno odvojeni. KIF u izvozu ima kontrolni red.\nKnjižna odobrenja: upozorenje kad objekat u mjesecu ima negativan ulaz (odobrenja veća od primljene robe) i pitanje pri unosu odobrenja na objekat. Odobrenja se više ne vode kao roba na lageru.\nPazari: upozorenje za dan u kome je objekat radio, a pazar nije unesen.\nPlate: upozorenje kad je bruto ispod najniže osnovice doprinosa i za radnika sa satima ispod fonda; IOPPD iz obračuna koji nije zaključen nosi „NACRT\" u imenu fajla; dugme „Zaključi obračun\" je vidljivo.\nKase i objekti: „Naziv na štampi (kasa)\" uz objekat (npr. Kiosk 1) — kasa ga dobija sa sljedećim cjenovnikom.",
+  "datum": "2026-12-12",
+  "sha256Android": "8e20cd40587c6c07cf11a4bf1d587724baf0e8209098940bfa924f8b38ab4ba0",
+  "verzijaPrethodna": "2.7.26",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
