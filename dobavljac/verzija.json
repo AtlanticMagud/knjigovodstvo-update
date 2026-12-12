@@ -1,11 +1,11 @@
 {
-  "verzija": "2.7.2",
+  "verzija": "2.7.3",
   "datum": "2026-12-12",
-  "opis": "Novo u IRIS Dobavljaču 2.7.2.\n- Porudžbina koju je kupac poslao iz IRIS Menadžera može uz svaki proizvod nositi koliko je kupac prodao u posljednjih 30 dana i koliko ima na polici, ako je kupac to uključio za vezu sa vašom firmom. Podatak je vidljiv u porudžbini „poslao kupac\" i služi za planiranje isporuka.",
-  "paket": "dobavljac-paket-2.7.2.json.gz",
-  "sha256": "0f85647e57c42ce32ba60f3270db68f40ec7f9379e629cdd202c4e40b7db02b3",
-  "velicina": 3921011,
+  "opis": "Novo u IRIS Dobavljaču 2.7.3.\n- Stanje i oznaka „Nema na stanju\" odnose se na objekat iz kojeg porudžbina ide („Iz objekta\"), ne uvijek na glavni.\n- Porudžbina koja ne prođe zbog licence firme pokazuje „nije poslato — licenca firme ne važi\", a ne „čeka slanje\". Kad licenca opet važi, porudžbine odlaze same.",
+  "paket": "dobavljac-paket-2.7.3.json.gz",
+  "sha256": "d538f2b412a05d1c20503076aa75a94a2b11ebecf7ae549b0c012de9664585f3",
+  "velicina": 3924588,
   "apk": "Dobavljac.apk",
-  "apkSha256": "82d1acbc9847f2f57f8c2dded91a396ddf592fdec1b44389ee463aaccc91dbf7",
-  "apkVelicina": 27533104
+  "apkSha256": "946874af957c747eb2e626ceba77a22ed18ec37750a308c2b18cf5da776954d5",
+  "apkVelicina": 27535052
 }
