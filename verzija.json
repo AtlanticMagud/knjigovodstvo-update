@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.28",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.28.zip",
+  "verzija": "2.7.29",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.29.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "1c804e4a522b7a0276bcfbe3085c01455050bfdc9b0a8931c8fd5c1e01e723ce",
+  "sha256": "708d34d5de04e94bf728373dd5fb45c5972203997e9969f11b0bd1be5033be4c",
   "obavezno": false,
-  "napomene": "Novo: veza artikla sa kasom (Artikli → „Veza artikala sa kasom\"). Artikal sa fakture dobavljača i artikal kase povezuju se kao isti proizvod, sa brojem komada u pakovanju. Program predlaže artikle kase po nazivu; veza se potvrđuje ili odbija jednim klikom i važi za sve markete.\nKad barkod sa fakture odgovara tačno jednom artiklu kase, veza se upisuje sama. Veze potvrđene u Menadžeru stižu u Knjigovodstvo, i obrnuto; razmjenjuju se i među računarima firme.\nNa osnovu tih veza Menadžer 2.7.20 predlaže poručivanje robe po marketu i dobavljaču iz prodaje sa kasa.\nKnjigovodstvo dobavljača prosljeđuje komercijalisti u IRIS Dobavljaču prodaju kupca u 30 dana i zalihu na polici kad ih kupac podijeli uz porudžbinu.",
+  "napomene": "Veza artikala sa kasom (Artikli): isti proizvod se sada može povezati sa više dobavljača — poslije potvrde artikal kase ostaje na spisku i odmah nudi drugog dobavljača.\nPretraga artikla kase obuhvata i već povezane artikle, pa se povezanom artiklu dodaje dobavljač ili ispravlja broj komada („Sačuvaj broj\"), bez ukidanja veze.\nU svakom redu je i ručna pretraga artikla sa fakture, za artikle za koje program nema prijedlog; tako se može vezati i ranije odbijen par.\nArtikal sa fakture koji je u šifarniku kase već drugi artikal ne može se vezati, da dva proizvoda ne bi dijelila istu nabavku.",
   "datum": "2026-12-12",
-  "sha256Android": "b95e4b76e865d1158e2df80f19d03167a1649b332ed42db603d4d9409bb44fff",
-  "verzijaPrethodna": "2.7.27",
+  "sha256Android": "d97298f0fe173d650ea383cf3c7291156cf1cf443414e9bc339dc1fdf0bb5d9b",
+  "verzijaPrethodna": "2.7.28",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
