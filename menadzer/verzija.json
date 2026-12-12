@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.19",
-  "datum": "2026-12-09",
-  "opis": "Dnevni izvještaj kasa: pregled po filterima i gotovina.\n- Upozorenja kasa → Dnevni izvještaj: pored pregleda po datumu, pregled po periodu, marketu, kasi, kasiru i vrsti, sa spiskom upozorenja na istom mjestu.\n- Novi dio „Gotovina“: početni depozit, podizanja, predaje kasira, predaja pazara uz zaključak i obračun kasira.\n- Smjene: predaja pazara i iznos koji ostaje u kasi.\n- PDF i Excel nose izabrane filtere.",
-  "paket": "menadzer-paket-2.7.19.json.gz",
-  "sha256": "20050290ddc58dba6edb1290b86092725a1f2f2ca7b9eb81f4f1f9913767c336",
-  "velicina": 2926385,
+  "verzija": "2.7.20",
+  "datum": "2026-12-12",
+  "opis": "Poručivanje robe za markete na osnovu prodaje sa kasa i faktura.\n- Nov ekran „Poručivanje\" (Nabavka): menadžer bira markete, a program po dobavljaču predlaže šta i koliko naručiti — iz prodaje sa kasa, dana do sljedeće isporuke, robe na putu i onoga što je stiglo fakturom od posljednje isporuke.\n- Kad isti proizvod nudi više dobavljača, prijedlog pokazuje alternativu i cijenu iz kataloga dobavljača povezanog preko IRIS-a.\n- „Praćenje robe\": prodaja 7 i 30 dana, posljednja prodaja, procjena zalihe i dana do nestanka, roba koja se ne prodaje.\n- „Narudžbe i fakture\": koja je narudžba stigla fakturom, djelimično ili još nije.\n- „Povezivanje artikala\": artikal sa fakture i artikal kase kao isti proizvod, sa brojem komada u pakovanju; potvrđuje menadžer ili Knjigovodstvo, veza važi za sve markete.\n- Uz porudžbinu preko IRIS-a može ići prodaja u 30 dana i zaliha na polici, samo za vezu na kojoj to uključi admin ili direktor.",
+  "paket": "menadzer-paket-2.7.20.json.gz",
+  "sha256": "53148e61588878dd4596fe10958f82dd6e4bf5897a5c6e11fc6b35ff30156287",
+  "velicina": 2959077,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "00fb4106d9c625892934fa4021fc97a51a8cd851dd2fc4d2ee242bf2430609d6",
-  "apkVelicina": 26279757
+  "apkSha256": "d08d41e8205923213a926492f74b17311649bd0ba26dd138d824ead3cb71d9a5",
+  "apkVelicina": 26301917
 }
