@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.29",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.29.zip",
+  "verzija": "2.7.30",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.30.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "708d34d5de04e94bf728373dd5fb45c5972203997e9969f11b0bd1be5033be4c",
+  "sha256": "57e87a2230a990e40868dd02e8a083c3922617e22bb742f4e866c82db70f4b9f",
   "obavezno": false,
-  "napomene": "Veza artikala sa kasom (Artikli): isti proizvod se sada može povezati sa više dobavljača — poslije potvrde artikal kase ostaje na spisku i odmah nudi drugog dobavljača.\nPretraga artikla kase obuhvata i već povezane artikle, pa se povezanom artiklu dodaje dobavljač ili ispravlja broj komada („Sačuvaj broj\"), bez ukidanja veze.\nU svakom redu je i ručna pretraga artikla sa fakture, za artikle za koje program nema prijedlog; tako se može vezati i ranije odbijen par.\nArtikal sa fakture koji je u šifarniku kase već drugi artikal ne može se vezati, da dva proizvoda ne bi dijelila istu nabavku.",
+  "napomene": "Zalihe za Menadžer, kasu i server više ne sadrže zbirne stavke knjižnih odobrenja („KNJIZNO ODOBRENJE - PDV x%\"). Odobrenje nije roba: jedno odobrenje pomnoženo brojem odobrenja objekta davalo je u Menadžeru vrijednost zalihe Atlantic 2 od oko −722.000 €.\nEkran Lager u Knjigovodstvu ih ne prikazuje već od 2.7.27; sada su i fajlovi za druge programe isti kao ekran.",
   "datum": "2026-12-12",
-  "sha256Android": "d97298f0fe173d650ea383cf3c7291156cf1cf443414e9bc339dc1fdf0bb5d9b",
-  "verzijaPrethodna": "2.7.28",
+  "sha256Android": "8c938b3e510fd5c08a6b0399ba7711505d65878b70cfb3ff15b72c99d49d6bd0",
+  "verzijaPrethodna": "2.7.29",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
