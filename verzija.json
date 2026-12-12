@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.27",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.27.zip",
+  "verzija": "2.7.28",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.28.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "70e37f0109305dd7c4b126460c7f6e19e627ed71823301aa9bedab76e3799f61",
+  "sha256": "1c804e4a522b7a0276bcfbe3085c01455050bfdc9b0a8931c8fd5c1e01e723ce",
   "obavezno": false,
-  "napomene": "Zaštita od pogrešne cijene: kad nova prodajna cijena odskače više od 3 puta od dosadašnje, kad nabavna odskače više od 3 puta od posljednje, ili je prodajna ispod nabavne ili preko 5 nabavnih, program pita prije upisa („Ispravi\" / „Ipak sačuvaj\"; Enter ne potvrđuje cijenu). Važi za ručnu cijenu, marže po stavci, ručni unos fakture, ulaz robe, nivelaciju, uvoz šifarnika i slanje cijena kasama; potvrđeno odstupanje se bilježi.\nKnjige: izvoz knjige ulaznih računa za knjigovođu nosi natpis i ime fajla „KUF\"; zvanični U-RAČ i I-RAČ su jasno odvojeni. KIF u izvozu ima kontrolni red.\nKnjižna odobrenja: upozorenje kad objekat u mjesecu ima negativan ulaz (odobrenja veća od primljene robe) i pitanje pri unosu odobrenja na objekat. Odobrenja se više ne vode kao roba na lageru.\nPazari: upozorenje za dan u kome je objekat radio, a pazar nije unesen.\nPlate: upozorenje kad je bruto ispod najniže osnovice doprinosa i za radnika sa satima ispod fonda; IOPPD iz obračuna koji nije zaključen nosi „NACRT\" u imenu fajla; dugme „Zaključi obračun\" je vidljivo.\nKase i objekti: „Naziv na štampi (kasa)\" uz objekat (npr. Kiosk 1) — kasa ga dobija sa sljedećim cjenovnikom.",
+  "napomene": "Novo: veza artikla sa kasom (Artikli → „Veza artikala sa kasom\"). Artikal sa fakture dobavljača i artikal kase povezuju se kao isti proizvod, sa brojem komada u pakovanju. Program predlaže artikle kase po nazivu; veza se potvrđuje ili odbija jednim klikom i važi za sve markete.\nKad barkod sa fakture odgovara tačno jednom artiklu kase, veza se upisuje sama. Veze potvrđene u Menadžeru stižu u Knjigovodstvo, i obrnuto; razmjenjuju se i među računarima firme.\nNa osnovu tih veza Menadžer 2.7.20 predlaže poručivanje robe po marketu i dobavljaču iz prodaje sa kasa.\nKnjigovodstvo dobavljača prosljeđuje komercijalisti u IRIS Dobavljaču prodaju kupca u 30 dana i zalihu na polici kad ih kupac podijeli uz porudžbinu.",
   "datum": "2026-12-12",
-  "sha256Android": "8e20cd40587c6c07cf11a4bf1d587724baf0e8209098940bfa924f8b38ab4ba0",
-  "verzijaPrethodna": "2.7.26",
+  "sha256Android": "b95e4b76e865d1158e2df80f19d03167a1649b332ed42db603d4d9409bb44fff",
+  "verzijaPrethodna": "2.7.27",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
