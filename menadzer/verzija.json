@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.20",
+  "verzija": "2.7.21",
   "datum": "2026-12-12",
-  "opis": "Poručivanje robe za markete na osnovu prodaje sa kasa i faktura.\n- Nov ekran „Poručivanje\" (Nabavka): menadžer bira markete, a program po dobavljaču predlaže šta i koliko naručiti — iz prodaje sa kasa, dana do sljedeće isporuke, robe na putu i onoga što je stiglo fakturom od posljednje isporuke.\n- Kad isti proizvod nudi više dobavljača, prijedlog pokazuje alternativu i cijenu iz kataloga dobavljača povezanog preko IRIS-a.\n- „Praćenje robe\": prodaja 7 i 30 dana, posljednja prodaja, procjena zalihe i dana do nestanka, roba koja se ne prodaje.\n- „Narudžbe i fakture\": koja je narudžba stigla fakturom, djelimično ili još nije.\n- „Povezivanje artikala\": artikal sa fakture i artikal kase kao isti proizvod, sa brojem komada u pakovanju; potvrđuje menadžer ili Knjigovodstvo, veza važi za sve markete.\n- Uz porudžbinu preko IRIS-a može ići prodaja u 30 dana i zaliha na polici, samo za vezu na kojoj to uključi admin ili direktor.",
-  "paket": "menadzer-paket-2.7.20.json.gz",
-  "sha256": "53148e61588878dd4596fe10958f82dd6e4bf5897a5c6e11fc6b35ff30156287",
-  "velicina": 2959077,
+  "opis": "Povezivanje artikala: više dobavljača za isti proizvod i ispravke veze.\n- Poslije potvrde artikal kase ostaje na spisku i odmah nudi drugog dobavljača istog proizvoda.\n- Pretraga artikla kase obuhvata i već povezane artikle: dodaje se dobavljač ili ispravlja broj komada („Sačuvaj broj“), bez ukidanja veze.\n- U svakom redu je i ručna pretraga artikla sa fakture, i za artikle za koje nema prijedloga.\n- Artikal sa fakture koji je u šifarniku kase već drugi artikal ne može se vezati.",
+  "paket": "menadzer-paket-2.7.21.json.gz",
+  "sha256": "30b454975015c4829d3d276e30bfce417faa4dfdfd343505a205a01529732a0b",
+  "velicina": 2961772,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "d08d41e8205923213a926492f74b17311649bd0ba26dd138d824ead3cb71d9a5",
-  "apkVelicina": 26301917
+  "apkSha256": "713539c967005400f5c7f6c5bb7b999d84378cebd7cef4bff560500b1ef59a6c",
+  "apkVelicina": 26304553
 }
