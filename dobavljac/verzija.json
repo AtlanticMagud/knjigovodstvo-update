@@ -1,11 +1,11 @@
 {
-  "verzija": "2.7.1",
-  "datum": "2026-12-06",
-  "opis": "Novo u IRIS Dobavljaču 2.7.1.\n- Slike proizvoda za cio katalog: administrator uvozi folder slika, telefoni preuzimaju samo sličice koje nemaju.\n- Pločica proizvoda ima −/+, cijenu za izabranog kupca i „Zadnji put\" (datum i količina posljednje porudžbine).\n- Predložena količina po prosjeku posljednje tri porudžbine, „Prihvati sve\" i „Zaboravili ste?\" prije slanja.\n- Kartica kupca: pokazatelji, kreditni okvir, otvorene fakture po starosti i brze radnje (poziv, navigacija, e-pošta, Viber).\n- Posjeta: preskakanje sa razlogom, tajmer i boje u planu dana; spisak kupaca po udaljenosti; plan dana kao spisak ili karta sa redoslijedom obilaska.\n- Skeniranje kroz police kamerom ili čitačem: količina odmah, nepoznat barkod se može predložiti Knjigovodstvu.\n- Tablet i računar: korpa stalno desno, detalj proizvoda u bočnom panelu.\n- „Isprobaj (30 dana)\": rad sa primjerom podataka bez povezivanja sa firmom, uz uvoz i izvoz svojih kupaca i proizvoda.\n- Telefon: dugme Nazad vraća na prethodni ekran, tastatura ne pokriva polja i dugmad, tabele imaju natpise kolona, jasna poruka kad nema veze.",
-  "paket": "dobavljac-paket-2.7.1.json.gz",
-  "sha256": "3703270764197fa9b98a906fa0071a554c897a15ccea535f0983cd29a55759d6",
-  "velicina": 3921336,
+  "verzija": "2.7.2",
+  "datum": "2026-12-12",
+  "opis": "Novo u IRIS Dobavljaču 2.7.2.\n- Porudžbina koju je kupac poslao iz IRIS Menadžera može uz svaki proizvod nositi koliko je kupac prodao u posljednjih 30 dana i koliko ima na polici, ako je kupac to uključio za vezu sa vašom firmom. Podatak je vidljiv u porudžbini „poslao kupac\" i služi za planiranje isporuka.",
+  "paket": "dobavljac-paket-2.7.2.json.gz",
+  "sha256": "0f85647e57c42ce32ba60f3270db68f40ec7f9379e629cdd202c4e40b7db02b3",
+  "velicina": 3921011,
   "apk": "Dobavljac.apk",
-  "apkSha256": "12bd5e8301fd15b9bd76a4fdbb53f49fa0e5058ecff9e485dba49972fb260d2d",
-  "apkVelicina": 27532828
+  "apkSha256": "82d1acbc9847f2f57f8c2dded91a396ddf592fdec1b44389ee463aaccc91dbf7",
+  "apkVelicina": 27533104
 }
