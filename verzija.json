@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.31",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.31.zip",
+  "verzija": "2.7.32",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.32.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "9d553212b78ad2cc9c2f4b201817a19e2540202fefe84b390edf99c525120857",
+  "sha256": "10b42f0dedb30bb0cdc37ca50c7a52f47673a6335b158fc6e04f11562147765a",
   "obavezno": false,
-  "napomene": "Zalihe za Menadžer, kasu i server više ne sadrže zbirne stavke knjižnih odobrenja („KNJIZNO ODOBRENJE - PDV x%\"). Odobrenje nije roba: jedno odobrenje pomnoženo brojem odobrenja objekta davalo je u Menadžeru vrijednost zalihe Atlantic 2 od oko −722.000 €.\nEkran Lager u Knjigovodstvu ih ne prikazuje već od 2.7.27; sada su i fajlovi za druge programe isti kao ekran.",
+  "napomene": "Više knjigovođa na istoj firmi preko servera: ispravke glavnog računara drugi računari vide za oko 2 minuta umjesto 10, a radnje koje se rade samo na glavnom (marža skena, izvod, pravila banke, otpis, potvrde iz Menadžera, nalozi sa admin računara) za manje od pola minuta. Preko Google Drive-a ostaje kao do sada.\nLicenca knjigovodstvene agencije sa spiskom firmi klijenata važi i za te firme. Firma bez licence ima probni rad 30 dana, poslije toga samo čitanje i izvoz.\nEkran Dobavljač razmjenjuje samo na glavnom računaru. Zaliha za komercijaliste na terenu umanjena je za rezervacije narudžbi kupaca.",
   "datum": "2026-12-12",
-  "sha256Android": "ee489973b59767e361c4f143f5e10004d73e66253e1b38d74e39120b8a9a99ba",
-  "verzijaPrethodna": "2.7.30",
+  "sha256Android": "c5bea3237af48b793a6b93ea951188abcb559ed2d3e24aec511cdbd0ce869982",
+  "verzijaPrethodna": "2.7.31",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
