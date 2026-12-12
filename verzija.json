@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.30",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.30.zip",
+  "verzija": "2.7.31",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.31.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "57e87a2230a990e40868dd02e8a083c3922617e22bb742f4e866c82db70f4b9f",
+  "sha256": "9d553212b78ad2cc9c2f4b201817a19e2540202fefe84b390edf99c525120857",
   "obavezno": false,
   "napomene": "Zalihe za Menadžer, kasu i server više ne sadrže zbirne stavke knjižnih odobrenja („KNJIZNO ODOBRENJE - PDV x%\"). Odobrenje nije roba: jedno odobrenje pomnoženo brojem odobrenja objekta davalo je u Menadžeru vrijednost zalihe Atlantic 2 od oko −722.000 €.\nEkran Lager u Knjigovodstvu ih ne prikazuje već od 2.7.27; sada su i fajlovi za druge programe isti kao ekran.",
   "datum": "2026-12-12",
-  "sha256Android": "8c938b3e510fd5c08a6b0399ba7711505d65878b70cfb3ff15b72c99d49d6bd0",
-  "verzijaPrethodna": "2.7.29",
+  "sha256Android": "ee489973b59767e361c4f143f5e10004d73e66253e1b38d74e39120b8a9a99ba",
+  "verzijaPrethodna": "2.7.30",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
