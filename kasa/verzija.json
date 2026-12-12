@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.31",
-  "datum": "2026-12-10",
-  "napomene": "Pretraga po nazivu na manjem ekranu i kopija računa direktnom štampom.\n- Na ekranu 1366×768 spisak nađenih artikala (npr. „kesa\") se vidi ispod polja Šifra / barkod.\n- Kopija računa (Zadnji, Računi → Kopija) ide direktnom štampom kad je uključena — QR čitljiv.\n- Nova kasa odmah prepoznaje dosadašnje šifre sa vage, bez „Vrati cijene iz paketa\".",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.31.zip",
-  "sha256": "562918f86274521632beb1041876a8738459d8ccf2360aa4f2caa050b24e096a",
-  "velicina": 2042220,
+  "verzija": "2.7.32",
+  "datum": "2026-12-12",
+  "napomene": "Lakši rad kasira i dnevni izvještaj po ranijem rasporedu.\n- Zamjena kasira: dugme sa imenom kasira vodi pravo na prijavu drugog kasira. Novac ostaje u kasi i ništa se ne upisuje; smjena se broji jednom, na zaključku. Predaja sa iznošenjem novca se uključuje u Podešavanja → Kasiri.\n- Velika količina ili skupa stavka (više od 30 komada ili više od 100 €) upisuje se tek poslije potvrde; granice su u Podešavanjima. Prozorčić „Količina” kreće prazan.\n- Početni depozit: prazno polje više nije 0 (prazna kasa se potvrđuje nulom); iznos koji odskače od ostavljenog traži potvrdu; kad prvi račun otvori smjenu bez depozita, u zaglavlju stoji „Depozit nije upisan” dok se ne upiše.\n- Zaključak: brojanje je obavezno kad kasa ima gotovinu; iznos koji jako odstupa traži ponovno brojanje. Broji se sav novac iz fioke, zajedno sa depozitom.\n- Dnevni izvještaj: naziv objekta (Podešavanja → „Naziv objekta na štampi”, npr. Kiosk 1), redni broj fiskalnog dana, pregled poreza, pregled prometa i kalkulacija gotovine kao na ranijoj kasi.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.32.zip",
+  "sha256": "4ac7972067e05ab7f8ed7d31c3d82b1358d38bf7ebb3ab707c9ac56515976725",
+  "velicina": 2048911,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.31",
-  "sha256Android": "cba3ecd1a910e8884463d3d54036c16109b08630a48bc96c818a3e4e655256c2"
+  "verzijaAndroid": "2.7.32",
+  "sha256Android": "0f02db19c2c6ab3ba876e6a85d45c95532c62e2a1c3f41b0f9e2cf1ea5c00967"
 }
