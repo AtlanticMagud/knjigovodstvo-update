@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.22",
+  "verzija": "2.7.23",
   "datum": "2026-12-13",
-  "opis": "Danas na jednom mjestu, brze radnje, upozorenja kasa bez suvišnih poruka i automatska nabavka.\n- Ekran Danas: lista „Traži odluku\" sa dugmetom u svakom redu (odobrenja, hitna upozorenja kasa, kase van mreže, roba kojoj ističe rok, etikete, novi artikli bez barkoda), promet po marketu danas, juče i isti dan prošle sedmice, naručivanje za danas i zadaci; ostalo je u sklopivom dijelu „Više\".\n- Brze radnje: red „Brzo\" i tasteri F2 (artikal), F3 (faktura) i F4 (cijena) na računaru, traka na dnu ekrana na telefonu; svaki korisnik bira svoje radnje.\n- Upozorenja kasa: odmah stiže samo ono što traži reakciju (storno, brisanje računa preko 30 €, fiskalizacija, kasa van mreže, smjena, neobjašnjena razlika pazara, odstupanje od uobičajenog za kasira); ostalo ide u večernji pregled.\n- Razlika pazara dobija objašnjenje (depozit, novac koji ostaje u kasi, predaja kasira brojana dva puta, kartica i gotovina); za neobjašnjenu razliku pravi se zadatak poslovođi.\n- Ritam dobavljača iz datuma faktura: program predlaže dane isporuke i naručivanja, a korisnik ih prihvata jednim dodirom.\n- Jutarnji nacrti narudžbi iz Poručivanja; roba koja je već u nacrtu ne predlaže se ponovo. Ništa se ne šalje dobavljaču bez potvrde.\n- Etikete: promjena cijene artikla koji je na polici sama ulazi u red za štampu objekta.\n- Barkodovi: uklonjen pregled pokrivenosti; roba na vagu i rinfuz ne prijavljuje se; za nov artikal bez barkoda stiže obavještenje sa unosom kamerom; artikal sa fakture povezan sa artiklom kase koristi njegove barkodove.\n- Meni grupisan po oblastima, dugme Nazad vraća na prethodni ekran, a skeniranje kamerom radi isto na svim ekranima.\n- Ispravke: odobrenje dva direktora, narudžbe koje dobavljač odbije ili djelimično potvrdi, otkazane i izmijenjene narudžbe, prava za trebovanje i prenos.",
-  "paket": "menadzer-paket-2.7.22.json.gz",
-  "sha256": "c07cedd9baae2c20a22f0afe00127d62af3dd28151f9491235a58c0dc4900627",
-  "velicina": 3045670,
+  "opis": "Kartica artikla, kraći meni i automatika koja radi i kad je program zatvoren.\n- Kartica artikla: skeniranje barkoda (kamera, USB čitač na bilo kom ekranu ili taster F2) otvara sve o artiklu na jednom mjestu: cijenu po marketu, zalihu, prodaju za 7 i 30 dana, posljednju isporuku, dobavljače i rokove, sa radnjama jednim dodirom (cijena, etiketa, narudžba, otpis, prebrojavanje, nestašica, zadatak).\n- Meni je grupisan u šest oblasti (Danas, Prodavnice, Roba, Nabavka, Pregledi, Šifarnici i podešavanja); srodni ekrani su kartice unutar grupe, a meni pamti posljednju otvorenu karticu.\n- Dežurni računar: jedan računar sa Menadžerom može da se pokreće sa Windows-om i radi umanjen; on pravi jutarnje nacrte, zadatke i večernji pregled i kad niko nema otvoren program. Za ovu mogućnost potrebno je instalirati Setup 2.7.23; ostalo radi i na postojećoj instalaciji.\n- Zadaci iz signala: nepoznat barkod koji se ponavlja na kasama, artikal u minusu, cijena koja nije stigla na kasu i etikete koje dugo čekaju štampu postaju zadatak poslovođi, koji se zatvara sam kad se stanje ispravi.\n- Barkodovi: artikli koje Knjigovodstvo označi kao robu bez barkoda (vaga, rinfuz) ne prijavljuju se; nov artikal sa fakture odmah traži unos barkoda.\n- Analiza robe radi u koracima, pa ekran ostaje brz i na velikom šifarniku.",
+  "paket": "menadzer-paket-2.7.23.json.gz",
+  "sha256": "c511a4d419317f2b92c3c6495ea6a5bec71a4f345913c2c2673933f7d46ba073",
+  "velicina": 3082809,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "e289cc46d25c476f11f989ff036a80104204a21d82e92d2b76c80c22f0140d1c",
-  "apkVelicina": 26361905
+  "apkSha256": "a2710efe87ea6f96a6bb0f5f2ac83968da8165df0711e3c644120e99216097bf",
+  "apkVelicina": 26388021
 }
