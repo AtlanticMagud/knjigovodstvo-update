@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.33",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.33.zip",
+  "verzija": "2.7.34",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.34.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "b8ce806a4710f2ab9d2c0199d4d083c9559ec5feff4c7340b008f8e4db3c5420",
+  "sha256": "7e11d7d0e79b64635330857b01d912085a7cd2a1d42d3dd099721b0abd44c776",
   "obavezno": false,
-  "napomene": "Više knjigovođa na jednoj firmi: trag izmjena stavki kalkulacije, računa dobavljača i izlaznog računa (staro → novo); brisanje traži razlog, ručni unos računa traži iznos sa računa. Izmjena mjeseca predatog knjigovođi traži potvrdu i ostaje zapisana u „Za pregled i knjiženje\".\nUloga glavnog računara se predaje i preuzima (Povezivanje); firma ne može imati dva glavna računara. Kolona „Sada\" pokazuje ko radi na firmi. Dvije fakture iz iste sekunde sa dva računara ostaju dvije; nacrt izmijenjen na dva računara: ostaje kasnija izmjena, druga stoji kao obavijest u „Izmjene koje čekaju\". Prelaz na drugu firmu iz Pregleda agencije više ne prikazuje „Greška u prikazu\".\n„Odmah proknjiži\" pri uvozu izvoda je podešavanje firme (firma koja je već uvozila izvode zadržava knjiženje). Partner po PIB-u samo kad je PIB označen na izvodu. Automatsko knjiženje u glavnu knjigu samo na glavnom računaru i prati izmjene iznosa. Obračun zarada se zaključava i otključava uz PIN; IOPPD XML samo iz zaključenog obračuna.\nFiskalizacija faktura: kod odbijene fakture (kôd 11) program kaže zašto; faktura odbijena zbog ENU-a drugog programa se ne šalje ponovo (stornirati i izdati ponovo). Pregled agencije ima kolonu Fiskalizacija.\nPrelaz sa drugog programa: Uvoz naloga iz Excela → kontni plan, početno stanje sa otvorenim stavkama kupaca i dobavljača, kontrola osnovnih sredstava.\nBarkodovi: artikal sa fakture nasljeđuje barkodove povezanog artikla kase i obrnuto; „Nema barkod\" / „Ima barkod\" i filter „Novi bez barkoda\" (roba na kg, vaga i ručno označena roba se ne traže).",
+  "napomene": "Radno vrijeme objekta (smjene) ide kasama u cjenovniku — kasa podsjeća na promjenu smjene i zaključak dana.",
   "datum": "2026-12-13",
-  "sha256Android": "531601225676498395e218683d4a2c4b00b21da6fff96256b783f0d8a25e449f",
-  "verzijaPrethodna": "2.7.32",
+  "sha256Android": "22320d360e435727d2eb1978939369b702fbd269ba1b5684f696dba3367f8fb9",
+  "verzijaPrethodna": "2.7.33",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
