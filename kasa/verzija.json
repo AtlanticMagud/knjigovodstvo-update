@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.35",
+  "verzija": "2.7.36",
   "datum": "2026-12-13",
-  "napomene": "Zaštite između kasa preko servera: poklon-bon, kredit radnika i ENU kase.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.35.zip",
-  "sha256": "092caf41c9b0e1980f9b368f11aa68efb77cfb9b371094a4d52eb7a6561e2651",
-  "velicina": 2077463,
+  "napomene": "Barkodovi: povezivanje pakovanja, roba bez barkoda i spisak sa vage.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.36.zip",
+  "sha256": "9c914443a44fe44db581a8f7a48c1c755ee71cceed4b573b1d882c56bf7b987a",
+  "velicina": 2080375,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.35",
-  "sha256Android": "7069a589a4e267cbb068efc166578855ac90d9e94cd4ecc196710ea37a125661"
+  "verzijaAndroid": "2.7.36",
+  "sha256Android": "f4c829754144933df0be4f985e6331defa127c60358d02d9562b9a62c3e4a11a"
 }
