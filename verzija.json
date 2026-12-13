@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.32",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.32.zip",
+  "verzija": "2.7.33",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.33.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "10b42f0dedb30bb0cdc37ca50c7a52f47673a6335b158fc6e04f11562147765a",
+  "sha256": "b8ce806a4710f2ab9d2c0199d4d083c9559ec5feff4c7340b008f8e4db3c5420",
   "obavezno": false,
-  "napomene": "Više knjigovođa na istoj firmi preko servera: ispravke glavnog računara drugi računari vide za oko 2 minuta umjesto 10, a radnje koje se rade samo na glavnom (marža skena, izvod, pravila banke, otpis, potvrde iz Menadžera, nalozi sa admin računara) za manje od pola minuta. Preko Google Drive-a ostaje kao do sada.\nLicenca knjigovodstvene agencije sa spiskom firmi klijenata važi i za te firme. Firma bez licence ima probni rad 30 dana, poslije toga samo čitanje i izvoz.\nEkran Dobavljač razmjenjuje samo na glavnom računaru. Zaliha za komercijaliste na terenu umanjena je za rezervacije narudžbi kupaca.",
-  "datum": "2026-12-12",
-  "sha256Android": "c5bea3237af48b793a6b93ea951188abcb559ed2d3e24aec511cdbd0ce869982",
-  "verzijaPrethodna": "2.7.31",
+  "napomene": "Više knjigovođa na jednoj firmi: trag izmjena stavki kalkulacije, računa dobavljača i izlaznog računa (staro → novo); brisanje traži razlog, ručni unos računa traži iznos sa računa. Izmjena mjeseca predatog knjigovođi traži potvrdu i ostaje zapisana u „Za pregled i knjiženje\".\nUloga glavnog računara se predaje i preuzima (Povezivanje); firma ne može imati dva glavna računara. Kolona „Sada\" pokazuje ko radi na firmi. Dvije fakture iz iste sekunde sa dva računara ostaju dvije; nacrt izmijenjen na dva računara: ostaje kasnija izmjena, druga stoji kao obavijest u „Izmjene koje čekaju\". Prelaz na drugu firmu iz Pregleda agencije više ne prikazuje „Greška u prikazu\".\n„Odmah proknjiži\" pri uvozu izvoda je podešavanje firme (firma koja je već uvozila izvode zadržava knjiženje). Partner po PIB-u samo kad je PIB označen na izvodu. Automatsko knjiženje u glavnu knjigu samo na glavnom računaru i prati izmjene iznosa. Obračun zarada se zaključava i otključava uz PIN; IOPPD XML samo iz zaključenog obračuna.\nFiskalizacija faktura: kod odbijene fakture (kôd 11) program kaže zašto; faktura odbijena zbog ENU-a drugog programa se ne šalje ponovo (stornirati i izdati ponovo). Pregled agencije ima kolonu Fiskalizacija.\nPrelaz sa drugog programa: Uvoz naloga iz Excela → kontni plan, početno stanje sa otvorenim stavkama kupaca i dobavljača, kontrola osnovnih sredstava.\nBarkodovi: artikal sa fakture nasljeđuje barkodove povezanog artikla kase i obrnuto; „Nema barkod\" / „Ima barkod\" i filter „Novi bez barkoda\" (roba na kg, vaga i ručno označena roba se ne traže).",
+  "datum": "2026-12-13",
+  "sha256Android": "531601225676498395e218683d4a2c4b00b21da6fff96256b783f0d8a25e449f",
+  "verzijaPrethodna": "2.7.32",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
