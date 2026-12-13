@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.24",
+  "verzija": "2.7.25",
   "datum": "2026-12-13",
-  "opis": "Sedmični pregled vlasniku, sezonski plan objekata, grupe i rokovi artikala.\n- Sedmični pregled: svakog ponedjeljka program sam napravi pregled prethodne sedmice (promet po marketu prema prošloj sedmici, marketi koji odskaču, neobjašnjene razlike pazara, brisanja iznad uobičajenog, dug dobavljačima koji dospijeva i šta čeka odluku); vlasnik ga vidi u Pregledima, a e-poštom stiže kad se uključi slanje.\n- Sezonski plan: administrator označava sezonske objekte i datume otvaranja i zatvaranja; program predlaže početnu robu iz nabavki istog perioda prošle godine kao nacrte narudžbi i, pred zatvaranje, povlačenje viška u objekat koji radi cijele godine. Ništa se ne šalje bez potvrde.\n- Grupe artikala: program sam razvrstava artikle u grupe po nazivu, jedinici mjere i dobavljaču; ručno izabrana grupa se nikad ne mijenja i prenosi se na sve uređaje.\n- Rokovi trajanja po grupi: kad artikal nema svoj rok, koristi se rok grupe kao procjena, jasno označena na ekranu Rokovi i na kartici artikla.\n- Voće i povrće, pekara i roba sa vage po grupi ne traže barkod.",
-  "paket": "menadzer-paket-2.7.24.json.gz",
-  "sha256": "d8cbfbf2f4b9a4568e0ab89676a7120d60cc14c51136575877e7c0c25b1445de",
-  "velicina": 3240807,
+  "opis": "Hitno upozorenje: dan nije zaključen ili smjena nije promijenjena po radnom vremenu marketa.",
+  "paket": "menadzer-paket-2.7.25.json.gz",
+  "sha256": "69bcc7c66d63ca7d2772a66356266aa5329d3096a1cbbcbbbb23dfa286e72da9",
+  "velicina": 3242831,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "ffd323b3bc98460083bfebbfa54bb588d247fbe18ee13155389dfd93fe1c4dfb",
-  "apkVelicina": 26499773
+  "apkSha256": "02cacd8f70f30c578f83c5be8fc01c902dc8056d89a98d89e1e02f2d492d35d3",
+  "apkVelicina": 26501001
 }
