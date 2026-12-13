@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.23",
+  "verzija": "2.7.24",
   "datum": "2026-12-13",
-  "opis": "Kartica artikla, kraći meni i automatika koja radi i kad je program zatvoren.\n- Kartica artikla: skeniranje barkoda (kamera, USB čitač na bilo kom ekranu ili taster F2) otvara sve o artiklu na jednom mjestu: cijenu po marketu, zalihu, prodaju za 7 i 30 dana, posljednju isporuku, dobavljače i rokove, sa radnjama jednim dodirom (cijena, etiketa, narudžba, otpis, prebrojavanje, nestašica, zadatak).\n- Meni je grupisan u šest oblasti (Danas, Prodavnice, Roba, Nabavka, Pregledi, Šifarnici i podešavanja); srodni ekrani su kartice unutar grupe, a meni pamti posljednju otvorenu karticu.\n- Dežurni računar: jedan računar sa Menadžerom može da se pokreće sa Windows-om i radi umanjen; on pravi jutarnje nacrte, zadatke i večernji pregled i kad niko nema otvoren program. Za ovu mogućnost potrebno je instalirati Setup 2.7.23; ostalo radi i na postojećoj instalaciji.\n- Zadaci iz signala: nepoznat barkod koji se ponavlja na kasama, artikal u minusu, cijena koja nije stigla na kasu i etikete koje dugo čekaju štampu postaju zadatak poslovođi, koji se zatvara sam kad se stanje ispravi.\n- Barkodovi: artikli koje Knjigovodstvo označi kao robu bez barkoda (vaga, rinfuz) ne prijavljuju se; nov artikal sa fakture odmah traži unos barkoda.\n- Analiza robe radi u koracima, pa ekran ostaje brz i na velikom šifarniku.",
-  "paket": "menadzer-paket-2.7.23.json.gz",
-  "sha256": "c511a4d419317f2b92c3c6495ea6a5bec71a4f345913c2c2673933f7d46ba073",
-  "velicina": 3082809,
+  "opis": "Sedmični pregled vlasniku, sezonski plan objekata, grupe i rokovi artikala.\n- Sedmični pregled: svakog ponedjeljka program sam napravi pregled prethodne sedmice (promet po marketu prema prošloj sedmici, marketi koji odskaču, neobjašnjene razlike pazara, brisanja iznad uobičajenog, dug dobavljačima koji dospijeva i šta čeka odluku); vlasnik ga vidi u Pregledima, a e-poštom stiže kad se uključi slanje.\n- Sezonski plan: administrator označava sezonske objekte i datume otvaranja i zatvaranja; program predlaže početnu robu iz nabavki istog perioda prošle godine kao nacrte narudžbi i, pred zatvaranje, povlačenje viška u objekat koji radi cijele godine. Ništa se ne šalje bez potvrde.\n- Grupe artikala: program sam razvrstava artikle u grupe po nazivu, jedinici mjere i dobavljaču; ručno izabrana grupa se nikad ne mijenja i prenosi se na sve uređaje.\n- Rokovi trajanja po grupi: kad artikal nema svoj rok, koristi se rok grupe kao procjena, jasno označena na ekranu Rokovi i na kartici artikla.\n- Voće i povrće, pekara i roba sa vage po grupi ne traže barkod.",
+  "paket": "menadzer-paket-2.7.24.json.gz",
+  "sha256": "d8cbfbf2f4b9a4568e0ab89676a7120d60cc14c51136575877e7c0c25b1445de",
+  "velicina": 3240807,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "a2710efe87ea6f96a6bb0f5f2ac83968da8165df0711e3c644120e99216097bf",
-  "apkVelicina": 26388021
+  "apkSha256": "ffd323b3bc98460083bfebbfa54bb588d247fbe18ee13155389dfd93fe1c4dfb",
+  "apkVelicina": 26499773
 }
