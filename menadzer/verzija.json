@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.21",
-  "datum": "2026-12-12",
-  "opis": "Povezivanje artikala: više dobavljača za isti proizvod i ispravke veze.\n- Poslije potvrde artikal kase ostaje na spisku i odmah nudi drugog dobavljača istog proizvoda.\n- Pretraga artikla kase obuhvata i već povezane artikle: dodaje se dobavljač ili ispravlja broj komada („Sačuvaj broj“), bez ukidanja veze.\n- U svakom redu je i ručna pretraga artikla sa fakture, i za artikle za koje nema prijedloga.\n- Artikal sa fakture koji je u šifarniku kase već drugi artikal ne može se vezati.",
-  "paket": "menadzer-paket-2.7.21.json.gz",
-  "sha256": "30b454975015c4829d3d276e30bfce417faa4dfdfd343505a205a01529732a0b",
-  "velicina": 2961772,
+  "verzija": "2.7.22",
+  "datum": "2026-12-13",
+  "opis": "Danas na jednom mjestu, brze radnje, upozorenja kasa bez suvišnih poruka i automatska nabavka.\n- Ekran Danas: lista „Traži odluku\" sa dugmetom u svakom redu (odobrenja, hitna upozorenja kasa, kase van mreže, roba kojoj ističe rok, etikete, novi artikli bez barkoda), promet po marketu danas, juče i isti dan prošle sedmice, naručivanje za danas i zadaci; ostalo je u sklopivom dijelu „Više\".\n- Brze radnje: red „Brzo\" i tasteri F2 (artikal), F3 (faktura) i F4 (cijena) na računaru, traka na dnu ekrana na telefonu; svaki korisnik bira svoje radnje.\n- Upozorenja kasa: odmah stiže samo ono što traži reakciju (storno, brisanje računa preko 30 €, fiskalizacija, kasa van mreže, smjena, neobjašnjena razlika pazara, odstupanje od uobičajenog za kasira); ostalo ide u večernji pregled.\n- Razlika pazara dobija objašnjenje (depozit, novac koji ostaje u kasi, predaja kasira brojana dva puta, kartica i gotovina); za neobjašnjenu razliku pravi se zadatak poslovođi.\n- Ritam dobavljača iz datuma faktura: program predlaže dane isporuke i naručivanja, a korisnik ih prihvata jednim dodirom.\n- Jutarnji nacrti narudžbi iz Poručivanja; roba koja je već u nacrtu ne predlaže se ponovo. Ništa se ne šalje dobavljaču bez potvrde.\n- Etikete: promjena cijene artikla koji je na polici sama ulazi u red za štampu objekta.\n- Barkodovi: uklonjen pregled pokrivenosti; roba na vagu i rinfuz ne prijavljuje se; za nov artikal bez barkoda stiže obavještenje sa unosom kamerom; artikal sa fakture povezan sa artiklom kase koristi njegove barkodove.\n- Meni grupisan po oblastima, dugme Nazad vraća na prethodni ekran, a skeniranje kamerom radi isto na svim ekranima.\n- Ispravke: odobrenje dva direktora, narudžbe koje dobavljač odbije ili djelimično potvrdi, otkazane i izmijenjene narudžbe, prava za trebovanje i prenos.",
+  "paket": "menadzer-paket-2.7.22.json.gz",
+  "sha256": "c07cedd9baae2c20a22f0afe00127d62af3dd28151f9491235a58c0dc4900627",
+  "velicina": 3045670,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "713539c967005400f5c7f6c5bb7b999d84378cebd7cef4bff560500b1ef59a6c",
-  "apkVelicina": 26304553
+  "apkSha256": "e289cc46d25c476f11f989ff036a80104204a21d82e92d2b76c80c22f0140d1c",
+  "apkVelicina": 26361905
 }
