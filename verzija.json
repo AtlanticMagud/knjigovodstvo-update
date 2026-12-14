@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.35",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.35.zip",
+  "verzija": "2.7.36",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.36.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "5d73491975fde599330917ff682c196fe2a4567cc2c89e74cec4f0c7fff22fdb",
+  "sha256": "f55507587a59c623cddcba98ba4c960b12a3be711664e242d67e5e84b91f9e3a",
   "obavezno": false,
-  "napomene": "Pazari sa skena: program upozori kad je Z izvještaj upisan sa datumom susjednog dana i ponudi ispravan datum; pazar čija se podjela po stopama PDV-a ne slaže se ne snima. Uplate pazara sa izvoda vežu se za pazare same.",
-  "datum": "2026-12-13",
-  "sha256Android": "d7ce7e36087446bec45446d2753b6f66be8f0b11c504bf24020f8e6d2b830821",
-  "verzijaPrethodna": "2.7.34",
+  "napomene": "Naziv na štampi jedne kase: u Kase i objekti svaka kasa ima dugme „Naziv na štampi\" (npr. „Rashladne vitrine 3\" za drugu kasu marketa). Naziv kase ima prednost nad nazivom objekta; kasa ga dobija sa cjenovnikom (Kasa 2.7.40).",
+  "datum": "2026-12-14",
+  "sha256Android": "dffdb3bbca0114aebe55bb6de8450f663964650d3fb8d83eb6d4f45b703eb5ed",
+  "verzijaPrethodna": "2.7.35",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
