@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.39",
+  "verzija": "2.7.40",
   "datum": "2026-12-14",
-  "napomene": "Hitna ispravka: povratak kase na njen pravi ENU.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.39.zip",
-  "sha256": "95a82f688cd1f0f2eb7440ca96b41eed44cfc4c49ba4e7c09baa578652f0651d",
-  "velicina": 2085444,
+  "napomene": "Naziv na štampi i manje lažnih upozorenja.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.40.zip",
+  "sha256": "c0acffc8519c1ccb8c6d52e5dc5f923fe39366c83da654e6d34efac52bf38df5",
+  "velicina": 2085654,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.39",
-  "sha256Android": "1dc8eb4b79ef753ac60e30fb58aa955290da5b28e6bd9c5f780f550fc8dabb29"
+  "verzijaAndroid": "2.7.40",
+  "sha256Android": "0f6dafec76246251b1b91027864a9e8a1678caa33f66f4a64982b5600b9cde7e"
 }
