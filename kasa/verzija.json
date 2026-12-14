@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.38",
-  "datum": "2026-12-13",
-  "napomene": "Kase sa kodovima marketa i kioska, obavještenja za smjenu i ažuriranje.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.38.zip",
-  "sha256": "3c91ea460bb2e6d5f8a2e2ab2ca03f7455127983e9cb176b61e3b229bcf0682b",
-  "velicina": 2085374,
+  "verzija": "2.7.39",
+  "datum": "2026-12-14",
+  "napomene": "Hitna ispravka: povratak kase na njen pravi ENU.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.39.zip",
+  "sha256": "95a82f688cd1f0f2eb7440ca96b41eed44cfc4c49ba4e7c09baa578652f0651d",
+  "velicina": 2085444,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.38",
-  "sha256Android": "0f4b00b1f708df43c70e83700ffaa8cdba89b90b5bbb7673906b0398f7e3e1f6"
+  "verzijaAndroid": "2.7.39",
+  "sha256Android": "1dc8eb4b79ef753ac60e30fb58aa955290da5b28e6bd9c5f780f550fc8dabb29"
 }
