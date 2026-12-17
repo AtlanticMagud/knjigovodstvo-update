@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.25",
-  "datum": "2026-12-13",
-  "opis": "Hitno upozorenje: dan nije zaključen ili smjena nije promijenjena po radnom vremenu marketa.",
-  "paket": "menadzer-paket-2.7.25.json.gz",
-  "sha256": "69bcc7c66d63ca7d2772a66356266aa5329d3096a1cbbcbbbb23dfa286e72da9",
-  "velicina": 3242831,
+  "verzija": "2.7.26",
+  "datum": "2026-12-17",
+  "opis": "Akcije sa štampom letaka i plakata, prijedlog prodajnih cijena po promjeni nabavne i duple cijene.\n- Akcije: nova akcija u četiri koraka (objekti i period, proizvodi i akcijske cijene, izgled, pregled i štampa); akcijska cijena, popust u %, gratis (npr. 2+1) ili cijena od N komada. Akcija ide Knjigovodstvu i na kase; stanje „čeka Knjigovodstvo\" dok ne stigne u cjenovnik, zatim „na kasama\". Vide se i akcije napravljene u Knjigovodstvu.\n- Štampa akcije: 20 izgleda, plakat A4, 2, 4 ili 9 proizvoda na A4 i etikete 24 i 40 na A4; najniža cijena u 30 dana je precrtana, sa periodom, cijenom po kg ili l i napomenom.\n- Danas: promjene nabavnih cijena po objektu (poskupljenja i pojeftinjenja) sa prijedlogom nove prodajne cijene i primjenom na objekat jednim potvrđivanjem.\n- Etikete: artikli iz akcije ili grupe; spisak promjena cijena na A4 za radnika na polici.\n- Duple cijene: isti proizvod pod više šifara kase; „Zadrži ovu\" šalje Knjigovodstvu zahtjev za spajanje šifara.\n- Podešavanje „Svi korisnici imaju sva prava\" (uključeno); korisnike i podešavanja mijenjaju administrator i direktor.\n- Kase: daljinsko podešavanje „Početak radnog dana (kasa)\" (00:00–12:00, uobičajeno 05:00); PIN kasira je obavezan, a kasir bez PIN-a je označen „nema PIN — ne može predati smjenu\".\n- Hitna upozorenja kasa: naplaćena samo kesa, šef prijavljen na kasi i upotrijebljen PIN šefa — crveno na vrhu Upozorenja i Danas, obavještenje sa zvukom (na telefonu kanal „Hitna upozorenja kasa\"); zvuk se isključuje u Moj nalog. Šifre kesa šalju se kasama kao daljinsko podešavanje.\n- Kase lanca → Kasiri: svi kasiri sa svih kasa (kase ih javljaju od Kase 2.7.41) — spojeni sa Menadžerom, razlike žuto, „samo na kasi\" sa dugmadima „Preuzmi u Menadžer\" i „Ukloni sa kasa\"; kasa starije verzije: „kasa ne javlja spisak\". Ukinut kasir koji pokuša prijavu = hitno upozorenje; dodat/ukinut/uklonjen kasir upisuje se u Dnevnik radnji.\n- Privremena cijena na ekranu Cijene za kase više se ne zove akcija.",
+  "paket": "menadzer-paket-2.7.26.json.gz",
+  "sha256": "881413b81aa4bc4068c7e1486800e887f9996a86a6255bfab92a13d32d19916d",
+  "velicina": 3330233,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "02cacd8f70f30c578f83c5be8fc01c902dc8056d89a98d89e1e02f2d492d35d3",
-  "apkVelicina": 26501001
+  "apkSha256": "f77644c64811e392c2afffc6f6124470fad5ccb8c7f4f72e30704166e3bd4dea",
+  "apkVelicina": 26558885
 }
