@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.26",
-  "datum": "2026-12-17",
-  "opis": "Akcije sa štampom letaka i plakata, prijedlog prodajnih cijena po promjeni nabavne i duple cijene.\n- Akcije: nova akcija u četiri koraka (objekti i period, proizvodi i akcijske cijene, izgled, pregled i štampa); akcijska cijena, popust u %, gratis (npr. 2+1) ili cijena od N komada. Akcija ide Knjigovodstvu i na kase; stanje „čeka Knjigovodstvo\" dok ne stigne u cjenovnik, zatim „na kasama\". Vide se i akcije napravljene u Knjigovodstvu.\n- Štampa akcije: 20 izgleda, plakat A4, 2, 4 ili 9 proizvoda na A4 i etikete 24 i 40 na A4; najniža cijena u 30 dana je precrtana, sa periodom, cijenom po kg ili l i napomenom.\n- Danas: promjene nabavnih cijena po objektu (poskupljenja i pojeftinjenja) sa prijedlogom nove prodajne cijene i primjenom na objekat jednim potvrđivanjem.\n- Etikete: artikli iz akcije ili grupe; spisak promjena cijena na A4 za radnika na polici.\n- Duple cijene: isti proizvod pod više šifara kase; „Zadrži ovu\" šalje Knjigovodstvu zahtjev za spajanje šifara.\n- Podešavanje „Svi korisnici imaju sva prava\" (uključeno); korisnike i podešavanja mijenjaju administrator i direktor.\n- Kase: daljinsko podešavanje „Početak radnog dana (kasa)\" (00:00–12:00, uobičajeno 05:00); PIN kasira je obavezan, a kasir bez PIN-a je označen „nema PIN — ne može predati smjenu\".\n- Hitna upozorenja kasa: naplaćena samo kesa, šef prijavljen na kasi i upotrijebljen PIN šefa — crveno na vrhu Upozorenja i Danas, obavještenje sa zvukom (na telefonu kanal „Hitna upozorenja kasa\"); zvuk se isključuje u Moj nalog. Šifre kesa šalju se kasama kao daljinsko podešavanje.\n- Kase lanca → Kasiri: svi kasiri sa svih kasa (kase ih javljaju od Kase 2.7.41) — spojeni sa Menadžerom, razlike žuto, „samo na kasi\" sa dugmadima „Preuzmi u Menadžer\" i „Ukloni sa kasa\"; kasa starije verzije: „kasa ne javlja spisak\". Ukinut kasir koji pokuša prijavu = hitno upozorenje; dodat/ukinut/uklonjen kasir upisuje se u Dnevnik radnji.\n- Privremena cijena na ekranu Cijene za kase više se ne zove akcija.",
-  "paket": "menadzer-paket-2.7.26.json.gz",
-  "sha256": "881413b81aa4bc4068c7e1486800e887f9996a86a6255bfab92a13d32d19916d",
-  "velicina": 3330233,
+  "verzija": "2.7.27",
+  "datum": "2026-12-18",
+  "opis": "Ispravka: poruka o grešci se uvijek vidi.\n- Kada program odbije radnju (na primjer „Preuzmi u Menadžer\" bez PIN-a ili sa prekratkim PIN-om šefa), crvena poruka ostaje na vrhu vidljivog dijela ekrana i kada je forma na dnu dugačkog ekrana.",
+  "paket": "menadzer-paket-2.7.27.json.gz",
+  "sha256": "218d37f212190693f9a521cdfc37d2e932d07ee3b212385993e30eecf00c99de",
+  "velicina": 3327722,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "f77644c64811e392c2afffc6f6124470fad5ccb8c7f4f72e30704166e3bd4dea",
-  "apkVelicina": 26558885
+  "apkSha256": "60ef88b4585b8cf5361de1a31d9c6b3f86ae5960c51e3168370d5e5185404f2b",
+  "apkVelicina": 26558153
 }
