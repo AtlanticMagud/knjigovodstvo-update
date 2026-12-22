@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.29",
+  "verzija": "2.7.30",
   "datum": "2026-12-22",
-  "opis": "Nalog radnika i zajednički popis sa više telefona.\n- Telefon radnika: radnik ili kasir se prijavljuje svojim imenom i PIN-om sa kase i vidi samo tri radnje — Popis, Skeniraj fakturu i Traži robu. Ostali pregledi i podaci firme na tom telefonu nijesu dostupni.\n- Telefon radnika se povezuje kodom koji pravi menadžer (Kase i pazar → Kase lanca → Telefoni radnika): skeniranjem koda ili upisom. Jedan kod može povezati više telefona; ti telefoni se ne računaju u broj uređaja po licenci.\n- Zajednički popis: menadžer pokreće popis za objekat, a radnici se priključuju sa svojih telefona i broje svaki svoj dio. Radnik vidi naziv, svoju količinu i cijenu na polici, bez knjižnog stanja. Menadžer vidi ko broji i koliko je ko unio, i jedini zaključuje popis.\n- Pri pokretanju popisa bira se da li je objekat zatvoren ili radi. Kada objekat radi, program sa kasa sakuplja račune izdate tokom brojanja: ono što je prodato prije nego što je artikal brojan dodaje se brojanom, pa popis daje stanje na početku dana. Kase moraju biti povezane sa serverom dok popis traje.\n- Nepoznat barkod: radnik upisuje naziv i cijenu, a artikal odmah dobijaju svi telefoni na tom popisu. Ostale podatke (jedinica mjere, grupa, stopa PDV-a) dopunjava menadžer; do tada artikal ne ide na kase.\n- Telefon radi i bez veze: uneseno se čuva na telefonu i šalje samo kada se veza vrati. Nedovršen zahtjev ili sken ostaje sačuvan kao nacrt.\n- Zaštite od grešaka pri unosu: upozorenje za isti artikal unesen dvaput, za neuobičajeno veliku količinu i potvrda prije brisanja reda.\n- Zahtjevi za robu radnika stižu menadžeru zaduženom za taj objekat, a razlog odbijanja se vraća radniku.",
-  "paket": "menadzer-paket-2.7.29.json.gz",
-  "sha256": "b0b43cbdd8a2732309fdf57a5bd4ea36f7be248672a9b015e4ec15b6be441473",
-  "velicina": 3506788,
+  "opis": "Brži rad na telefonu i tabletu.\n- Obavještenja se računaju brže, a na telefonu i tabletu rjeđe dok je program na ekranu, pa program manje zastajkuje poslije razmjene sa serverom.\n- Hitna upozorenja sa kasa se i dalje provjeravaju svakog minuta. Ostala obavještenja, dok je program otvoren na ekranu, mogu stići do nekoliko minuta kasnije nego do sada.",
+  "paket": "menadzer-paket-2.7.30.json.gz",
+  "sha256": "5888edd0a66e276e110886bb5016e74e6988a5a048124b98a5c927451c61e8c0",
+  "velicina": 3506955,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "fa233b96c79ac0700fe6de5abcb8c5a441f18fa85e17e0b60893facb63027ce9",
-  "apkVelicina": 26675992
+  "apkSha256": "661031955c0e17743c0b5ed5061d5fe59ceb73c2463d9485e07ffa3c75c0d136",
+  "apkVelicina": 26675580
 }
