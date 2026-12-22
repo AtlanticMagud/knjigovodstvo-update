@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.28",
+  "verzija": "2.7.29",
   "datum": "2026-12-22",
-  "opis": "Izvještaji kase u Menadžeru i upozorenje kada kasir odštampa presjek stanja.\n- Novi ekran „Izvještaji kase\" (Kase i pazar): za izabranu kasu presjek stanja, dnevni izvještaj, periodični izvještaj i pregled po smjenama, istog sadržaja i redoslijeda kao papir sa kase. Svaki izvještaj se može sačuvati kao PDF, odštampati ili podijeliti, pa se izgubljen papir može ponovo dobiti.\n- Dan kase je kalendarski: od 00:00:00 do 23:59:59. Presjek stanja pokazuje do kog trenutka važi (posljednje slanje kase). Periodični izvještaj navodi dane za koje nema podataka.\n- Novo upozorenje „Presjek stanja odštampan\": ko, kada i na kojoj kasi. Javlja se odmah, sa zvukom, kao ostala hitna upozorenja, i ne može se isključiti.\n- Kada kasir na kasi otvori izvještaje za inspektora, upozorenje nosi naslov „Izvještaji za inspektora otvoreni\" (crveno, sa zvukom).\n- Za kase koje dan zaključuju po satu upozorenje „Dan nije zaključen\" se više ne javlja. Kada je na takvoj kasi smjena zaključena, kasa se do ponoći ne vodi kao kasa sa otvorenom smjenom, pa se ne javljaju ni „Smjena nije zatvorena\" ni „Kasa van mreže\" zbog otvorene smjene. Ostala upozorenja i pregledi su nepromijenjeni.\n- Izvještaji su dostupni za kase sa verzijom 2.7.43 ili novijom; za starije kase sve radi kao do sada.",
-  "paket": "menadzer-paket-2.7.28.json.gz",
-  "sha256": "fa4a4c8ce74c25b1e794d538b6a561640ac5b313403342c30135b9fa728339ab",
-  "velicina": 3363713,
+  "opis": "Nalog radnika i zajednički popis sa više telefona.\n- Telefon radnika: radnik ili kasir se prijavljuje svojim imenom i PIN-om sa kase i vidi samo tri radnje — Popis, Skeniraj fakturu i Traži robu. Ostali pregledi i podaci firme na tom telefonu nijesu dostupni.\n- Telefon radnika se povezuje kodom koji pravi menadžer (Kase i pazar → Kase lanca → Telefoni radnika): skeniranjem koda ili upisom. Jedan kod može povezati više telefona; ti telefoni se ne računaju u broj uređaja po licenci.\n- Zajednički popis: menadžer pokreće popis za objekat, a radnici se priključuju sa svojih telefona i broje svaki svoj dio. Radnik vidi naziv, svoju količinu i cijenu na polici, bez knjižnog stanja. Menadžer vidi ko broji i koliko je ko unio, i jedini zaključuje popis.\n- Pri pokretanju popisa bira se da li je objekat zatvoren ili radi. Kada objekat radi, program sa kasa sakuplja račune izdate tokom brojanja: ono što je prodato prije nego što je artikal brojan dodaje se brojanom, pa popis daje stanje na početku dana. Kase moraju biti povezane sa serverom dok popis traje.\n- Nepoznat barkod: radnik upisuje naziv i cijenu, a artikal odmah dobijaju svi telefoni na tom popisu. Ostale podatke (jedinica mjere, grupa, stopa PDV-a) dopunjava menadžer; do tada artikal ne ide na kase.\n- Telefon radi i bez veze: uneseno se čuva na telefonu i šalje samo kada se veza vrati. Nedovršen zahtjev ili sken ostaje sačuvan kao nacrt.\n- Zaštite od grešaka pri unosu: upozorenje za isti artikal unesen dvaput, za neuobičajeno veliku količinu i potvrda prije brisanja reda.\n- Zahtjevi za robu radnika stižu menadžeru zaduženom za taj objekat, a razlog odbijanja se vraća radniku.",
+  "paket": "menadzer-paket-2.7.29.json.gz",
+  "sha256": "b0b43cbdd8a2732309fdf57a5bd4ea36f7be248672a9b015e4ec15b6be441473",
+  "velicina": 3506788,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "15f8570f3a3b03b84c361e1e73eb6e384364a1fbc1bb99ff48d3a20711b36652",
-  "apkVelicina": 26581181
+  "apkSha256": "fa233b96c79ac0700fe6de5abcb8c5a441f18fa85e17e0b60893facb63027ce9",
+  "apkVelicina": 26675992
 }
