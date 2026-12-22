@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.42",
-  "datum": "2026-12-18",
-  "napomene": "Dnevni izvještaj izgleda kao na fiskalnim kasama: pregled poreza i popusta po stopama, kalkulacija gotovine, period od otvaranja smjene do zaključka.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.42.zip",
-  "sha256": "4132c435776d551016e95a8c3a6bf46157cd6f238b2ca4b861246651174a8639",
-  "velicina": 2104871,
+  "verzija": "2.7.43",
+  "datum": "2026-12-22",
+  "napomene": "Dan kase sada traje od 00:00 do 23:59 i zaključuje se sam: na kraju rada bira se „Zaključi smjenu\", a poslije ponoći se prvo upisuje depozit za novi dan.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.43.zip",
+  "sha256": "042880b048e4850aa761a44bfdfaf4b329f62659b5aa840ed06e3cb782b915e9",
+  "velicina": 2121380,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.42",
-  "sha256Android": "16575a54cc1687452e97391b6c7c37c35571b86e3e6fe7e719ccb40845ee44d4"
+  "verzijaAndroid": "2.7.43",
+  "sha256Android": "61837aad6ccff1bbf21baaa69788e410b8b64e41e19f56a0454484a59a3871d1"
 }
