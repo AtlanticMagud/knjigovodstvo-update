@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.27",
-  "datum": "2026-12-18",
-  "opis": "Ispravka: poruka o grešci se uvijek vidi.\n- Kada program odbije radnju (na primjer „Preuzmi u Menadžer\" bez PIN-a ili sa prekratkim PIN-om šefa), crvena poruka ostaje na vrhu vidljivog dijela ekrana i kada je forma na dnu dugačkog ekrana.",
-  "paket": "menadzer-paket-2.7.27.json.gz",
-  "sha256": "218d37f212190693f9a521cdfc37d2e932d07ee3b212385993e30eecf00c99de",
-  "velicina": 3327722,
+  "verzija": "2.7.28",
+  "datum": "2026-12-22",
+  "opis": "Izvještaji kase u Menadžeru i upozorenje kada kasir odštampa presjek stanja.\n- Novi ekran „Izvještaji kase\" (Kase i pazar): za izabranu kasu presjek stanja, dnevni izvještaj, periodični izvještaj i pregled po smjenama, istog sadržaja i redoslijeda kao papir sa kase. Svaki izvještaj se može sačuvati kao PDF, odštampati ili podijeliti, pa se izgubljen papir može ponovo dobiti.\n- Dan kase je kalendarski: od 00:00:00 do 23:59:59. Presjek stanja pokazuje do kog trenutka važi (posljednje slanje kase). Periodični izvještaj navodi dane za koje nema podataka.\n- Novo upozorenje „Presjek stanja odštampan\": ko, kada i na kojoj kasi. Javlja se odmah, sa zvukom, kao ostala hitna upozorenja, i ne može se isključiti.\n- Kada kasir na kasi otvori izvještaje za inspektora, upozorenje nosi naslov „Izvještaji za inspektora otvoreni\" (crveno, sa zvukom).\n- Za kase koje dan zaključuju po satu upozorenje „Dan nije zaključen\" se više ne javlja. Kada je na takvoj kasi smjena zaključena, kasa se do ponoći ne vodi kao kasa sa otvorenom smjenom, pa se ne javljaju ni „Smjena nije zatvorena\" ni „Kasa van mreže\" zbog otvorene smjene. Ostala upozorenja i pregledi su nepromijenjeni.\n- Izvještaji su dostupni za kase sa verzijom 2.7.43 ili novijom; za starije kase sve radi kao do sada.",
+  "paket": "menadzer-paket-2.7.28.json.gz",
+  "sha256": "fa4a4c8ce74c25b1e794d538b6a561640ac5b313403342c30135b9fa728339ab",
+  "velicina": 3363713,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "60ef88b4585b8cf5361de1a31d9c6b3f86ae5960c51e3168370d5e5185404f2b",
-  "apkVelicina": 26558153
+  "apkSha256": "15f8570f3a3b03b84c361e1e73eb6e384364a1fbc1bb99ff48d3a20711b36652",
+  "apkVelicina": 26581181
 }
