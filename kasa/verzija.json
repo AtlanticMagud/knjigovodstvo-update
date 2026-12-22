@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.44",
+  "verzija": "2.7.45",
   "datum": "2026-12-22",
-  "napomene": "Povezivanje kase sa Menadžerom više ne briše PIN kasira i prepoznaje isto ime napisano bez kvačica, pa kasiri upisani u Menadžeru i Knjigovodstvu stižu na kasu bez duplih imena.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.44.zip",
-  "sha256": "33d8bb8e2ccbcf01e8f9e6d0a481f8e69b3eb55411276c765c41dc0e045919a0",
-  "velicina": 2121726,
+  "napomene": "Kasa se sada sama povezuje sa Menadžerom i Knjigovodstvom, bez unosa „Koda za kase”, pa kasiri upisani u Menadžeru ili Knjigovodstvu stižu na kasu sami. Kasiri upisani na kasi ostaju kao do sada.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.45.zip",
+  "sha256": "895209774934acb3b5ed24212b7a70db6819398506fceeedf1ce75fd0ea2242e",
+  "velicina": 2122458,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.44",
-  "sha256Android": "b410d8a224051e8c8abe26e44fee6d8d49580a70083958060bd82462cc6e6744"
+  "verzijaAndroid": "2.7.45",
+  "sha256Android": "2ce54f8aff19ef3b59c1514104810e93dbc2a8d7a441529fc11553412e05aa81"
 }
