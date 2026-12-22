@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.40",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.40.zip",
+  "verzija": "2.7.41",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.41.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "afa0349a3f27203ce084c267b65a910d00a27808b0fac9f27e222d46aff5a43f",
+  "sha256": "a32628eb6ea58415a86fb228ff91b351fb55864920a40c4e0293bdefeb46336c",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.40\n\n1. Kase se povezuju same\n- Kasa koja još nije povezana sa Menadžerom i Knjigovodstvom povezuje se sama, bez „Koda za kase\". Potrebna je Kasa 2.7.45.\n- Kasir upisan u Menadžeru ili Knjigovodstvu stiže na izabrane kase pri sljedećoj razmjeni.\n- Povezuju se samo kase upisane u spisak kasa firme. Svako povezivanje ostaje u tragu izmjena.\n\n2. Spisak kasira za kase\n- Iz spiska za kase izbačeni su stari zapisi koje nije imao ni Menadžer ni Knjigovodstvo, pa ih niko nije mogao izmijeniti.\n- Kasiri upisani na samoj kasi ostaju na njoj kao do sada, sa svojim PIN-om.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.41\n\n1. Firma ostaje otvorena poslije osvježavanja\n- Računar koji prati glavni računar sam osvježi prikaz kad stignu novi podaci. Poslije toga se sada sam vraća u firmu koja je bila otvorena; ranije je ostajao na izboru firme.\n- Zbog toga razmjena te firme više ne staje: kase dobijaju ključ za povezivanje, a kasiri i podešavanja stižu bez ponovnog otvaranja firme.",
   "datum": "2026-12-22",
-  "sha256Android": "78afb5d07d290d12af06f0ba9d12cc79e99635f57c1344d797f489996e44b7a0",
-  "verzijaPrethodna": "2.7.39",
+  "sha256Android": "b8a566d315c31c3661634635da33b5fb7b62ed29015a029d7f93402d011dfc4a",
+  "verzijaPrethodna": "2.7.40",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
