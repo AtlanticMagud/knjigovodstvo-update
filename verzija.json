@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.39",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.39.zip",
+  "verzija": "2.7.40",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.40.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "e8b7c5ac6875072b3badfd1fd5d0257e6e2b3185c07969f0451c59b8ae12263c",
+  "sha256": "afa0349a3f27203ce084c267b65a910d00a27808b0fac9f27e222d46aff5a43f",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.39\n\n1. Pregledniji meni\n- Nov raspored menija „Maloprodaja\" u četiri oblasti: Svaki dan, Novac, Knjige/plate/kraj mjeseca i Sistem. Stari raspored ostaje dostupan u Podešavanjima.\n- Ekrani drugih djelatnosti (hotel, proizvodnja, projekti...) se sakrivaju samo ako su prazni. Ekran u kojem firma ima podatke ostaje vidljiv.\n- Nazivi su ujednačeni kroz program: Objekat, Snimi, Odustani, Rok plaćanja. Skraćenice imaju i pun naziv.\n\n2. Jasnije poruke i manje grešaka\n- Poruka o grešci kaže šta se desilo, zašto i šta uraditi.\n- Brisanje i druge nepovratne radnje traže crvenu potvrdu; Enter znači „Odustani\".\n- Kad napuštate ekran sa nesnimljenim unosom, program prvo pita.\n- Provjere pri unosu: dupla faktura, datum u budućnosti, dvostruko plaćanje, nabavna cijena 0 i druge.\n- Isti izbor objekta, partnera, PDV stope i perioda na svim ekranima.\n\n3. Kraj mjeseca i plate\n- „Zatvaranje mjeseca\" vodi korak po korak, sa dugmetom „Otvori\" za svaki korak.\n- Plate: mjesečni obračun po koracima; podrazumijevano se otvara prethodni mjesec.\n- Ulaz u Plate uvijek traži PIN, i kad se otvara sa Početne ili iz Zatvaranja mjeseca.\n\n4. Nivelacija kad se promijeni cijena\n- Promjena cijene sa kase, iz Menadžera ili iz Knjigovodstva pravi nacrt nivelacije. Nacrt ne ulazi u knjige dok ga ne zaključite.\n- Nacrti se vide na Početnoj i na ekranu Zalihe - Nivelacija.\n- Ako artikal kase nije povezan sa šifarnikom, program to kaže i nudi dugme „Poveži artikle kase\". Dok artikal nije povezan, nivelacije za njega nema.\n- Dugme „Ponudi nivelacije za ranije promjene\" prvo pokaže pregled, a nacrte pravi tek na potvrdu, samo za otvorene mjesece.\n\n5. Ugovor o radu\n- „Ugovor o radu (PDF)\" pravi kratki ugovor na dvije strane. Dosadašnji dugi je na dugmetu „Opširni ugovor (PDF)\".\n\n6. Popis iz Menadžera\n- Prijem popisa sa više telefona ne pravi dupli artikal; red bez artikla čeka povezivanje.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.40\n\n1. Kase se povezuju same\n- Kasa koja još nije povezana sa Menadžerom i Knjigovodstvom povezuje se sama, bez „Koda za kase\". Potrebna je Kasa 2.7.45.\n- Kasir upisan u Menadžeru ili Knjigovodstvu stiže na izabrane kase pri sljedećoj razmjeni.\n- Povezuju se samo kase upisane u spisak kasa firme. Svako povezivanje ostaje u tragu izmjena.\n\n2. Spisak kasira za kase\n- Iz spiska za kase izbačeni su stari zapisi koje nije imao ni Menadžer ni Knjigovodstvo, pa ih niko nije mogao izmijeniti.\n- Kasiri upisani na samoj kasi ostaju na njoj kao do sada, sa svojim PIN-om.",
   "datum": "2026-12-22",
-  "sha256Android": "16c1578099b96177d7aa95963eafad6b54216c20b096429b5b185a4fed5e3297",
-  "verzijaPrethodna": "2.7.38",
+  "sha256Android": "78afb5d07d290d12af06f0ba9d12cc79e99635f57c1344d797f489996e44b7a0",
+  "verzijaPrethodna": "2.7.39",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
