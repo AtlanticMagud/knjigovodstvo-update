@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.48",
+  "verzija": "2.7.49",
   "datum": "2026-12-23",
-  "napomene": "Dugmad „Dodaj\" i „Provjeri\" uz prazno polje prikazuju poruku „Unesite barkod, šifru ili naziv artikla.\"",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.48.zip",
-  "sha256": "6d6f82e23da62215b6adfda31578dc0651f38439f2e70214563fe905810045a4",
-  "velicina": 2158548,
+  "napomene": "Akcija uz registraciju: na artikle kojima je u Knjigovodstvu upisan najveći popust na kasi (npr. IQOS i VEEV aparati) popust na stavku se unosi do te granice, bez odobrenja šefa.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.49.zip",
+  "sha256": "660bba199ae0129b3eef84bd0ac3f9866bd72444b77a4a82264b7cdcd241354a",
+  "velicina": 2160875,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.48",
-  "sha256Android": "be3a204ff074e319c35766000c38a62a7652aeddbfa420fc421d65b525fabb6e"
+  "verzijaAndroid": "2.7.49",
+  "sha256Android": "46dc5858c566cc85ffa61522808cc4a4179848353e572a06b3c6d7a013d775a4"
 }
