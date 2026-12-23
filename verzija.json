@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.41",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.41.zip",
+  "verzija": "2.7.42",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.42.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "a32628eb6ea58415a86fb228ff91b351fb55864920a40c4e0293bdefeb46336c",
+  "sha256": "5cf8334456128c47a306f2f5d78abba814ea4786778f67908b523c5fd0f31bf0",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.41\n\n1. Firma ostaje otvorena poslije osvježavanja\n- Računar koji prati glavni računar sam osvježi prikaz kad stignu novi podaci. Poslije toga se sada sam vraća u firmu koja je bila otvorena; ranije je ostajao na izboru firme.\n- Zbog toga razmjena te firme više ne staje: kase dobijaju ključ za povezivanje, a kasiri i podešavanja stižu bez ponovnog otvaranja firme.",
-  "datum": "2026-12-22",
-  "sha256Android": "b8a566d315c31c3661634635da33b5fb7b62ed29015a029d7f93402d011dfc4a",
-  "verzijaPrethodna": "2.7.40",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.42\n\n1. Poređenje kartice dobavljača\n- Kartica na kojoj su nazivi kolona pomjereni u odnosu na iznose (na primjer „Kartica kupca\" iz SAP-a) sada se čita tačno. Ranije je ista uplata izlazila dvaput: jednom „nema kod nas\" i jednom „nema kod njih\", a fakture se nisu uparivale.\n- Jedan red kartice se uparuje sa više naših uplata (na primjer 59.996,00 = 4 × 14.999,00) i obrnuto. Fakture se sabiraju samo unutar istog dana, uplate do 5 dana razlike.\n- Pored svake stavke koja se ne poklapa stoji dugme „✓ Riješeno\". Označena stavka se više ne broji u odstupanja ni u sporne stavke, a može se vratiti. Saldo se time ne mijenja.\n\n2. Brisanje ručno unesenog plaćanja\n- Na kartici dobavljača (Dobavljači → kartica) pored ručno unesenog plaćanja stoji dugme 🗑. Brisanje traži potvrdu i razlog. Plaćanja proknjižena iz izvoda banke nemaju to dugme.",
+  "datum": "2026-12-23",
+  "sha256Android": "53cd5b984868ff267ceb8fc27ee4f687f946c55a678d89386b1be7ed1f364f48",
+  "verzijaPrethodna": "2.7.41",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
