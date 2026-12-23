@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.30",
-  "datum": "2026-12-22",
-  "opis": "Brži rad na telefonu i tabletu.\n- Obavještenja se računaju brže, a na telefonu i tabletu rjeđe dok je program na ekranu, pa program manje zastajkuje poslije razmjene sa serverom.\n- Hitna upozorenja sa kasa se i dalje provjeravaju svakog minuta. Ostala obavještenja, dok je program otvoren na ekranu, mogu stići do nekoliko minuta kasnije nego do sada.",
-  "paket": "menadzer-paket-2.7.30.json.gz",
-  "sha256": "5888edd0a66e276e110886bb5016e74e6988a5a048124b98a5c927451c61e8c0",
-  "velicina": 3506955,
+  "verzija": "2.7.31",
+  "datum": "2026-12-23",
+  "opis": "Prodaja uz akciju (registracija).\n- Artikal kome je u Knjigovodstvu upisan najveći popust na kasi (na primjer aparati koji se uz registraciju prodaju po nižoj cijeni) pokazuje tu granicu na kartici artikla i u cijenama. Granica se upisuje samo u Knjigovodstvu.\n- Popust dat u okviru te granice više ne ulazi u upozorenja i odstupanja zbog velikog popusta (smjena, kasir, kasa, objekat). Ukupan popust se i dalje prikazuje, a dio uz registraciju je naveden posebno.\n- Novi pregled „Prodaja uz akciju\" (Kase i pazar → Kasiri i pazar): spisak tih prodaja po periodu i objektu, po danu i kasiru i po stavkama, sa zbirom i štampom.\n- Potrebna je Kasa 2.7.49 ili novija; starija kasa ne šalje ove podatke.",
+  "paket": "menadzer-paket-2.7.31.json.gz",
+  "sha256": "56bbfb570acfe63ec2879b3be5aacf57830164ae56382f64a6b26ba6aea7ee04",
+  "velicina": 3512097,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "661031955c0e17743c0b5ed5061d5fe59ceb73c2463d9485e07ffa3c75c0d136",
-  "apkVelicina": 26675580
+  "apkSha256": "43c0db2251e4dc0144c23ca881093b996000713455ccf319236663efc305e190",
+  "apkVelicina": 26679856
 }
