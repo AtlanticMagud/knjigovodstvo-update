@@ -1,11 +1,11 @@
 {
-  "verzija": "2.7.3",
-  "datum": "2026-12-12",
-  "opis": "Novo u IRIS Dobavljaču 2.7.3.\n- Stanje i oznaka „Nema na stanju\" odnose se na objekat iz kojeg porudžbina ide („Iz objekta\"), ne uvijek na glavni.\n- Porudžbina koja ne prođe zbog licence firme pokazuje „nije poslato — licenca firme ne važi\", a ne „čeka slanje\". Kad licenca opet važi, porudžbine odlaze same.",
-  "paket": "dobavljac-paket-2.7.3.json.gz",
-  "sha256": "d538f2b412a05d1c20503076aa75a94a2b11ebecf7ae549b0c012de9664585f3",
-  "velicina": 3924588,
+  "verzija": "2.7.4",
+  "datum": "2026-12-23",
+  "opis": "Novo u IRIS Dobavljaču 2.7.4.\n- „Najbliži prvi\" i „Redoslijed od moje lokacije\" ponovo pitaju za dozvolu ako je ranije izabrano „Bez lokacije\".\n- Podešavanja imaju izbor „Lokacija\": dozvoljena ili isključena, za svakog korisnika posebno.",
+  "paket": "dobavljac-paket-2.7.4.json.gz",
+  "sha256": "ba9b15c93cd4441a13516ed77db8b2c79d25c57dd97920b98e42b42d466898cc",
+  "velicina": 3926034,
   "apk": "Dobavljac.apk",
-  "apkSha256": "946874af957c747eb2e626ceba77a22ed18ec37750a308c2b18cf5da776954d5",
-  "apkVelicina": 27535052
+  "apkSha256": "90873d19b22e2ec00aa2b06685dacbf0ec0c4a9e91ac52f07fc603709a05295b",
+  "apkVelicina": 27535855
 }
