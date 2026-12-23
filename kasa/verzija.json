@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.47",
+  "verzija": "2.7.48",
   "datum": "2026-12-23",
-  "napomene": "Računi koje je Poreska odbila zato što kasa ili kasir nisu bili aktivni šalju se sami čim se uzrok otkloni. Račun vraćen sa čekanja zadržava popust i bodove kupca vjernosti. Novi tekstovi su prevedeni na engleski, ruski i turski.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.47.zip",
-  "sha256": "cfc65cb277f4ca1f7afa3a154575f38890220234f9a3b449918d94f43e96b30d",
-  "velicina": 2158363,
+  "napomene": "Dugmad „Dodaj\" i „Provjeri\" uz prazno polje prikazuju poruku „Unesite barkod, šifru ili naziv artikla.\"",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.48.zip",
+  "sha256": "6d6f82e23da62215b6adfda31578dc0651f38439f2e70214563fe905810045a4",
+  "velicina": 2158548,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.47",
-  "sha256Android": "55977edd114da37d527e8d159fd6bb6d264c69d740588848ed8a2fa752868604"
+  "verzijaAndroid": "2.7.48",
+  "sha256Android": "be3a204ff074e319c35766000c38a62a7652aeddbfa420fc421d65b525fabb6e"
 }
