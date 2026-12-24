@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.45",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.45.zip",
+  "verzija": "2.7.46",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.46.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "14343d4795875fa6e98ef3c63f995f2e9dcc5b30ac490da2fe0395c31bb8dbb8",
+  "sha256": "097ed72b959fd97866e8cc52521fd6f01abd2a66b4275bc70de6213810ce3d10",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.45\n\nObaveze prema dobavljačima\n- Uplata dobavljaču unesena prije nego što je faktura stigla (plaćeno unaprijed) sada se sama veže za fakturu čim faktura bude upisana: skenerom, ručnim unosom ili razmjenom sa drugog računara.\n- Pri otvaranju ekrana Obaveze program sam rasporedi slobodne uplate dobavljača koji imaju otvorene fakture. „Šta dospijeva\" i kartica dobavljača zato pokazuju isti dug.\n- Raspored je isti kao kod dugmeta „Automatski poveži plaćanja sa fakturama\": tačan iznos fakture, broj fakture u opisu uplate, pa najstarije fakture prvo. Ručne veze se ne mijenjaju.\n- Iznosi faktura i uplata i dug po kartici dobavljača se ne mijenjaju.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.46\n\n1. Meni\n- Nov izgled menija: lijevo su Početna i osam oblasti, svaka u jednom redu (Prodaja i kupci, Nabavka i dobavljači, Roba i zalihe, Kase i pazari, Banka i plaćanja, Plate i radnici, Knjige i porezi, Podešavanja). Nema padajućih spiskova ni podmenija.\n- Klik na oblast otvara stranicu sa svim njenim funkcijama kao velikim pločicama. Iznad svakog ekrana stoji „Oblast / Ekran\" za povratak na tu stranicu. Ekran u kome se radilo ostaje otvoren, unos se ne gubi.\n- Ispod oblasti su ekrani koje najčešće otvarate, ili vaše omiljene stavke.\n- Sve funkcije su ostale, pod istim nazivom. Pretraga (Ctrl+K) radi kao do sada.\n- Raniji izgled menija se vraća u „Prilagodi meni\" → „Izgled i raspored menija\". Firma koja je raspored već sama izabrala zadržava ga.\n\n2. Faktura i ponuda\n- Obrazac je podijeljen na Kupac, Podaci fakture i Stavke. Zbir (bez PDV, PDV, za plaćanje) stoji uz stavke.\n- Rjeđe korišćena polja (period prometa, osnova za izdavanje, jezik ispisa, interna napomena) su pod „Dodatni podaci\".\n- Dugmad za snimanje i izdavanje su u jednom redu na dnu obrasca i ostaju vidljiva dok se lista stavki pomjera.\n\n3. Ostalo\n- Tek otvorena firma bez dokumenata više ne pokazuje „kasni\" za PDV prijavu.\n- Knjigovodstvena agencija: „Sve firme (agencija)\" je odmah ispod Početne, a „Promijeni firmu\" je uvijek vidljivo na dnu menija.",
   "datum": "2026-12-24",
-  "sha256Android": "c87530e2dd3027242daaf175f7d5e7251d3a5d634f3194d4ba11e3067b45122f",
-  "verzijaPrethodna": "2.7.44",
+  "sha256Android": "cf5138e7f889c5d7056f1a0e855207117c730ccb77560d21d168f229b4118336",
+  "verzijaPrethodna": "2.7.45",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
