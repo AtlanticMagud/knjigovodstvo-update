@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.49",
-  "datum": "2026-12-23",
-  "napomene": "Akcija uz registraciju: na artikle kojima je u Knjigovodstvu upisan najveći popust na kasi (npr. IQOS i VEEV aparati) popust na stavku se unosi do te granice, bez odobrenja šefa.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.49.zip",
-  "sha256": "660bba199ae0129b3eef84bd0ac3f9866bd72444b77a4a82264b7cdcd241354a",
-  "velicina": 2160875,
+  "verzija": "2.7.50",
+  "datum": "2026-12-24",
+  "napomene": "Zaključenje smjene više ne traži PIN šefa; presjek stanja samo uz PIN šefa ili poslovođe; plaćanje karticom se potvrđuje; promet karticom u smjeni stoji ispod dugmeta KARTICA; prodaja bez stanja ide bez pitanja, a obavještenje dobija Menadžer.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.50.zip",
+  "sha256": "d93528b04a6e90d1929690cfda5e0185b86225dead56b88f21a71e1dce737e47",
+  "velicina": 2162304,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.49",
-  "sha256Android": "46dc5858c566cc85ffa61522808cc4a4179848353e572a06b3c6d7a013d775a4"
+  "verzijaAndroid": "2.7.50",
+  "sha256Android": "690261e86825b93dbbaae2a657239d6660b600127333b3ccb2cd9b32bec90db9"
 }
