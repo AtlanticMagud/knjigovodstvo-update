@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.31",
-  "datum": "2026-12-23",
-  "opis": "Prodaja uz akciju (registracija).\n- Artikal kome je u Knjigovodstvu upisan najveći popust na kasi (na primjer aparati koji se uz registraciju prodaju po nižoj cijeni) pokazuje tu granicu na kartici artikla i u cijenama. Granica se upisuje samo u Knjigovodstvu.\n- Popust dat u okviru te granice više ne ulazi u upozorenja i odstupanja zbog velikog popusta (smjena, kasir, kasa, objekat). Ukupan popust se i dalje prikazuje, a dio uz registraciju je naveden posebno.\n- Novi pregled „Prodaja uz akciju\" (Kase i pazar → Kasiri i pazar): spisak tih prodaja po periodu i objektu, po danu i kasiru i po stavkama, sa zbirom i štampom.\n- Potrebna je Kasa 2.7.49 ili novija; starija kasa ne šalje ove podatke.",
-  "paket": "menadzer-paket-2.7.31.json.gz",
-  "sha256": "56bbfb570acfe63ec2879b3be5aacf57830164ae56382f64a6b26ba6aea7ee04",
-  "velicina": 3512097,
+  "verzija": "2.7.32",
+  "datum": "2026-12-24",
+  "opis": "Telefon radnika: skeniranje kamerom.\n- Popis: barkod očitan kamerom otvara unos količine tog artikla. U verzijama 2.7.29–2.7.31 se poslije očitavanja kamerom ništa nije dešavalo; upis barkoda u polje je radio.\n- Skeniraj fakturu: QR kod fakture očitan kamerom se dodaje u spisak. Do sada se dodavala samo upisana adresa računa.\n- Ekrani menadžera nijesu mijenjani.",
+  "paket": "menadzer-paket-2.7.32.json.gz",
+  "sha256": "ec96afd555ea4a3af0bff40b401075e7e978f539f1855cf1a0cbf8773cb160ff",
+  "velicina": 3512526,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "43c0db2251e4dc0144c23ca881093b996000713455ccf319236663efc305e190",
-  "apkVelicina": 26679856
+  "apkSha256": "607feaaa8b5181be1515c3c1d16cd5fcbb48c18d126482202224e2deb3ad028a",
+  "apkVelicina": 26679760
 }
