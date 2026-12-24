@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.44",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.44.zip",
+  "verzija": "2.7.45",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.45.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "f3242d5e97dee32fca37b5444f35a48dee2064c2bc51c50f9c4fb7961fbe3c17",
+  "sha256": "14343d4795875fa6e98ef3c63f995f2e9dcc5b30ac490da2fe0395c31bb8dbb8",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.44\n\n1. Cijene i artikli kase\n- Spajanje duplih šifara prenosi cijenu u svaki objekat u kojem bi artikal inače ostao bez cijene. Cijena koja za zadržanu šifru već važi se ne mijenja.\n- Cijene izgubljene ranijim spajanjima vraćaju se same na glavnom računaru, pri prvoj razmjeni cijena poslije ažuriranja. Spisak vraćenih cijena je u porukama cjenovnika.\n- Nov artikal sa kase čiji barkod firma već ima spaja se sam sa postojećom šifrom (isti PDV i jedinica mjere, bez sukoba cijena).\n- Izmjene artikala i cijena se upisuju bez potvrde. Sporedni računar i telefon izmjenu šalju glavnom računaru, koji je upisuje sam pri razmjeni. Izmjena opšte cijene više ne otvara pitanje.\n\n2. PIN\n- Knjigovodstvo više ne traži PIN ni za jednu radnju. Brisanje i dalje traži upis razloga.\n\n3. Kartica dobavljača\n- Kolona „Objekat\" je uklonjena sa ekrana, iz Excela i PDF-a. Kalkulacija se otvara iz reda kartice.\n- Iznad kartice stoji napomena kad postoje dokumenti sa datumom prije početnog stanja.\n\nGlavni računar treba ažurirati prvi.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.45\n\nObaveze prema dobavljačima\n- Uplata dobavljaču unesena prije nego što je faktura stigla (plaćeno unaprijed) sada se sama veže za fakturu čim faktura bude upisana: skenerom, ručnim unosom ili razmjenom sa drugog računara.\n- Pri otvaranju ekrana Obaveze program sam rasporedi slobodne uplate dobavljača koji imaju otvorene fakture. „Šta dospijeva\" i kartica dobavljača zato pokazuju isti dug.\n- Raspored je isti kao kod dugmeta „Automatski poveži plaćanja sa fakturama\": tačan iznos fakture, broj fakture u opisu uplate, pa najstarije fakture prvo. Ručne veze se ne mijenjaju.\n- Iznosi faktura i uplata i dug po kartici dobavljača se ne mijenjaju.",
   "datum": "2026-12-24",
-  "sha256Android": "834deab8a323d934b7d2ec1b4aad3ad672ef1a8ad9e283ee10469ea4af977d98",
-  "verzijaPrethodna": "2.7.43",
+  "sha256Android": "c87530e2dd3027242daaf175f7d5e7251d3a5d634f3194d4ba11e3067b45122f",
+  "verzijaPrethodna": "2.7.44",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
