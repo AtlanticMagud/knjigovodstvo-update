@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.43",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.43.zip",
+  "verzija": "2.7.44",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.44.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "c8a107a41db046ea8b218f2477f5fdfd21e4ad5bed1e66be3604e6c0817c3425",
+  "sha256": "f3242d5e97dee32fca37b5444f35a48dee2064c2bc51c50f9c4fb7961fbe3c17",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.43\n\n1. Najveći popust na kasi po artiklu (akcija uz registraciju)\n- Cjenovnik → Artikli i barkodovi: na artiklu je novo polje „Najveći popust na kasi (%)\". Kad je upisano (na primjer 85,1 za IQOS i VEEV aparate), kasa na taj artikal dozvoljava popust na stavku do te granice, bez odobrenja šefa. Prazno polje = važe redovna pravila kase.\n- Za više artikala odjednom: označiti artikle, upisati procenat i kliknuti „Postavi popust na kasi\" (ili „Ukloni popust na kasi\"). Filter „Sa popustom na kasi\" prikazuje samo te artikle.\n- Granica stiže na kase sa cjenovnikom. Potrebna je Kasa 2.7.49 ili novija.\n\n2. Pregled „Prodaja uz akciju (registracija)\"\n- Računi i predračuni sa kase → kartica „Prodaja uz akciju\": spisak aparata prodatih uz taj popust, po periodu i objektu (račun, kasir, artikal, redovna cijena, popust, naplaćeno), sa zbirom i izvozom u Excel.",
-  "datum": "2026-12-23",
-  "sha256Android": "e81099a113d317f0153e09ff2e4dcfc1f077568ffb8831f4ac9781e1a0df1e2a",
-  "verzijaPrethodna": "2.7.42",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.44\n\n1. Cijene i artikli kase\n- Spajanje duplih šifara prenosi cijenu u svaki objekat u kojem bi artikal inače ostao bez cijene. Cijena koja za zadržanu šifru već važi se ne mijenja.\n- Cijene izgubljene ranijim spajanjima vraćaju se same na glavnom računaru, pri prvoj razmjeni cijena poslije ažuriranja. Spisak vraćenih cijena je u porukama cjenovnika.\n- Nov artikal sa kase čiji barkod firma već ima spaja se sam sa postojećom šifrom (isti PDV i jedinica mjere, bez sukoba cijena).\n- Izmjene artikala i cijena se upisuju bez potvrde. Sporedni računar i telefon izmjenu šalju glavnom računaru, koji je upisuje sam pri razmjeni. Izmjena opšte cijene više ne otvara pitanje.\n\n2. PIN\n- Knjigovodstvo više ne traži PIN ni za jednu radnju. Brisanje i dalje traži upis razloga.\n\n3. Kartica dobavljača\n- Kolona „Objekat\" je uklonjena sa ekrana, iz Excela i PDF-a. Kalkulacija se otvara iz reda kartice.\n- Iznad kartice stoji napomena kad postoje dokumenti sa datumom prije početnog stanja.\n\nGlavni računar treba ažurirati prvi.",
+  "datum": "2026-12-24",
+  "sha256Android": "834deab8a323d934b7d2ec1b4aad3ad672ef1a8ad9e283ee10469ea4af977d98",
+  "verzijaPrethodna": "2.7.43",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
