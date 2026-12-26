@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.32",
-  "datum": "2026-12-24",
-  "opis": "Telefon radnika: skeniranje kamerom.\n- Popis: barkod očitan kamerom otvara unos količine tog artikla. U verzijama 2.7.29–2.7.31 se poslije očitavanja kamerom ništa nije dešavalo; upis barkoda u polje je radio.\n- Skeniraj fakturu: QR kod fakture očitan kamerom se dodaje u spisak. Do sada se dodavala samo upisana adresa računa.\n- Ekrani menadžera nijesu mijenjani.",
-  "paket": "menadzer-paket-2.7.32.json.gz",
-  "sha256": "ec96afd555ea4a3af0bff40b401075e7e978f539f1855cf1a0cbf8773cb160ff",
-  "velicina": 3512526,
+  "verzija": "2.7.33",
+  "datum": "2026-12-26",
+  "opis": "Popis: zaključenje bez zastoja i brži rad dok više uređaja broji.\n- Zaključenje popisa: program više ne staje poslije dodira na „Zaključi popis\". Zaključenje velikog popisa sa izborom „svi na nulu\" je trajalo više minuta i za to vrijeme se ekran nije odazivao; sada traje nekoliko sekundi. Ishod zaključenja je isti kao ranije.\n- Brojanje: upis količine je višestruko brži. Kartica „Radnici na popisu\" se više ne računa poslije svakog upisa, nego kad brojanje zastane, a dok stižu brojanja drugih uređaja osvježava se u razmacima.\n- Kartica „Radnici na popisu\": velika tabela prodaje po artiklu se otvara na dodir („Prodaja po artiklu\"), pa se ekran popisa otvara i crta brže.\n- Telefon radnika: brojanja drugih telefona se obrađuju samo kad donose nov artikal. Podaci za telefone radnika se na uređaju menadžera pripremaju brže.\n- Podaci preuzeti u pozadini se prikazuju bez poruke „Preuzeti su novi podaci\". Ručna razmjena i dalje javlja šta je stiglo.",
+  "paket": "menadzer-paket-2.7.33.json.gz",
+  "sha256": "a117b4b843a4f7b8438e53d3385207da623b8c9cf295cba338000005d01a90d3",
+  "velicina": 3501747,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "607feaaa8b5181be1515c3c1d16cd5fcbb48c18d126482202224e2deb3ad028a",
-  "apkVelicina": 26679760
+  "apkSha256": "8c16ec044d9beb7c98d6c37690e33e9d43cce1ef3a46b093aabc8b6ee75c6efa",
+  "apkVelicina": 26674716
 }
