@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.47",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.47.zip",
+  "verzija": "2.7.48",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.48.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "02bea1aa88c1bdb993f1a42b5e64a5d1eb3883730a5e76ded85c0f82434b818d",
+  "sha256": "cc47a838698b8b01681809cbfde1ef9e66decb53e5ce7607366136e790f51ab9",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.47\n\n1. Popis iz Menadžera\n- Roba prebrojana skeniranjem vrednuje se po artiklu kase: količina × cijena police objekta. U vrijednost popisa ulazi sva prebrojana roba, i ona koja još nema artikal sa fakture.\n- Nabavna vrijednost se računa po komadu kase (pakovanje sa fakture se svodi na komad).\n- Popisna lista odvojeno prikazuje artikle kase bez artikla sa fakture i artikle bez nabavne cijene.\n- Količine popisa se ne mijenjaju.\n\n2. Automatsko povezivanje artikala\n- Artikal sa fakture se sam povezuje sa artiklom kase: po barkodu, po nazivu (isti naziv i mjera, uz provjeru cijene) i iz paketa veza.\n- Artikli → „Veza sa kasom\" → „Automatski povezano\": spisak novih veza sa izvorom. „Nije to\" uklanja vezu, „Promijeni\" bira drugi artikal kase. Ispravka se pamti i ista veza se ne pravi ponovo.\n- „Uvezi paket veza\": uvoz pripremljenih veza i barkodova dobavljača.\n- Za pregled → „Automatski povezani artikli\".\n\n3. Lager lista i kartica artikla\n- Prodaja na kasi i popis se vode na artiklu sa fakture preko veze, u jedinici fakture (paket, šteka).\n- Isti proizvod pod više artikala sa faktura vodi se kao jedna stavka.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.48\n\n1. Glavni računar više ne zastaje tokom razmjene\n- Povezivanje redova popisa iz Menadžera sa artiklima sada radi u pozadini, u kratkim dijelovima. Ekran i unos za to vrijeme rade bez zastoja.\n- Povezivanje se ne ponavlja dok se podaci nijesu mijenjali.\n- Način povezivanja i ishod su isti kao do sada.",
   "datum": "2026-12-26",
-  "sha256Android": "2f205b4fffb3172b4194499c90c345e37d0be8fd5fbb5e9b4578354d32a80408",
-  "verzijaPrethodna": "2.7.46",
+  "sha256Android": "346b78714eb50e50c63f0d3918bebfaf4b3b5d117eb9a7d1ff56efe077aee181",
+  "verzijaPrethodna": "2.7.47",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
