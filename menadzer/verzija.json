@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.33",
+  "verzija": "2.7.34",
   "datum": "2026-12-26",
-  "opis": "Popis: zaključenje bez zastoja i brži rad dok više uređaja broji.\n- Zaključenje popisa: program više ne staje poslije dodira na „Zaključi popis\". Zaključenje velikog popisa sa izborom „svi na nulu\" je trajalo više minuta i za to vrijeme se ekran nije odazivao; sada traje nekoliko sekundi. Ishod zaključenja je isti kao ranije.\n- Brojanje: upis količine je višestruko brži. Kartica „Radnici na popisu\" se više ne računa poslije svakog upisa, nego kad brojanje zastane, a dok stižu brojanja drugih uređaja osvježava se u razmacima.\n- Kartica „Radnici na popisu\": velika tabela prodaje po artiklu se otvara na dodir („Prodaja po artiklu\"), pa se ekran popisa otvara i crta brže.\n- Telefon radnika: brojanja drugih telefona se obrađuju samo kad donose nov artikal. Podaci za telefone radnika se na uređaju menadžera pripremaju brže.\n- Podaci preuzeti u pozadini se prikazuju bez poruke „Preuzeti su novi podaci\". Ručna razmjena i dalje javlja šta je stiglo.",
-  "paket": "menadzer-paket-2.7.33.json.gz",
-  "sha256": "a117b4b843a4f7b8438e53d3385207da623b8c9cf295cba338000005d01a90d3",
-  "velicina": 3501747,
+  "opis": "Popis: nalozi menadžera ne koče dok radnici broje; otkazivanje probnog popisa; računar kasira za traženje robe.\n- Popis: računar i tablet menadžera više ne zastaju dok telefoni radnika broje. Brojanje sa telefona se obrađuje samo za redove koji su se promijenili, a obavještenja i upozorenja kasa se poslije razmjene računaju najviše jednom u minutu.\n- Tablet i telefon menadžera: cijela baza se više ne upisuje poslije svakog brojanja i poslije svake razmjene. Brojanje je odmah sačuvano u dnevniku popisa, a baza se upisuje u razmacima koji zavise od brzine uređaja, pri izlasku iz programa i pri odlasku u pozadinu.\n- Popis: sopstvena brojanja menadžera se šalju najviše jednom u minutu. Otvaranje i zaključenje popisa i ručna razmjena šalju odmah. Podaci za telefone radnika se ne pripremaju ponovo poslije svakog brojanja.\n- Zaključen popis se čuva u svom fajlu, pa redovna razmjena poslije popisa ostaje brza. Knjigovodstvo ga prima kao do sada.\n- Otkazivanje popisa u kome su brojali i drugi uređaji: „Odustani od popisa\" sada radi i za takav popis (probni popis, popis otvoren greškom). Otkazuje ga osoba koja ga je pokrenula, administrator ili direktor, uz dvije potvrde. Otkazan popis se sklanja sa svih uređaja i iz Knjigovodstva i ne ulazi u zalihe.\n- Računar kasira: Menadžer na računaru pored kase povezuje se kodom za telefone radnika (kartica „Računar kasira (traženje robe)\" na prvom ekranu). Kasir se prijavljuje imenom i PIN-om i vidi samo „Traži robu\" i „Pregled robe\" (naziv, jedinica mjere i barkod, bez cijena).\n- Skenirane fakture: stanje skena se nalazi brže kad ih je mnogo.",
+  "paket": "menadzer-paket-2.7.34.json.gz",
+  "sha256": "b938b4a4dbb3c59b21ea675ded81407979c479069e59627412771f7e07f9e8ed",
+  "velicina": 3510895,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "8c16ec044d9beb7c98d6c37690e33e9d43cce1ef3a46b093aabc8b6ee75c6efa",
-  "apkVelicina": 26674716
+  "apkSha256": "1caff94cef5788f09497c811ec294ce08dbb3a2c6646e38905a892c84d41aa3c",
+  "apkVelicina": 26679968
 }
