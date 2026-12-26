@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.48",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.48.zip",
+  "verzija": "2.7.49",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.49.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "cc47a838698b8b01681809cbfde1ef9e66decb53e5ce7607366136e790f51ab9",
+  "sha256": "1162e174b3a7c16677048c2f30130a99d28740965f0de6195cbb62399b8b4183",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.48\n\n1. Glavni računar više ne zastaje tokom razmjene\n- Povezivanje redova popisa iz Menadžera sa artiklima sada radi u pozadini, u kratkim dijelovima. Ekran i unos za to vrijeme rade bez zastoja.\n- Povezivanje se ne ponavlja dok se podaci nijesu mijenjali.\n- Način povezivanja i ishod su isti kao do sada.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.49\n\n1. Veza artikla sa fakture i artikla kase po barkodu\n- Veza po barkodu se upisuje sama samo kad cijene potvrde jedinicu: 1 komad ili pakovanje od više komada. Bez potvrde artikal ostaje nepovezan (Artikli → Veza sa kasom).\n- Barkodovi artikla sa fakture prelaze na artikal kase samo uz vezu od 1 komada koju cijene potvrđuju.\n- Uvoz kataloga dobavljača i paketa veza ne prenosi barkodove na artikal kase. Šifra dobavljača sa više barkodova se preskače.\n- Zatečena veza po barkodu sa 1 komadom, za koju cijene potvrđuju pakovanje, dobija broj komada pakovanja (jednom, na glavnom računaru).\n\n2. Glavni računar ne zastaje dok popis traje\n- Prijem redova popisa iz Menadžera traži artikle u pozadini, u kratkim dijelovima. Ekran i unos za to vrijeme rade bez zastoja. Ishod prijema je isti kao do sada.\n- Traženje artikla po barkodu, šifri dobavljača i nazivu je brže.",
   "datum": "2026-12-26",
-  "sha256Android": "346b78714eb50e50c63f0d3918bebfaf4b3b5d117eb9a7d1ff56efe077aee181",
-  "verzijaPrethodna": "2.7.47",
+  "sha256Android": "016893f6cc8c9d17cb652ce34e6ae3b4b0b75f05ddcf1ca59dda71c5ef8346a3",
+  "verzijaPrethodna": "2.7.48",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
