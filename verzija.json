@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.50",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.50.zip",
+  "verzija": "2.7.51",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.51.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "5fcf53fc5a4a17968b723aee382831e5116c3148562173b152d79b0c6dcc16ef",
+  "sha256": "15f6aa1bab8e6308124fad9a80ad333c6ac20eaef74bf3344c7094b7592a0392",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.50\n\nPravilnik o sistematizaciji: datum donošenja i broj akta\n- Kadrovi → Sistematizacija: uz dugme „Pravilnik o sistematizaciji (PDF)\" su polja „Datum donošenja\" i „Broj akta\".\n- Upisani datum nosi cio pravilnik: uvod, mjesto i datum uz potpis i Prilog 2. Isti datum ide u evidenciju dokumenata.\n- Prazno polje datuma = današnji datum. Prazno polje broja = sljedeći broj u godini.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.51\n\nStari računi dobavljača: knjižna odobrenja i korektivni računi koji su ostali u plusu\n- Za starije ulazne račune koji nemaju sačuvan zapis Poreske, glavni računar sam u pozadini pita Poresku koji je tip računa. Ne treba ništa pokretati.\n- Obična faktura ostaje kako jeste.\n- Knjižno odobrenje ili korektivni račun (povrat robe) koji je knjižen u plusu ispravlja se u umanjenje duga, kao i kod novih računa.\n- U zaključanom mjesecu program ništa ne mijenja sam: dokument se vidi u Knjige i porezi → Za pregled → „Predznak odobrenja dobavljača\" i ispravlja se kad se mjesec otključi.",
   "datum": "2026-12-27",
-  "sha256Android": "7a1fad2a964b953e73b7bccb683fa27426038e3b98427522bb7a7b7428f4608d",
-  "verzijaPrethodna": "2.7.49",
+  "sha256Android": "a0bdcc49f6e078d6287c5e41b140d5d331121c92bc2e45e2db1cd5230dfef8f7",
+  "verzijaPrethodna": "2.7.50",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
