@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.52",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.52.zip",
+  "verzija": "2.7.53",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.53.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "3735936ffe84c49720582b62d49ccdba781b0edbe042de463fcccb5c24c68936",
+  "sha256": "cc4ffaebf5e7e9e4531d1fcd211d01482104ca84a4649c9237be12deb15c4b36",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.52\n\nUvoz iz Excela\n- Bruto bilans, početna stanja i uvoz zarada: iznos koji je u Excelu upisan kao broj čita se tačno (ranije je 1234,56 moglo postati 123456).\n- Početno stanje robe: kad fajl ima kolonu Objekat, uvoze se samo redovi izabranog objekta; ostali se navode u pregledu.\n\nDokumenti\n- Napomena narudžbe kupca prelazi na otpremnicu.\n- Upozorenje kad se isti artikal dodaje drugi put na prenos ili otpremnicu.\n- Predlog nabavke ne prelazi najveću zalihu artikla, kad je upisana.\n\nŠifarnici\n- Kupac: polje PDV broj na formi kupca.\n- Artikal i grupa artikala mogu se ugasiti: ne nude se pri unosu, a stanje, kartice i izvještaji ih i dalje računaju.\n- Kursna lista: program pita za potvrdu prije nego što ručno upisan kurs zamijeni kurs preuzet od Centralne banke.\n- Izmjene grupe kupaca vide se u tragu izmjena.\n\nRad programa\n- Program koji radi danima bez gašenja više ne ostaje sa bijelim prozorom poslije dva ažuriranja zaredom (važi od narednog ažuriranja).\n- Unutrašnja priprema za nove robne dokumente; izvještaji i iznosi su isti kao do sada.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.53\n\nKontrole knjiženja (da se greške ne ponavljaju)\n- Pazar: program ne prima PDV veći od onoga što promet dozvoljava, ni plaćanja veća od prometa. Ručni unos se odbija uz poruku; pazar primljen sa kase se ne odbija, nego se vidi u „Za pregled\".\n- Izvod banke: kad red izvoda nije pročitan do kraja, primalac se ne preuzima iz susjednog reda — stavka ostaje neraspoređena.\n- Upamćen račun primaoca: račun se ne pamti ako pripada drugom dobavljaču, banci ili samoj firmi; kad naziv primaoca ne liči na dobavljača, program pita. Pregled upamćenih veza sa brisanjem je u Banka → Pravila banke.\n- Svako plaćanje knjiženo na dobavljača koji nije primalac sa izvoda nosi svoje upozorenje dok se ne ispravi ili ne potvrdi kao tačno.\n- Račun dobavljača u plusu, a u tekstu stoji odobrenje, korektivni, storno ili povrat: upozorenje pri unosu.\n\nZa pregled (Knjige i porezi → Za pregled) — novi spiskovi starih slučajeva\n- Pazari sa nemogućim PDV-om i pazari sa plaćanjem većim od prometa.\n- Plaćanja na dobavljača koji nije primalac sa izvoda.\n- Upamćeni računi za provjeru.\n- Dobavljači čija se uvezena kartica ne slaže sa našim saldom; pri uvozu kartice izdvajaju se odobrenja i kompenzacije kojih nema u knjigama.\n- Računi dobavljača koje Poreska nije potvrdila.\nProgram sam ne mijenja nijedno proknjiženo plaćanje ni pazar.\n\nZaključavanje i ispravke\n- Mjesec koji je ranije bio zaključan može se ponovo zaključati i kad ima pazara bez podjele po stopama, uz potvrdu i zapis u tragu (i u pregledu agencije i pri predaji paketa knjigovođi).\n- Na računaru koji nije glavni, dugmad za ispravku knjiženja su unaprijed isključena sa objašnjenjem.",
   "datum": "2026-12-28",
-  "sha256Android": "09340cafdf6e262218df76b734c44f9cbc6d2e243d901fc0cd9a5e5f55094b5d",
-  "verzijaPrethodna": "2.7.51",
+  "sha256Android": "c5d0d4b48c6f5df3ac9e41d6091a593e1a692541af1ea71ce9dddf6f47c10f03",
+  "verzijaPrethodna": "2.7.52",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
