@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.56",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.56.zip",
+  "verzija": "2.7.58",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.58.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "e14918fc80d1215dae79b73ff08b2bcab19ad3fa6644d77975d0dbf6d77781fc",
+  "sha256": "caed2455ae6f0263ea2eb01e202f985ad313fef6d1ab58fb3379077ebd26e20c",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.56\n\nKartica dobavljača — fakture koje nedostaju\n- Poslije „Učitaj karticu dobavljača\" nalaz poređenja se pamti sam, pri zatvaranju prozora.\n- Na kartici dobavljača se vide saldo po kartici dobavljača, saldo u knjigama i razlika, i spisak „Fakture koje nedostaju\" (datum, broj, iznos).\n- Stavka nestaje sa spiska kad se faktura unese; provjerena stavka se označava sa „Riješeno\".\n- Posebno su navedene stavke koje na kartici dobavljača umanjuju dug, a nema ih u knjigama.\n- Fakture i plaćanja se pri tome ne mijenjaju.\n\nPazari kasa — kasa ugašena prije ponoći\n- Pazar dana koji kasa nije zaključila (ugašena je prije ponoći, a sutradan se ne uključuje) upisuje se sutradan iz posljednjeg dnevnog izvještaja kase, uz napomenu „kasa nije javila zaključenje dana\".\n- Iznos se sam usklađuje kad se kasa ponovo javi. Takav pazar se ne unosi ručno.\n- Promet po artiklima tog dana stiže kad se kasa ponovo uključi.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.58\n\nPočetna — tačne brojke i grafikoni\n- Dug dobavljačima, obaveze, PDV i rezultat po mjesecima računaju se isto kao u izvještajima, pa se brojke na karticama i na grafikonima slažu.\n- Mjesec za koji podaci nisu potpuni (nema troškova, pazari bez podjele po stopama, mjesec nije proknjižen) je označen, a rezultat se tada prikazuje kao procjena, ne kao zarada.\n\nZa pregled — pet novih kontrola podataka koji su već u knjigama\n- Pazari upisani dvaput (isti objekat, dan i iznos ili isti Z broj; isti iznos u razmaku do tri dana).\n- Pazari sa spornim datumom (nemoguća godina, datum u budućnosti, više pazara pod jednim danom dok susjedni dan nema nijedan).\n- Ručna plaćanja dobavljaču koja ponavljaju plaćanje već proknjiženo sa izvoda banke.\n- Zaključeni otpisi koji nisu proknjiženi.\n- Kalkulacije sa privremenim brojem.\nProgram u ovim spiskovima ništa ne mijenja sam. Red koji je tačan potvrdite i više se ne prikazuje.\n\nRok plaćanja računa dobavljača\n- Rok plaćanja sa Poreske se čita po našem vremenu. Do sada je kod dijela računa bio upisan dan ranije.\n- Već upisani rokovi se ispravljaju sami, samo iz podatka Poreske i samo ako rok nije ručno mijenjan.\n\nUnos pazara\n- Pazar sa nemogućom godinom (na primjer 0202) se više ne može snimiti.",
   "datum": "2026-12-28",
-  "sha256Android": "e04d20a40c58899c5edffdbe8b06be241976a473462612046b118c03c1bb5cd3",
-  "verzijaPrethodna": "2.7.55",
+  "sha256Android": "8aa8dbc670c5b10f8664eca17f9e85e00b60e14e66dae7e9fc5e50cab1db51bb",
+  "verzijaPrethodna": "2.7.56",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
