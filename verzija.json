@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.54",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.54.zip",
+  "verzija": "2.7.55",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.55.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "ad991fd74719413df7072db6ec0d415c208e1d2e5db9b142d55c6ebfe70f8c75",
+  "sha256": "ca3622503cd094aa0ca2616f35e271fc34f8c982debece2a80eb23ac9e42c008",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.54\n\nPlate — radnik koji pripada mjesecu, a nema obračun\n- Otvoren obračun plata navodi radnike koji pripadaju tom mjesecu, a nemaju obračun (vraćen na aktivne, datum prestanka obrisan, unesen poslije punjenja mjeseca). Uz svakog stoji dugme „Dodaj u obračun\".\n- Dodaje se samo taj radnik, sa redovnim radom za svoj period u mjesecu i osnovnom platom iz kartona. Obračuni ostalih radnika se ne mijenjaju.\n- Pri zaključavanju obračuna program navodi radnike koji pripadaju mjesecu, a nemaju obračun, i traži potvrdu.\n\nKarton radnika\n- „Aktivan: Ne\" bez datuma prestanka traži potvrdu, uz objašnjenje da se neaktivan radnik ne prenosi u naredne mjesece.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.55\n\nRazmjena između računara — vraćanje podatka na ranije stanje\n- Izmjena koja podatak vraća na stanje koje je već jednom važilo (radnik vraćen na aktivne, obrisana obustava koja je bila dodata i slično) sada stiže na ostale računare. Do sada su je ostali računari odbacivali kao već viđenu, bez poruke u spisku „Izmjene koje čekaju\".\n- Takva izmjena se više ne gubi ni na računaru koji ju je napravio kad on preuzme bazu glavnog računara.\n- Važi za radnike, plate, smjene, odsustva i ostale podatke koji idu zaštićenom razmjenom. Potrebno je da i računar koji šalje i računar koji prima budu na ovoj verziji.",
   "datum": "2026-12-28",
-  "sha256Android": "050a2784a223d2b30b65631e8353a16e76e8cb1aed36f18c1b239ec0b2f7b10e",
-  "verzijaPrethodna": "2.7.53",
+  "sha256Android": "ed7461717374bff41f693ba214e4b2c05c4463f5246d041443bb34d67c931d2e",
+  "verzijaPrethodna": "2.7.54",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
