@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.51",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.51.zip",
+  "verzija": "2.7.52",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.52.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "15f6aa1bab8e6308124fad9a80ad333c6ac20eaef74bf3344c7094b7592a0392",
+  "sha256": "3735936ffe84c49720582b62d49ccdba781b0edbe042de463fcccb5c24c68936",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.51\n\nStari računi dobavljača: knjižna odobrenja i korektivni računi koji su ostali u plusu\n- Za starije ulazne račune koji nemaju sačuvan zapis Poreske, glavni računar sam u pozadini pita Poresku koji je tip računa. Ne treba ništa pokretati.\n- Obična faktura ostaje kako jeste.\n- Knjižno odobrenje ili korektivni račun (povrat robe) koji je knjižen u plusu ispravlja se u umanjenje duga, kao i kod novih računa.\n- U zaključanom mjesecu program ništa ne mijenja sam: dokument se vidi u Knjige i porezi → Za pregled → „Predznak odobrenja dobavljača\" i ispravlja se kad se mjesec otključi.",
-  "datum": "2026-12-27",
-  "sha256Android": "a0bdcc49f6e078d6287c5e41b140d5d331121c92bc2e45e2db1cd5230dfef8f7",
-  "verzijaPrethodna": "2.7.50",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.52\n\nUvoz iz Excela\n- Bruto bilans, početna stanja i uvoz zarada: iznos koji je u Excelu upisan kao broj čita se tačno (ranije je 1234,56 moglo postati 123456).\n- Početno stanje robe: kad fajl ima kolonu Objekat, uvoze se samo redovi izabranog objekta; ostali se navode u pregledu.\n\nDokumenti\n- Napomena narudžbe kupca prelazi na otpremnicu.\n- Upozorenje kad se isti artikal dodaje drugi put na prenos ili otpremnicu.\n- Predlog nabavke ne prelazi najveću zalihu artikla, kad je upisana.\n\nŠifarnici\n- Kupac: polje PDV broj na formi kupca.\n- Artikal i grupa artikala mogu se ugasiti: ne nude se pri unosu, a stanje, kartice i izvještaji ih i dalje računaju.\n- Kursna lista: program pita za potvrdu prije nego što ručno upisan kurs zamijeni kurs preuzet od Centralne banke.\n- Izmjene grupe kupaca vide se u tragu izmjena.\n\nRad programa\n- Program koji radi danima bez gašenja više ne ostaje sa bijelim prozorom poslije dva ažuriranja zaredom (važi od narednog ažuriranja).\n- Unutrašnja priprema za nove robne dokumente; izvještaji i iznosi su isti kao do sada.",
+  "datum": "2026-12-28",
+  "sha256Android": "09340cafdf6e262218df76b734c44f9cbc6d2e243d901fc0cd9a5e5f55094b5d",
+  "verzijaPrethodna": "2.7.51",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
