@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.55",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.55.zip",
+  "verzija": "2.7.56",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.56.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "ca3622503cd094aa0ca2616f35e271fc34f8c982debece2a80eb23ac9e42c008",
+  "sha256": "e14918fc80d1215dae79b73ff08b2bcab19ad3fa6644d77975d0dbf6d77781fc",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.55\n\nRazmjena između računara — vraćanje podatka na ranije stanje\n- Izmjena koja podatak vraća na stanje koje je već jednom važilo (radnik vraćen na aktivne, obrisana obustava koja je bila dodata i slično) sada stiže na ostale računare. Do sada su je ostali računari odbacivali kao već viđenu, bez poruke u spisku „Izmjene koje čekaju\".\n- Takva izmjena se više ne gubi ni na računaru koji ju je napravio kad on preuzme bazu glavnog računara.\n- Važi za radnike, plate, smjene, odsustva i ostale podatke koji idu zaštićenom razmjenom. Potrebno je da i računar koji šalje i računar koji prima budu na ovoj verziji.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.56\n\nKartica dobavljača — fakture koje nedostaju\n- Poslije „Učitaj karticu dobavljača\" nalaz poređenja se pamti sam, pri zatvaranju prozora.\n- Na kartici dobavljača se vide saldo po kartici dobavljača, saldo u knjigama i razlika, i spisak „Fakture koje nedostaju\" (datum, broj, iznos).\n- Stavka nestaje sa spiska kad se faktura unese; provjerena stavka se označava sa „Riješeno\".\n- Posebno su navedene stavke koje na kartici dobavljača umanjuju dug, a nema ih u knjigama.\n- Fakture i plaćanja se pri tome ne mijenjaju.\n\nPazari kasa — kasa ugašena prije ponoći\n- Pazar dana koji kasa nije zaključila (ugašena je prije ponoći, a sutradan se ne uključuje) upisuje se sutradan iz posljednjeg dnevnog izvještaja kase, uz napomenu „kasa nije javila zaključenje dana\".\n- Iznos se sam usklađuje kad se kasa ponovo javi. Takav pazar se ne unosi ručno.\n- Promet po artiklima tog dana stiže kad se kasa ponovo uključi.",
   "datum": "2026-12-28",
-  "sha256Android": "ed7461717374bff41f693ba214e4b2c05c4463f5246d041443bb34d67c931d2e",
-  "verzijaPrethodna": "2.7.54",
+  "sha256Android": "e04d20a40c58899c5edffdbe8b06be241976a473462612046b118c03c1bb5cd3",
+  "verzijaPrethodna": "2.7.55",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
