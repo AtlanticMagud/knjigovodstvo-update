@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.53",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.53.zip",
+  "verzija": "2.7.54",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.54.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "cc4ffaebf5e7e9e4531d1fcd211d01482104ca84a4649c9237be12deb15c4b36",
+  "sha256": "ad991fd74719413df7072db6ec0d415c208e1d2e5db9b142d55c6ebfe70f8c75",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.53\n\nKontrole knjiženja (da se greške ne ponavljaju)\n- Pazar: program ne prima PDV veći od onoga što promet dozvoljava, ni plaćanja veća od prometa. Ručni unos se odbija uz poruku; pazar primljen sa kase se ne odbija, nego se vidi u „Za pregled\".\n- Izvod banke: kad red izvoda nije pročitan do kraja, primalac se ne preuzima iz susjednog reda — stavka ostaje neraspoređena.\n- Upamćen račun primaoca: račun se ne pamti ako pripada drugom dobavljaču, banci ili samoj firmi; kad naziv primaoca ne liči na dobavljača, program pita. Pregled upamćenih veza sa brisanjem je u Banka → Pravila banke.\n- Svako plaćanje knjiženo na dobavljača koji nije primalac sa izvoda nosi svoje upozorenje dok se ne ispravi ili ne potvrdi kao tačno.\n- Račun dobavljača u plusu, a u tekstu stoji odobrenje, korektivni, storno ili povrat: upozorenje pri unosu.\n\nZa pregled (Knjige i porezi → Za pregled) — novi spiskovi starih slučajeva\n- Pazari sa nemogućim PDV-om i pazari sa plaćanjem većim od prometa.\n- Plaćanja na dobavljača koji nije primalac sa izvoda.\n- Upamćeni računi za provjeru.\n- Dobavljači čija se uvezena kartica ne slaže sa našim saldom; pri uvozu kartice izdvajaju se odobrenja i kompenzacije kojih nema u knjigama.\n- Računi dobavljača koje Poreska nije potvrdila.\nProgram sam ne mijenja nijedno proknjiženo plaćanje ni pazar.\n\nZaključavanje i ispravke\n- Mjesec koji je ranije bio zaključan može se ponovo zaključati i kad ima pazara bez podjele po stopama, uz potvrdu i zapis u tragu (i u pregledu agencije i pri predaji paketa knjigovođi).\n- Na računaru koji nije glavni, dugmad za ispravku knjiženja su unaprijed isključena sa objašnjenjem.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.54\n\nPlate — radnik koji pripada mjesecu, a nema obračun\n- Otvoren obračun plata navodi radnike koji pripadaju tom mjesecu, a nemaju obračun (vraćen na aktivne, datum prestanka obrisan, unesen poslije punjenja mjeseca). Uz svakog stoji dugme „Dodaj u obračun\".\n- Dodaje se samo taj radnik, sa redovnim radom za svoj period u mjesecu i osnovnom platom iz kartona. Obračuni ostalih radnika se ne mijenjaju.\n- Pri zaključavanju obračuna program navodi radnike koji pripadaju mjesecu, a nemaju obračun, i traži potvrdu.\n\nKarton radnika\n- „Aktivan: Ne\" bez datuma prestanka traži potvrdu, uz objašnjenje da se neaktivan radnik ne prenosi u naredne mjesece.",
   "datum": "2026-12-28",
-  "sha256Android": "c5d0d4b48c6f5df3ac9e41d6091a593e1a692541af1ea71ce9dddf6f47c10f03",
-  "verzijaPrethodna": "2.7.52",
+  "sha256Android": "050a2784a223d2b30b65631e8353a16e76e8cb1aed36f18c1b239ec0b2f7b10e",
+  "verzijaPrethodna": "2.7.53",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
