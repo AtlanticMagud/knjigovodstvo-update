@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.59",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.59.zip",
+  "verzija": "2.7.60",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.60.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "641452a084a90fe3000791c69e519b45a55464210f909766315483152a432648",
+  "sha256": "3f5437dd2c3cd6151570e126950cbfd0ce09ebed042ea1627ce7085f63114c01",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.59\n\nVAŽNO za firme sa više računara: prvo ažurirati glavni računar, pa istog dana sve ostale. Zaštita važi u potpunosti tek kad svi računari imaju 2.7.59.\n\nRazmjena podataka između računara\n- Dva prenosa, otpisa ili izlazna dokumenta unesena u istoj sekundi za isti objekat na dva računara više se ne zamjenjuju: poslije razmjene oba dokumenta postoje na svim računarima i zalihe su iste.\n- Prenos i otpis koji nastaju iz drugog dokumenta (povratnica kupca, utovar i razduženje vozila, dokument iz Menadžera, zapisnik o prijemu) sada idu i na ostale računare. Ranije su ostajali samo na računaru na kojem su napravljeni.\n- Popis dijela robe i popis cijelog objekta istog dana ostaju dva dokumenta.\n- Više istih uplata kupca (isti datum i iznos) sa dva računara ostaju sve, kad su oba računara ažurirana.\n\nBroj dokumenta\n- Povratnica kupca, reklamacija, komision, putni nalog, kompenzacija, materijalni dokument, radni nalog i razgraničenje: dva računara više ne mogu ostaviti dva dokumenta pod istim brojem. Dokument koji je na drugom računaru izdat pod drugim brojem ima oznaku „izdat kao …\" sa brojem sa štampanog primjerka.\n\nZa pregled (Knjige i porezi → Za pregled) — novi spiskovi\n- Dokumenti bez svog prenosa ili otpisa: povratnice, razduženja vozača i drugi dokumenti čiji prenos ili otpis nije na ovom računaru. Dugme „Otvori dokument\" otvara izvorni dokument.\n- Dokumenti sa istim brojem, nastali prije ove verzije. Program ih ne mijenja.\n\nŠta provjeriti poslije ažuriranja\n- Na sporednom računaru: Povezivanje — preuzeti podatke glavnog računara, pa otvoriti „Za pregled\" i pogledati spisak „Dokumenti bez svog prenosa ili otpisa\".\n- Ako red ostane i na glavnom računaru, prenos ili otpis se unosi ručno, samo na glavnom računaru. Program ga ne unosi sam, da ne bi nastao dva puta.\n- Ko prodaje iz vozila: uporediti zalihu vozila sa utovarnim listama. Utovar unesen na sporednom računaru prije ove verzije program ne može prikazati na spisku.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.60\n\nZalihe po objektu — tačnije razduženje\n- Pazar koji nema podjelu po stopama PDV više ne razdužuje robu i za iznos PDV-a. Do sada je zbog toga knjigovodstveno stanje bilo prenisko, kod nekih objekata i negativno.\n- Iz takvih dana PDV se skida po prosječnoj stopi robe objekta. Ekran i izvoz pišu koliko je takvih pazara i da je taj dio stanja procjena.\n- Tačan iznos se dobija kad se podjela po stopama upiše sa Z-izvještaja.\n- Procjena zarade na Početnoj i procjena poreza na dobit koriste isto stanje zaliha kad nema popisa, pa se i one mijenjaju.",
   "datum": "2026-12-29",
-  "sha256Android": "4dfd268671651b1ce58c61f8327da96fa1ddcfd7e1765ad022393c931c3dadef",
-  "verzijaPrethodna": "2.7.58",
+  "sha256Android": "6ab506e77e930425b41cd45c7d5acfe0a58ae58c920c7fb920e04f2aa20592fb",
+  "verzijaPrethodna": "2.7.59",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
