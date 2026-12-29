@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.37",
+  "verzija": "2.7.38",
   "datum": "2026-12-29",
-  "opis": "Kase dobijaju stanje robe i kad uređaj administratora ne radi.\n\n- Stanje robe za kase šalje i računar sa Menadžerom koji nije administratorov, kad je stanje na serveru starije od 45 minuta. U verzijama 2.7.35 i 2.7.36 taj računar je stanje izračunao, ali ga nije poslao, pa su kase ostajale na stanju koje je posljednji put poslao uređaj administratora.\n- Telefoni i tableti stanje robe kasama ne šalju, kao ni do sada.",
-  "paket": "menadzer-paket-2.7.37.json.gz",
-  "sha256": "b6e7c6af4f5f418e320199408ad50fa64c0fae6ad724372501280036965d7e4b",
-  "velicina": 3525091,
+  "opis": "Kontrola kasira: sedmični pregled po kasiru i pregled brisanja po kasirima i kasama.\n\n- Kase i pazar → Kasiri i pazar → „Pregled po kasiru\": za svakog kasira broj smjena, razlika pri brojanju, dani bez brojanja, brisanja, popusti, storno i preuzimanja smjene bez brojanja. Period se bira, početni je sedmica.\n- Kase i pazar → Kasiri i pazar → „Brisanja\": obrisani računi i uklonjene stavke po kasirima ili po kasama, za smjenu, dan, sedmicu ili mjesec.\n- Upozorenje „Preuzimanje smjene bez brojanja\": smjena je preuzeta za manje od 60 sekundi. Kasa 2.7.54 javlja tačno trajanje brojanja; za starije kase se računa vrijeme od predaje do preuzimanja.\n- Upozorenje „Nema prijave na kasi\": 15 minuta poslije početka radnog vremena objekta na kasama nema prijave.\n- „Prodato bez stanja\" stiže kao jedno zbirno obavještenje dnevno po objektu, umjesto posebnog obavještenja za svaki artikal.\n- Nepoznat barkod sa kase otvara zadatak „Povežite barkod\" već na prvo skeniranje (do sada poslije tri). Prag se mijenja u Podešavanjima.\n- „Prodat artikal bez šifre\" (Kasa 2.7.54): roba koje nema u cjenovniku, a naziv i cijenu je upisao kasir, vidi se u upozorenjima kasa.",
+  "paket": "menadzer-paket-2.7.38.json.gz",
+  "sha256": "2b13a6e07ea4e8bf7c292d35152b4f36b5fa8c28ea87eb60873fbe27587fc255",
+  "velicina": 3538728,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "65911213205cb215f02d8e546cd0e16cb01a336fa408691b48e179c214a5f921",
-  "apkVelicina": 26688636
+  "apkSha256": "efc2b73c63d30a89ac46845d34092b2bad6711ccc1db8ab9ef5503a6919466ec",
+  "apkVelicina": 26698048
 }
