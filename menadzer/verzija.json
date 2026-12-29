@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.35",
+  "verzija": "2.7.36",
   "datum": "2026-12-29",
-  "opis": "Stanje robe poslije popisa: isto na svim uređajima i na kasama; brži ekran „Danas\".\n- Stanje robe poslije popisa: svaki uređaj pri pokretanju provjerava da mu zaključen popis odgovara konačnom zbiru zaključenja i sam ispravlja redove koji odstupaju. Na pojedinim uređajima je dio prebrojanih artikala ostajao sa količinom nula, pa su i kase javljale „prodato bez stanja\" za robu koje ima.\n- Stanje robe za kase: kad uređaj administratora ne radi, stanje kasama šalje i drugi računar sa Menadžerom, čim je podatak na serveru stariji od 45 minuta. Do sada su kase ostajale na posljednjem stanju koje je poslao uređaj administratora.\n- Stanje robe za kase: artikal sa fakture i artikal koji je otvorila kasa sa istom šifrom idu kasi kao jedan red (zbir).\n- Ekran „Danas\" se otvara brže: provjera granice marže više ne čita cio šifarnik kase za svaku promjenu cijene.",
-  "paket": "menadzer-paket-2.7.35.json.gz",
-  "sha256": "fbf174a16adcbc045066c86f04de803ec9d16258abb9f58415e825ad5cc2b19d",
-  "velicina": 3522578,
+  "opis": "Stanje robe: ista roba se vodi jednom; prvi popis objekta je početno stanje; preuzimanje iz Knjigovodstva ne prekida rad.\n\n- Artikal sa fakture i artikal kase koji su povezani vode se kao jedna roba. Kad je artikal kase prebrojan, roba koja poslije popisa stigne po fakturi ulazi u njegovo stanje (po broju komada iz veze), pa je vide i kase. Do sada je prijem ostajao na artiklu sa fakture, a stanje prebrojanog artikla je samo opadalo.\n- Prvi zaključen popis cijelog objekta je početno stanje tog objekta. Njegova razlika prema ranijoj evidenciji se više ne prikazuje kao gubitak i ne ulazi u tačnost stanja.\n- Preuzimanje iz Knjigovodstva koje stigne samo više ne otvara prozor preko ekrana: natpis je u uglu, a veliko preuzimanje sačeka da se unos zaustavi (najduže 10 minuta).\n- Nazivi: „Roba bez prometa\" umjesto „Mrtva roba\" i „Zaliha za provjeru\" umjesto „Fantomska zaliha\".",
+  "paket": "menadzer-paket-2.7.36.json.gz",
+  "sha256": "f4d9873a1f7b2d547b637dc348f9c0b164b3fef369235a9cd43cff587da54333",
+  "velicina": 3524907,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "c9567e2d7c792ee1572479a3d8e8168b22824e5c086d4fec599f0c33e01c91b5",
-  "apkVelicina": 26686996
+  "apkSha256": "e3bf7e1f45e7e40712f5a0aafaf0ef995c8ca05a975c4e387c50922d3cbb64c5",
+  "apkVelicina": 26688888
 }
