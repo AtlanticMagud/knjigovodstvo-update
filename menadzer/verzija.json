@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.34",
-  "datum": "2026-12-26",
-  "opis": "Popis: nalozi menadžera ne koče dok radnici broje; otkazivanje probnog popisa; računar kasira za traženje robe.\n- Popis: računar i tablet menadžera više ne zastaju dok telefoni radnika broje. Brojanje sa telefona se obrađuje samo za redove koji su se promijenili, a obavještenja i upozorenja kasa se poslije razmjene računaju najviše jednom u minutu.\n- Tablet i telefon menadžera: cijela baza se više ne upisuje poslije svakog brojanja i poslije svake razmjene. Brojanje je odmah sačuvano u dnevniku popisa, a baza se upisuje u razmacima koji zavise od brzine uređaja, pri izlasku iz programa i pri odlasku u pozadinu.\n- Popis: sopstvena brojanja menadžera se šalju najviše jednom u minutu. Otvaranje i zaključenje popisa i ručna razmjena šalju odmah. Podaci za telefone radnika se ne pripremaju ponovo poslije svakog brojanja.\n- Zaključen popis se čuva u svom fajlu, pa redovna razmjena poslije popisa ostaje brza. Knjigovodstvo ga prima kao do sada.\n- Otkazivanje popisa u kome su brojali i drugi uređaji: „Odustani od popisa\" sada radi i za takav popis (probni popis, popis otvoren greškom). Otkazuje ga osoba koja ga je pokrenula, administrator ili direktor, uz dvije potvrde. Otkazan popis se sklanja sa svih uređaja i iz Knjigovodstva i ne ulazi u zalihe.\n- Računar kasira: Menadžer na računaru pored kase povezuje se kodom za telefone radnika (kartica „Računar kasira (traženje robe)\" na prvom ekranu). Kasir se prijavljuje imenom i PIN-om i vidi samo „Traži robu\" i „Pregled robe\" (naziv, jedinica mjere i barkod, bez cijena).\n- Skenirane fakture: stanje skena se nalazi brže kad ih je mnogo.",
-  "paket": "menadzer-paket-2.7.34.json.gz",
-  "sha256": "b938b4a4dbb3c59b21ea675ded81407979c479069e59627412771f7e07f9e8ed",
-  "velicina": 3510895,
+  "verzija": "2.7.35",
+  "datum": "2026-12-29",
+  "opis": "Stanje robe poslije popisa: isto na svim uređajima i na kasama; brži ekran „Danas\".\n- Stanje robe poslije popisa: svaki uređaj pri pokretanju provjerava da mu zaključen popis odgovara konačnom zbiru zaključenja i sam ispravlja redove koji odstupaju. Na pojedinim uređajima je dio prebrojanih artikala ostajao sa količinom nula, pa su i kase javljale „prodato bez stanja\" za robu koje ima.\n- Stanje robe za kase: kad uređaj administratora ne radi, stanje kasama šalje i drugi računar sa Menadžerom, čim je podatak na serveru stariji od 45 minuta. Do sada su kase ostajale na posljednjem stanju koje je poslao uređaj administratora.\n- Stanje robe za kase: artikal sa fakture i artikal koji je otvorila kasa sa istom šifrom idu kasi kao jedan red (zbir).\n- Ekran „Danas\" se otvara brže: provjera granice marže više ne čita cio šifarnik kase za svaku promjenu cijene.",
+  "paket": "menadzer-paket-2.7.35.json.gz",
+  "sha256": "fbf174a16adcbc045066c86f04de803ec9d16258abb9f58415e825ad5cc2b19d",
+  "velicina": 3522578,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "1caff94cef5788f09497c811ec294ce08dbb3a2c6646e38905a892c84d41aa3c",
-  "apkVelicina": 26679968
+  "apkSha256": "c9567e2d7c792ee1572479a3d8e8168b22824e5c086d4fec599f0c33e01c91b5",
+  "apkVelicina": 26686996
 }
