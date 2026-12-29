@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.36",
+  "verzija": "2.7.37",
   "datum": "2026-12-29",
-  "opis": "Stanje robe: ista roba se vodi jednom; prvi popis objekta je početno stanje; preuzimanje iz Knjigovodstva ne prekida rad.\n\n- Artikal sa fakture i artikal kase koji su povezani vode se kao jedna roba. Kad je artikal kase prebrojan, roba koja poslije popisa stigne po fakturi ulazi u njegovo stanje (po broju komada iz veze), pa je vide i kase. Do sada je prijem ostajao na artiklu sa fakture, a stanje prebrojanog artikla je samo opadalo.\n- Prvi zaključen popis cijelog objekta je početno stanje tog objekta. Njegova razlika prema ranijoj evidenciji se više ne prikazuje kao gubitak i ne ulazi u tačnost stanja.\n- Preuzimanje iz Knjigovodstva koje stigne samo više ne otvara prozor preko ekrana: natpis je u uglu, a veliko preuzimanje sačeka da se unos zaustavi (najduže 10 minuta).\n- Nazivi: „Roba bez prometa\" umjesto „Mrtva roba\" i „Zaliha za provjeru\" umjesto „Fantomska zaliha\".",
-  "paket": "menadzer-paket-2.7.36.json.gz",
-  "sha256": "f4d9873a1f7b2d547b637dc348f9c0b164b3fef369235a9cd43cff587da54333",
-  "velicina": 3524907,
+  "opis": "Kase dobijaju stanje robe i kad uređaj administratora ne radi.\n\n- Stanje robe za kase šalje i računar sa Menadžerom koji nije administratorov, kad je stanje na serveru starije od 45 minuta. U verzijama 2.7.35 i 2.7.36 taj računar je stanje izračunao, ali ga nije poslao, pa su kase ostajale na stanju koje je posljednji put poslao uređaj administratora.\n- Telefoni i tableti stanje robe kasama ne šalju, kao ni do sada.",
+  "paket": "menadzer-paket-2.7.37.json.gz",
+  "sha256": "b6e7c6af4f5f418e320199408ad50fa64c0fae6ad724372501280036965d7e4b",
+  "velicina": 3525091,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "e3bf7e1f45e7e40712f5a0aafaf0ef995c8ca05a975c4e387c50922d3cbb64c5",
-  "apkVelicina": 26688888
+  "apkSha256": "65911213205cb215f02d8e546cd0e16cb01a336fa408691b48e179c214a5f921",
+  "apkVelicina": 26688636
 }
