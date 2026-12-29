@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.61",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.61.zip",
+  "verzija": "2.7.62",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.62.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "dafb00631b0af843f25d1ea715aabfb9b56d3dba46880bb526a185d1b0d57828",
+  "sha256": "ff82dd7345a69b9ea8801eb38f902aeed24677346e508e9708c7986adce6bd02",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.61\n\nKartica dobavljača — razlika od jednog centa\n- Kad se iznos na kartici dobavljača i naš iznos razlikuju za jedan cent, red se više ne prijavljuje kao neslaganje. Do sada je takav red nekad izlazio kao razlika, a na kartici bez broja dokumenta i dvaput: kao „nema kod nas\" i kao „nema kod njih\".\n- Red koji se slaže uz cent razlike ima u opisu napomenu o zaokruženju.\n- Razlika od dva centa i više i dalje se prikazuje kao neslaganje.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.62\n\nLager i kartica artikla poslije popisa iz Menadžera\n- Popis cijelog objekta koji je zaključen u Menadžeru odmah postavlja količinsko stanje u Lageru i na kartici artikla, i prije nego što ga knjigovođa zaključi u Knjigovodstvu. Do sada je lager do zaključenja pokazivao stanje iz faktura bez popisa.\n- Vrijednost popisa za trgovačku knjigu, zalihe i porez na dobit nastaje i dalje tek kad knjigovođa zaključi popis.\n- Popis dijela objekta (odjeljka) ne postavlja stanje, kao ni do sada.\n- Novo stanje Knjigovodstvo šalje Menadžeru i kasama u redovnoj razmjeni.\n\nViše računara\n- Podatak da je popis iz Menadžera popis cijelog objekta prelazi na ostale računare. Prvo ažurirati glavni računar, pa ostale.\n\nŠta provjeriti poslije ažuriranja\n- Lager objekta sa zaključenim popisom iz Menadžera: stanje polazi od tog popisa (artikli koji su prije bili u minusu sada imaju prebrojanu količinu umanjenu za prodaju poslije popisa).\n- Artikli kase koji još nemaju artikal sa fakture ne ulaze u količinski lager dok se ne povežu; na popisu nose oznaku za takve artikle.",
   "datum": "2026-12-29",
-  "sha256Android": "5539752a5d65b1f32aa6f98e9916421a0c86eac431b593f6404800e9ea69ee10",
-  "verzijaPrethodna": "2.7.60",
+  "sha256Android": "33d5c84f9e132f2dd6abde43298318d4e288701af5fe26e803e2cf3c1bbbbe46",
+  "verzijaPrethodna": "2.7.61",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
