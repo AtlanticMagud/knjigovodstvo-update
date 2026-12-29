@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.62",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.62.zip",
+  "verzija": "2.7.63",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.63.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "ff82dd7345a69b9ea8801eb38f902aeed24677346e508e9708c7986adce6bd02",
+  "sha256": "c09f339f6647d433ec648a924fd6129cd7b612ba2af599ea302ea9b7b09618d4",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.62\n\nLager i kartica artikla poslije popisa iz Menadžera\n- Popis cijelog objekta koji je zaključen u Menadžeru odmah postavlja količinsko stanje u Lageru i na kartici artikla, i prije nego što ga knjigovođa zaključi u Knjigovodstvu. Do sada je lager do zaključenja pokazivao stanje iz faktura bez popisa.\n- Vrijednost popisa za trgovačku knjigu, zalihe i porez na dobit nastaje i dalje tek kad knjigovođa zaključi popis.\n- Popis dijela objekta (odjeljka) ne postavlja stanje, kao ni do sada.\n- Novo stanje Knjigovodstvo šalje Menadžeru i kasama u redovnoj razmjeni.\n\nViše računara\n- Podatak da je popis iz Menadžera popis cijelog objekta prelazi na ostale računare. Prvo ažurirati glavni računar, pa ostale.\n\nŠta provjeriti poslije ažuriranja\n- Lager objekta sa zaključenim popisom iz Menadžera: stanje polazi od tog popisa (artikli koji su prije bili u minusu sada imaju prebrojanu količinu umanjenu za prodaju poslije popisa).\n- Artikli kase koji još nemaju artikal sa fakture ne ulaze u količinski lager dok se ne povežu; na popisu nose oznaku za takve artikle.",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.63\n\nKartica dobavljača — učitavanje i provjera\n- Ispravljeno čitanje kartica više dobavljača kod kojih su iznosi izlazili 0,00, saldo je bio udvostručen ili kartica nije mogla da se pročita.\n- Čitaju se i kartice u starom Excel formatu (.xls).\n- Kad kartica uz svaku stavku nosi saldo, program po njemu provjerava svaki red i početno stanje.\n- Broj i vrsta dokumenta se tačnije prepoznaju, uključujući broj izvoda uz uplate.\n\nZaštita od pogrešnog čitanja\n- Ako se zbir pročitanih stavki ne slaže sa saldom odštampanim na kartici ili dio iznosa nije pročitan, program to jasno navodi, ne prikazuje poređenje i ne pamti nalaz. Poređenje se može prikazati samo na izričit zahtjev.\n- Iznos koji ne može da se pročita više se ne upisuje kao 0,00.\n\nŠta provjeriti poslije ažuriranja\n- Kartice učitane ranije sa pogrešnim iznosima treba ponovo učitati; novi nalaz zamjenjuje stari za isti period.\n- Skenirane kartice bez teksta i dalje ne mogu da se pročitaju; od dobavljača treba tražiti Excel ili PDF iz programa.",
   "datum": "2026-12-29",
-  "sha256Android": "33d5c84f9e132f2dd6abde43298318d4e288701af5fe26e803e2cf3c1bbbbe46",
-  "verzijaPrethodna": "2.7.61",
+  "sha256Android": "6269714ff358c7d3908047e788cfb358ec401c0c11dab35c82d6a95a4478941e",
+  "verzijaPrethodna": "2.7.62",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
