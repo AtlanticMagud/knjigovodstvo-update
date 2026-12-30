@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.65",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.65.zip",
+  "verzija": "2.7.66",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.66.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "6cdc08664ae0d16e1f4333398c2bd107e67da0b10e64dbd72857fcb61903ae6a",
+  "sha256": "ea4e638654055cd611b0ee5f926469c3374d8176d16f0be1ff27ffd5b5303de8",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.65\n\nKartica dobavljača — poređenje\n- Početno stanje se prepoznaje i kad je na kartici odštampano kao običan prvi red od 01.01, bez riječi „početno\". Do sada je program u tom slučaju pogrešno prijavljivao da se početno stanje ne slaže.\n- Uz razliku salda sada piše od čega se sastoji: dokumenti kojih nema kod nas, dokumenti kojih nema kod dobavljača, različiti iznosi i zaokruživanje. Zbir je uvijek jednak razlici.\n- Stavke označene kao „riješeno\" ostaju navedene u sastavu razlike, jer oznaka ne mijenja saldo.\n- Kartica koja sadrži samo fakture, bez uplata: program to navodi, od zbira faktura odbija naša plaćanja i ne nudi potvrdu salda dok dobavljač ne pošalje karticu sa uplatama.\n- Isti račun sa drugim datumom ili sa razlikom od nekoliko centi više se ne prijavljuje kao dva dokumenta koja nedostaju, kad je par nedvosmislen.\n- Faktura i njeno storno na kartici dobavljača međusobno se poništavaju.\n\nIzvodi banke\n- Sponzorstvo i donacija se više ne knjiže automatski kao plaćanje dobavljaču; čekaju da ih korisnik razvrsta.\n\nŠta provjeriti poslije ažuriranja\n- Kartice kod kojih je prijavljena razlika početnog stanja treba ponovo učitati.",
-  "datum": "2026-12-29",
-  "sha256Android": "8040ea104f3fd852fb89df0e24dc872b5f8e99eae128cedc98c0200e926980bb",
-  "verzijaPrethodna": "2.7.64",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.66\n\nPRIJE AŽURIRANJA\n- Prvo ažurirajte glavni računar, zatim ostale.\n- Ispravke razmjene u potpunosti važe tek kad su svi računari firme na verziji 2.7.66.\n\nISPRAVLJENO U RAZMJENI IZMEĐU RAČUNARA\n- Sporedni računar poslije preuzimanja podataka više ne poništava izmjene koje je u međuvremenu unio glavni računar i ne vraća dokumente koje je glavni obrisao.\n- Dva troška sa istim nazivom, datumom i iznosom, unesena na dva računara, ostaju dva troška. Svaki zadržava svoje mjesto troška, profitni centar i uplatu.\n- Dobavljač upisan na trošku stiže i na drugi računar, pa je trošak na oba u dugu dobavljaču.\n- Brisanje nacrta fakture stiže na drugi računar.\n- Brisanje prenosa i otpisa na glavnom računaru stiže na ostale. Dokument koji je na drugom računaru proknjižen, zaključan ili u zaključanom mjesecu ostaje, uz obavještenje.\n- Izmjena načina plaćanja već primljene uplate kupca stiže na drugi računar.\n- Povratnica i radni nalog kojima je na drugom računaru dodijeljen drugi broj prikazuju i broj pod kojim su izdati, i na spisku veza i na štampi popisa po normativu.\n\nZA PREGLED\n- Dodat je spisak ranije primljenih zapisa koji su vezani za pogrešan dokument ili objekat, i troškova bez dobavljača iz šifarnika. Program u njima ništa ne mijenja sam.\n\nOGRANIČENJA\n- Dok je jedan računar na ranijoj verziji, dva ista troška se i dalje mogu spojiti u jedan.\n- Brisanje izdate fakture koja nije fiskalizovana, kalkulacije, plaćanja i popisa ne prenosi se na druge računare.\n- Dok je glavni računar na ranijoj verziji, njegova izmjena prenosa ili otpisa koji je već poslat ne upisuje se na sporednom ako je sat glavnog računara vraćen unazad. Zato prvo ažurirajte glavni.",
+  "datum": "2026-12-30",
+  "sha256Android": "a5b496754c80a9360dc2c1d1c1ad534b55b4a1e65c8492751242c4c3c255c797",
+  "verzijaPrethodna": "2.7.65",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
