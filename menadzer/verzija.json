@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.38",
-  "datum": "2026-12-29",
-  "opis": "Kontrola kasira: sedmični pregled po kasiru i pregled brisanja po kasirima i kasama.\n\n- Kase i pazar → Kasiri i pazar → „Pregled po kasiru\": za svakog kasira broj smjena, razlika pri brojanju, dani bez brojanja, brisanja, popusti, storno i preuzimanja smjene bez brojanja. Period se bira, početni je sedmica.\n- Kase i pazar → Kasiri i pazar → „Brisanja\": obrisani računi i uklonjene stavke po kasirima ili po kasama, za smjenu, dan, sedmicu ili mjesec.\n- Upozorenje „Preuzimanje smjene bez brojanja\": smjena je preuzeta za manje od 60 sekundi. Kasa 2.7.54 javlja tačno trajanje brojanja; za starije kase se računa vrijeme od predaje do preuzimanja.\n- Upozorenje „Nema prijave na kasi\": 15 minuta poslije početka radnog vremena objekta na kasama nema prijave.\n- „Prodato bez stanja\" stiže kao jedno zbirno obavještenje dnevno po objektu, umjesto posebnog obavještenja za svaki artikal.\n- Nepoznat barkod sa kase otvara zadatak „Povežite barkod\" već na prvo skeniranje (do sada poslije tri). Prag se mijenja u Podešavanjima.\n- „Prodat artikal bez šifre\" (Kasa 2.7.54): roba koje nema u cjenovniku, a naziv i cijenu je upisao kasir, vidi se u upozorenjima kasa.",
-  "paket": "menadzer-paket-2.7.38.json.gz",
-  "sha256": "2b13a6e07ea4e8bf7c292d35152b4f36b5fa8c28ea87eb60873fbe27587fc255",
-  "velicina": 3538728,
+  "verzija": "2.7.39",
+  "datum": "2026-12-31",
+  "opis": "Brži rad na tabletu i telefonu sa velikom bazom podataka.\n\n- Na Androidu se poslije svake izmjene upisuju samo izmijenjeni dijelovi baze, umjesto cijele baze. Prekid usred upisa ne oštećuje podatke: ostaje stanje prije tog upisa.\n- Podaci sa kasa, obavještenja o etiketama i zadaci se obrađuju u kraćim koracima, pa ekran prije odgovara na dodir. Zalihe i etikete se ne računaju ponovo dok se podaci ne promijene.\n- Snimak podataka iz Knjigovodstva se učitava tek kad počinje njegov uvoz, a ne dok korisnik radi u programu.\n- Magacin → objekti: stanje se računa objekat po objekat, uz prikaz napretka.",
+  "paket": "menadzer-paket-2.7.39.json.gz",
+  "sha256": "1da59a269b2e74b8d94c2e4d145dc1ce9b4252b412df9a2929f2bd664b98ab2e",
+  "velicina": 3542595,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "efc2b73c63d30a89ac46845d34092b2bad6711ccc1db8ab9ef5503a6919466ec",
-  "apkVelicina": 26698048
+  "apkSha256": "e65a37b9b0bfc422a8ad1d9f326cd36f3ace42ae768a8ce84abc1b9831c30ea9",
+  "apkVelicina": 26700568
 }
