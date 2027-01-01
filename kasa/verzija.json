@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.55",
-  "datum": "2027-01-01",
-  "napomene": "Objekti koji rade poslije ponoći: smjena se zaključuje posebno, bez dnevnog izvještaja, a ujutru se broji samo novac koji je u kasi. Listić i dnevni izvještaj pokazuju kartice do zaključenja i poslije njega, radi poređenja sa terminalom. „Na čekanje\" stavlja račun na čekanje odmah, bez opisa.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.55.zip",
-  "sha256": "e3bdf5732300ab3616b6bc512ceacb670dd725ee9312065dc956bc25936542f7",
-  "velicina": 2181401,
+  "verzija": "2.7.56",
+  "datum": "2027-01-02",
+  "napomene": "Objekti koji rade poslije ponoći: dnevni izvještaj ima dio „Kartice za terminal\" sa karticama po smjenama i ukupno za radni dan, uključujući naplatu poslije ponoći. Isti zbir je na listiću noćnog zaključenja smjene.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.56.zip",
+  "sha256": "18967106c33a5bef0f1d8524b2469bca5ae65f64d234ac792d2b7319fbe5ebc9",
+  "velicina": 2182026,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.55",
-  "sha256Android": "8a0d9b0090c463af9fa8778bc5999d85311f6f78699df178451b89c7226f20a3"
+  "verzijaAndroid": "2.7.56",
+  "sha256Android": "e2a5d7d29c5e101b38e3e64dbe260db9e39cbaffca01af5c0698b16c79e6521b"
 }
