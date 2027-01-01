@@ -1,0 +1,19 @@
+import{dv as p,f as g,ev as O,s as j,ew as k,ep as L,ex as K,n as z}from"./index-DIeMyBtC.js";const s=o=>z(Number(o)||0);function I(o,n="s"){return o?o<0?{w:` AND ${n}.MjestoTroskaID IS NULL`,p:[]}:{w:` AND ${n}.MjestoTroskaID=?`,p:[o]}:{w:"",p:[]}}function d(o){var A;const n=I(o.mjestoTroskaID),u=`n.Status<>'storniran' AND s.Konto LIKE ?${n.w}`,D=[String(o.konto||"").trim()+"%",...n.p],N=p(o.od),t=s((A=g(`SELECT COALESCE(SUM(s.Duguje-s.Potrazuje),0) AS S FROM ${O(o.dim,!0)} JOIN tblNalozi n ON n.NalogID=s.NalogID WHERE ${u} AND n.Datum<?${N.w}`,[...D,o.od,...N.p]))==null?void 0:A.S),a=j(`SELECT n.Datum, n.Broj, n.Vrsta, n.NalogID, s.Konto, s.Duguje, s.Potrazuje, COALESCE(s.Opis, n.Opis) AS Opis, s.VezniDok,
+      d.Naziv AS Dobavljac, ku.Naziv AS Kupac, m.Naziv AS Market, mt.Naziv AS MjestoTroska
+    FROM ${O(o.dim,!0)} JOIN tblNalozi n ON n.NalogID=s.NalogID
+      LEFT JOIN tblDobavljaci d ON d.DobavljacID=s.DobavljacID LEFT JOIN tblKupci ku ON ku.KupacID=s.KupacID LEFT JOIN tblMarket m ON m.MarketID=s.MarketID
+      LEFT JOIN tblMjestaTroska mt ON mt.MjestoID=s.MjestoTroskaID
+    WHERE ${u} AND n.Datum>=? AND n.Datum<=?${k()} ORDER BY n.Datum, n.NalogID, s.Rbr`,[...D,o.od,o.doD,o.od]);let r=t,E=0,i=0;for(const e of a)E+=Number(e.Duguje),i+=Number(e.Potrazuje),r=s(r+Number(e.Duguje)-Number(e.Potrazuje)),e.Saldo=r;return{pocetno:t,redovi:a,ukupno:{d:s(E),p:s(i),saldo:r}}}function $(o,n,u,D,N=!0,t){const a=u==="klasa"?1:u==="grupa"?2:u==="sintetika"?3:99,r=a===99?"s.Konto":`substr(s.Konto,1,${a})`,E="(n.Datum<? OR (n.Vrsta='PS' AND n.Datum=?))",i=p(o),A=I(D),e=j(`SELECT ${r} AS Konto,
+      COALESCE(SUM(CASE WHEN ${E} THEN s.Duguje ELSE 0 END),0) AS PsD, COALESCE(SUM(CASE WHEN ${E} THEN s.Potrazuje ELSE 0 END),0) AS PsP,
+      COALESCE(SUM(CASE WHEN NOT ${E} THEN s.Duguje ELSE 0 END),0) AS PromD, COALESCE(SUM(CASE WHEN NOT ${E} THEN s.Potrazuje ELSE 0 END),0) AS PromP
+    FROM ${O(t,!0)} JOIN tblNalozi n ON n.NalogID=s.NalogID WHERE n.Status<>'storniran' AND n.Datum<=?${A.w}${i.w}${k()} GROUP BY ${r} ORDER BY ${r}`,[o,o,o,o,o,o,o,o,n,...A.p,...i.p,o]),T=[];for(const S of e){const M=s(S.PsD),C=s(S.PsP),m=s(S.PromD),b=s(S.PromP),P=s(M+m),l=s(C+b),c=s(P-l);N&&Math.abs(P)<.005&&Math.abs(l)<.005||T.push({Konto:String(S.Konto),Naziv:L(String(S.Konto)),PsD:M,PsP:C,PromD:m,PromP:b,UkD:P,UkP:l,SaldoD:c>0?c:0,SaldoP:c<0?-c:0})}return T}function H(o,n,u){return j(`SELECT COALESCE(s.MjestoTroskaID,0) AS MT,
+      COALESCE(SUM(CASE WHEN substr(s.Konto,1,1)='6' THEN s.Potrazuje-s.Duguje ELSE 0 END),0) AS Pri,
+      COALESCE(SUM(CASE WHEN substr(s.Konto,1,1)='5' THEN s.Duguje-s.Potrazuje ELSE 0 END),0) AS Ras
+    FROM ${O(u,!0)} JOIN tblNalozi n ON n.NalogID=s.NalogID
+    WHERE n.Status<>'storniran' AND n.Vrsta NOT IN ('ZK','PS') AND n.Datum>=? AND n.Datum<=? AND substr(s.Konto,1,1) IN ('5','6')
+    GROUP BY COALESCE(s.MjestoTroskaID,0)`,[o,n]).map(t=>{const a=Number(t.MT)||0,r=s(t.Pri),E=s(t.Ras);return{MjestoTroskaID:a,MjestoTroska:a?K(a)||`#${a}`:"(bez mjesta troška)",Prihodi:r,Rashodi:E,Rezultat:s(r-E)}}).sort((t,a)=>(t.MjestoTroskaID===0?1:0)-(a.MjestoTroskaID===0?1:0)||t.MjestoTroska.localeCompare(a.MjestoTroska))}function v(o,n,u,D){const N=I(u);return j(`SELECT substr(s.Konto,1,3) AS Konto,
+      COALESCE(SUM(CASE WHEN substr(s.Konto,1,1)='6' THEN s.Potrazuje-s.Duguje ELSE 0 END),0) AS Prihod,
+      COALESCE(SUM(CASE WHEN substr(s.Konto,1,1)='5' THEN s.Duguje-s.Potrazuje ELSE 0 END),0) AS Rashod
+    FROM ${O(D,!0)} JOIN tblNalozi n ON n.NalogID=s.NalogID
+    WHERE n.Status<>'storniran' AND n.Vrsta NOT IN ('ZK','PS') AND n.Datum>=? AND n.Datum<=? AND substr(s.Konto,1,1) IN ('5','6')${N.w}
+    GROUP BY substr(s.Konto,1,3) ORDER BY substr(s.Konto,1,3) DESC`,[o,n,...N.p]).map(t=>({Konto:String(t.Konto),Naziv:L(String(t.Konto)),Prihod:s(t.Prihod),Rashod:s(t.Rashod)}))}export{v as bilansUspjehaMT,H as bilansUspjehaPoMT,$ as brutoBilansMT,d as karticaKontaMT};
