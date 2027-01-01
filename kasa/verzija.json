@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.54",
-  "datum": "2026-12-29",
-  "napomene": "Roba koje nema u cjenovniku se prodaje kao „Artikal bez šifre\": upisuju se naziv sa pakovanja i cijena. Storno i „Poništi\" se rade bez PIN-a šefa. Prije drugog upisa istog depozita kasa pokazuje da je depozit već upisan.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.54.zip",
-  "sha256": "6b51d8cd21ec174232c9ff681b30187fd23d9b006be8760b3286e75c7545ce05",
-  "velicina": 2178658,
+  "verzija": "2.7.55",
+  "datum": "2027-01-01",
+  "napomene": "Objekti koji rade poslije ponoći: smjena se zaključuje posebno, bez dnevnog izvještaja, a ujutru se broji samo novac koji je u kasi. Listić i dnevni izvještaj pokazuju kartice do zaključenja i poslije njega, radi poređenja sa terminalom. „Na čekanje\" stavlja račun na čekanje odmah, bez opisa.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.55.zip",
+  "sha256": "e3bdf5732300ab3616b6bc512ceacb670dd725ee9312065dc956bc25936542f7",
+  "velicina": 2181401,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.54",
-  "sha256Android": "4aec85074c28b0776c62546ab0e69d2872d25276870d30fe6df4853a0e2bc8a5"
+  "verzijaAndroid": "2.7.55",
+  "sha256Android": "8a0d9b0090c463af9fa8778bc5999d85311f6f78699df178451b89c7226f20a3"
 }
