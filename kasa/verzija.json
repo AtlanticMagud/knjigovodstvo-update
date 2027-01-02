@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.58",
+  "verzija": "2.7.59",
   "datum": "2027-01-02",
-  "napomene": "Iznos ispod dugmeta KARTICA je za cio radni dan, sve smjene zajedno i sa naplatom poslije ponoći, radi poređenja sa terminalom. U prozoru Smjena su „Predaja smjene\" i „Zaključi smjenu\" veće, a „Podizanje gotovine\" i „Ispravka depozita\" manje.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.58.zip",
-  "sha256": "608a18a2efe92c53722b203511fd159a568c376888b1a9731a478bceac9df9ad",
-  "velicina": 2183157,
+  "napomene": "Račun se izdaje po iznosu koji je kupac vidio i platio i kada akcija istekne, kada stigne novi cjenovnik ili kada prođe ponoć dok naplata traje. Ako ponoć prođe tokom naplate, kasa prvo traži depozit za novi dan, pa izdaje račun.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.59.zip",
+  "sha256": "b5ce9b93c0c439d9a0caad31c2701f409bec79040091667f8693707b5571d875",
+  "velicina": 2184159,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.58",
-  "sha256Android": "648d98aba5c63485d01878cd53dfbd741df578d4ba19e35b355dce0c87857f5e"
+  "verzijaAndroid": "2.7.59",
+  "sha256Android": "ead5e25ebb102e681c4302083e190bf6e156dba783443183d95560459712c81c"
 }
