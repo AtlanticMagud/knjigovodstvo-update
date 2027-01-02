@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.62",
+  "verzija": "2.7.63",
   "datum": "2027-01-02",
-  "napomene": "Višak i manjak se vode po smjeni i kasiru. Kasir koji radi preko ponoći ima jednu smjenu: razlika sa brojanja ide uz dan u kojem je smjena počela. Razlika pri primopredaji je zaseban red sa imenima oba kasira.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.62.zip",
-  "sha256": "ce8971b6ba000278f615a6b8307d7cf09bff7f91dc06e61a920e1a08b05e7dcc",
-  "velicina": 2183674,
+  "napomene": "Akcije upisane u Menadžeru stižu direktno na kasu i kada je računar sa Knjigovodstvom ugašen. Ako je ista akcija izmijenjena na više mjesta, važi posljednja izmjena.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.63.zip",
+  "sha256": "b2264b0ab8e308c462e1f32d48d078e5983c30a7d6c0984a54cd15fee052d6cc",
+  "velicina": 2185368,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.62",
-  "sha256Android": "5435367a73a2d412d49d296c27283da8f99d1a4389546e707a1b864b601f5a18"
+  "verzijaAndroid": "2.7.63",
+  "sha256Android": "68e68c5609cbd058f48babe9fde8772ed89aeaea3a217d9a513c3940ddf81762"
 }
