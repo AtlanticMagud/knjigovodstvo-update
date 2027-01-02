@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.69",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.69.zip",
+  "verzija": "2.7.70",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/paket-2.7.70.zip",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo.apk",
-  "sha256": "cbce59810dac7f0479a2acec74ff77f00a7449c0201eb2263244c8867df0e4c7",
+  "sha256": "785a02460b2ce5e5164d51c69c6483a858f05403c044246eae51a7a8517b39b5",
   "obavezno": false,
-  "napomene": "NOVO U KNJIGOVODSTVU 2.7.69\n\nNalozi glavnom računaru\n- Sa računara administratora sada se mogu poslati radnje koje izvršava samo glavni računar: potvrda izmjena pazara u zaključanom mjesecu, zaključavanje i otključavanje mjeseca, knjiženje mjeseca u glavnu knjigu i poništavanje knjiženja uplate sa izvoda.\n- Glavni računar nalog izvršava sam kad je program na njemu otvoren. Prije prve izmjene pravi rezervnu kopiju baze, a rezultat vraća računaru sa kojeg je nalog poslat. Dok izvršava nalog, na ekranu piše šta radi.\n- Na glavnom računaru, u „Za pregled i knjiženje\", piše ko je poslao nalog, kada i šta je urađeno. Ista izmjena je i u tragu izmjena.\n- Izmjene koje na glavnom računaru čekaju potvrdu administrator vidi na svom računaru, sa objektom, datumom i iznosom. Izmjena koja je stigla kasnije ne potvrđuje se zajedno sa njima.\n- Zaključan mjesec se može ponovo proknjižiti uz obavezan razlog. Mjesec ostaje zaključan, a poreske knjige se ne mijenjaju.\n- Nalozi se mogu slati kad je glavni računar na verziji 2.7.69 ili novijoj.\n\nPočetna\n- Kad za novu godinu nije upisano početno stanje robe, zarada se ne iskazuje, nego piše šta nedostaje. Do sada je u januaru bila skoro jednaka prometu, jer je nabavna vrijednost prodate robe bila 0.",
-  "datum": "2027-01-01",
-  "sha256Android": "9b97cecc1feaabf0d716371df2b61832c1d16b0045e5779976e6cfd648336e84",
-  "verzijaPrethodna": "2.7.68",
+  "napomene": "NOVO U KNJIGOVODSTVU 2.7.70\n\nISPRAVLJENO — poređenje kartice dobavljača\n- Uplata koju je dobavljač rasporedio na više faktura prepoznaje se kao jedna uplata.\n- Odobrenje zatvoreno uplatom više se ne prikazuje kao faktura koja nedostaje.\n- „Prethodno stanje\" na dan 31.12. čita se kao početno stanje.\n- Račun i odobrenje slažu se i kad se iznos razlikuje do 8 centi. Za uplate iznos i dalje mora biti isti.\n- Kad se svi dokumenti slažu, a saldo se razlikuje samo za cente, piše „saldo se slaže\" i iznos zaokruženja.\n- Kartica koja počinje prije početka knjiga ne poredi se sa početnim stanjem.\n\nNAPOMENA\n- Ranije pročitane kartice učitajte ponovo da bi se poređenje osvježilo.",
+  "datum": "2027-01-02",
+  "sha256Android": "8f0128c3799802a1f471b06c700d4e43a0bac5d754560c929aeb9e4f03998302",
+  "verzijaPrethodna": "2.7.69",
   "urlAndroidPrethodna": "https://atlanticmagud.github.io/knjigovodstvo-update/Knjigovodstvo-prethodna.apk"
 }
