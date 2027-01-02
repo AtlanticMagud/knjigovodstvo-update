@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.39",
-  "datum": "2026-12-31",
-  "opis": "Brži rad na tabletu i telefonu sa velikom bazom podataka.\n\n- Na Androidu se poslije svake izmjene upisuju samo izmijenjeni dijelovi baze, umjesto cijele baze. Prekid usred upisa ne oštećuje podatke: ostaje stanje prije tog upisa.\n- Podaci sa kasa, obavještenja o etiketama i zadaci se obrađuju u kraćim koracima, pa ekran prije odgovara na dodir. Zalihe i etikete se ne računaju ponovo dok se podaci ne promijene.\n- Snimak podataka iz Knjigovodstva se učitava tek kad počinje njegov uvoz, a ne dok korisnik radi u programu.\n- Magacin → objekti: stanje se računa objekat po objekat, uz prikaz napretka.",
-  "paket": "menadzer-paket-2.7.39.json.gz",
-  "sha256": "1da59a269b2e74b8d94c2e4d145dc1ce9b4252b412df9a2929f2bd664b98ab2e",
-  "velicina": 3542595,
+  "verzija": "2.7.40",
+  "datum": "2027-01-02",
+  "opis": "Akcije rade i kad je glavni računar Knjigovodstva ugašen.\n\n- Akcija upisana u Menadžeru ide direktno na kase, bez čekanja glavnog računara. Potrebna je Kasa 2.7.63 ili novija; starija kasa prima akciju kao do sada, preko Knjigovodstva.\n- Uz svaku akciju piše na koliko je kasa stigla i da li je primljena u Knjigovodstvo.\n- Zaustavljanje akcije takođe ide direktno na kase.",
+  "paket": "menadzer-paket-2.7.40.json.gz",
+  "sha256": "18c2a289550ba05bbd8ac03b0f1850bebe70cd6151f3c6fd8eb5b0bee18ae6fc",
+  "velicina": 3545214,
   "minLjuska": "1.4.1",
   "apk": "Menadzer.apk",
-  "apkSha256": "e65a37b9b0bfc422a8ad1d9f326cd36f3ace42ae768a8ce84abc1b9831c30ea9",
-  "apkVelicina": 26700568
+  "apkSha256": "64c0040d16fac561c55b542685ebfa42d28767127dbf3b280c585e0cfabb8dfe",
+  "apkVelicina": 26701996
 }
