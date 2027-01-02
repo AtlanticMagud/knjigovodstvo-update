@@ -1,12 +1,12 @@
 {
-  "verzija": "2.7.61",
+  "verzija": "2.7.62",
   "datum": "2027-01-02",
-  "napomene": "Iznos „Kartice za dan“ ispod dugmeta KARTICA sada broji od 00:00 do 23:59, isto kao POS terminal i dnevni izvještaj. Kod objekata koji rade poslije ponoći iznos na ekranu se zato slaže sa terminalom.",
-  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.61.zip",
-  "sha256": "711381bfc8c40dcd07f520cb906385e74e932c3f950f7da23b73672ccca30c0c",
-  "velicina": 2183490,
+  "napomene": "Višak i manjak se vode po smjeni i kasiru. Kasir koji radi preko ponoći ima jednu smjenu: razlika sa brojanja ide uz dan u kojem je smjena počela. Razlika pri primopredaji je zaseban red sa imenima oba kasira.",
+  "url": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/kasa-2.7.62.zip",
+  "sha256": "ce8971b6ba000278f615a6b8307d7cf09bff7f91dc06e61a920e1a08b05e7dcc",
+  "velicina": 2183674,
   "minSetup": "1.3.0",
   "urlAndroid": "https://atlanticmagud.github.io/knjigovodstvo-update/kasa/Kasa.apk",
-  "verzijaAndroid": "2.7.61",
-  "sha256Android": "d5b8d411e3f3c9e2c8755ffa5b40cc997aa766a4e3da8986b8da2b7b216a38ad"
+  "verzijaAndroid": "2.7.62",
+  "sha256Android": "5435367a73a2d412d49d296c27283da8f99d1a4389546e707a1b864b601f5a18"
 }
